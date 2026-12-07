@@ -21,6 +21,9 @@ public class PythonPredictResponse
 
     [JsonPropertyName("model_version")]
     public string ModelVersion { get; set; } = string.Empty;
+
+    [JsonPropertyName("engine")]
+    public string? Engine { get; set; }
 }
 
 public interface IFoodImagePredictionService

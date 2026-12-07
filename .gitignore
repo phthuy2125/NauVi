@@ -490,3 +490,17 @@ __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
+
+# Model weights & raw datasets (không đẩy file nhị phân nặng và ảnh gốc lên Git)
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+data/raw/
+ml/data/raw/
+dataset/raw/
+ml/artifacts/*.pt
+ml/artifacts/*.onnx
+ml/artifacts/*.onnx.data
+ai_service/models/*.onnx
+ai_service/models/*.pt

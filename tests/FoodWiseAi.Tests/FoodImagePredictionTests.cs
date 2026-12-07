@@ -105,7 +105,8 @@ public class FoodImagePredictionTests
                 new { label = "Cơm Chiên", confidence = 0.08 },
                 new { label = "Nem rán / Chả giò", confidence = 0.04 }
             },
-            model_version = "food101-mobilenetv2-v1.0"
+            model_version = "test-model-v0",
+            engine = "mock"
         };
 
         var fakeHandler = new FakeHttpMessageHandler(req =>

@@ -63,16 +63,17 @@ jobs:
       - name: Build solution
         run: dotnet build --no-restore --configuration Release
 
-      - name: Chạy xUnit tests (34 test cases)
+      - name: Chạy xUnit tests
         run: dotnet test tests/FoodWiseAi.Tests/FoodWiseAi.Tests.csproj --no-build --configuration Release --verbosity normal
         env:
           # Đảm bảo test KHÔNG gọi Gemini thật hay MongoDB thật
+          AI_ENGINE: mock
           AI_MODE: mock
           GEMINI_API_KEY: ""
           AiImageService__BaseUrl: "http://localhost:9999"
 
   # ─────────────────────────────────────────────────────────────────────────
-  # Job 3: Test Python AI Service (FastAPI + pytest)
+  # Job 3: Test Python AI Service & Pipeline ML (FastAPI + pytest)
   # ─────────────────────────────────────────────────────────────────────────
   python-test:
     name: 🐍 Python AI Service Test
@@ -99,9 +100,10 @@ jobs:
           pip install -r requirements.txt
           pip install pytest httpx
 
-      - name: Chạy pytest (chế độ AI_MODE=mock)
-        run: pytest test_main.py -v
+      - name: Chạy pytest (chế độ AI_ENGINE=mock, bỏ qua test cần model thật)
+        run: pytest test_main.py test_ml_pipeline.py -v
         env:
+          AI_ENGINE: mock
           AI_MODE: mock
           GEMINI_API_KEY: ""
 
@@ -120,5 +122,6 @@ jobs:
       - name: Build Docker images (không push)
         run: docker compose build
         env:
+          AI_ENGINE: mock
           AI_MODE: mock
           GEMINI_API_KEY: ""

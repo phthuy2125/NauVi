@@ -79,34 +79,30 @@ dotnet run
 Ứng dụng sẽ khởi động tại: **http://localhost:5062**
 
 ---
-<<<<<<< HEAD
-
 ## 📁 Cấu trúc dự án
 
 ```
 NauVi/
 ├── Controllers/        # API endpoints (Foods, AI, Auth, ...)
-├── Services/           # Business logic (Gemini, JWT, ...)
+├── Services/           # Business logic (FoodImagePrediction, Gemini, JWT, ...)
 ├── Models/             # MongoDB document models
 ├── Data/               # MongoDB context & seeder
+├── ai_service/         # Dịch vụ FastAPI phục vụ MobileNetV2 ONNX / Gemini / Mock
+├── ml/                 # Công cụ dữ liệu, chia tập và huấn luyện MobileNetV2 (CH1)
 ├── Views/              # Razor views (MVC)
 ├── wwwroot/            # Frontend (HTML/CSS/JS)
-├── SeedData/           # Dữ liệu mẫu JSON
+├── SeedData/           # Dữ liệu mẫu JSON (106 món, gồm 30 món Việt cho CH1)
 ├── appsettings.example.json  # File cấu hình mẫu (cần copy → appsettings.json)
-└── .env                # API keys (KHÔNG được commit)
+└── .env                # API keys & biến môi trường (KHÔNG được commit)
 ```
 
 ---
 
 ## ✨ Tính năng chính
 
-- 📸 **Nhận diện món ăn từ ảnh** — dùng Gemini Vision AI phân tích top-3 món ăn trong ảnh
+- 📸 **Nhận diện món ăn từ ảnh** — mô hình học chuyển giao **MobileNetV2 (ONNX Runtime)** cho 30 món Việt (hỗ trợ đối chứng `AI_ENGINE=gemini` và chế độ `AI_ENGINE=mock`)
 - 🤖 **Chatbot AI** — gợi ý món ăn, tư vấn dinh dưỡng theo sở thích cá nhân
 - 🥗 **Gợi ý theo nguyên liệu** — chọn nguyên liệu có sẵn, hệ thống gợi ý món phù hợp
 - 💰 **Giá nguyên liệu thực tế** — cập nhật giá từ Coopmart và Bách Hoá Xanh
 - 👤 **Hệ thống tài khoản** — đăng ký, đăng nhập, lưu lịch sử nấu ăn, khẩu vị cá nhân
 - 🔐 **Đăng nhập Google** — xác thực OAuth2 qua Google
-
-
-=======
->>>>>>> origin/main

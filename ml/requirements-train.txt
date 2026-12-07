@@ -1,0 +1,11 @@
+# Thư viện huấn luyện ngoại tuyến (Google Colab / máy có GPU)
+# TÁCH RIÊNG hoàn toàn khỏi ai_service/requirements.txt (serving nhẹ không dùng PyTorch)
+# Ghi chú: Trên Google Colab, torch và torchvision thường đã cài sẵn theo CUDA của Colab;
+# chỉ cần cài bổ sung onnx và onnxruntime nếu đã có torch/torchvision.
+
+torch>=2.2.0
+torchvision>=0.17.0
+onnx>=1.15.0
+onnxruntime>=1.17.0
+numpy>=1.26.0
+Pillow>=10.0.0

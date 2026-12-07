@@ -1,0 +1,275 @@
+{
+  "_ghi_chu": "30 lớp món Việt chính thức cho bài toán nhận diện ảnh (CH1). Tất cả 30 lớp đã có food_name khớp 1-1 với SeedData/foods.json và ai_service/foods.json.",
+  "classes": [
+    {
+      "id": 1,
+      "slug": "pho-bo",
+      "name": "Phở bò",
+      "food_name": "Phở Bò Truyền Thống",
+      "aliases": ["pho bo", "phở", "pho"],
+      "group": "Món nước",
+      "confusableWith": ["bun-bo-hue", "hu-tieu", "bun-rieu"]
+    },
+    {
+      "id": 2,
+      "slug": "bun-bo-hue",
+      "name": "Bún bò Huế",
+      "food_name": "Bún Bò Huế",
+      "aliases": ["bun bo hue", "bún bò"],
+      "group": "Món nước",
+      "confusableWith": ["pho-bo", "bun-rieu", "hu-tieu"]
+    },
+    {
+      "id": 3,
+      "slug": "bun-rieu",
+      "name": "Bún riêu",
+      "food_name": "Bún Riêu",
+      "aliases": ["bun rieu", "bún riêu cua"],
+      "group": "Món nước",
+      "confusableWith": ["bun-bo-hue"]
+    },
+    {
+      "id": 4,
+      "slug": "hu-tieu",
+      "name": "Hủ tiếu",
+      "food_name": "Hủ Tiếu",
+      "aliases": ["hu tieu", "hủ tíu"],
+      "group": "Món nước",
+      "confusableWith": ["pho-bo"]
+    },
+    {
+      "id": 5,
+      "slug": "mi-quang",
+      "name": "Mì Quảng",
+      "food_name": "Mì Quảng",
+      "aliases": ["mi quang"],
+      "group": "Món nước",
+      "confusableWith": []
+    },
+    {
+      "id": 6,
+      "slug": "bun-cha",
+      "name": "Bún chả",
+      "food_name": "Bún Chả Nem Nướng",
+      "aliases": ["bun cha", "bún chả Hà Nội"],
+      "group": "Bún trộn và nướng",
+      "confusableWith": ["bun-thit-nuong"]
+    },
+    {
+      "id": 7,
+      "slug": "bun-thit-nuong",
+      "name": "Bún thịt nướng",
+      "food_name": "Bún Thịt Nướng Ngon",
+      "aliases": ["bun thit nuong"],
+      "group": "Bún trộn và nướng",
+      "confusableWith": ["bun-cha"]
+    },
+    {
+      "id": 8,
+      "slug": "bun-dau-mam-tom",
+      "name": "Bún đậu mắm tôm",
+      "food_name": "Bún Đậu Mắm Tôm",
+      "aliases": ["bun dau mam tom", "bún đậu"],
+      "group": "Bún trộn và nướng",
+      "confusableWith": []
+    },
+    {
+      "id": 9,
+      "slug": "com-tam",
+      "name": "Cơm tấm",
+      "food_name": "Cơm Tấm Basic",
+      "aliases": ["com tam", "cơm tấm sườn", "cơm tấm sườn bì chả"],
+      "group": "Cơm và cháo",
+      "confusableWith": ["com-rang"]
+    },
+    {
+      "id": 10,
+      "slug": "com-rang",
+      "name": "Cơm rang",
+      "food_name": "Cơm Rang",
+      "aliases": ["com rang", "cơm chiên", "cơm rang dưa bò"],
+      "group": "Cơm và cháo",
+      "confusableWith": ["com-tam"]
+    },
+    {
+      "id": 11,
+      "slug": "chao-ga",
+      "name": "Cháo gà",
+      "food_name": "Cháo Gà",
+      "aliases": ["chao ga"],
+      "group": "Cơm và cháo",
+      "confusableWith": []
+    },
+    {
+      "id": 12,
+      "slug": "xoi-xeo",
+      "name": "Xôi xéo",
+      "food_name": "Xôi Xéo",
+      "aliases": ["xoi xeo"],
+      "group": "Cơm và cháo",
+      "confusableWith": []
+    },
+    {
+      "id": 13,
+      "slug": "banh-mi",
+      "name": "Bánh mì",
+      "food_name": "Bánh Mì Kẹp Thịt",
+      "aliases": ["banh mi", "bánh mì thịt", "bahn mi"],
+      "group": "Bánh",
+      "confusableWith": []
+    },
+    {
+      "id": 14,
+      "slug": "banh-xeo",
+      "name": "Bánh xèo",
+      "food_name": "Bánh Xèo",
+      "aliases": ["banh xeo"],
+      "group": "Bánh",
+      "confusableWith": ["banh-khot"]
+    },
+    {
+      "id": 15,
+      "slug": "banh-khot",
+      "name": "Bánh khọt",
+      "food_name": "Bánh Khọt",
+      "aliases": ["banh khot"],
+      "group": "Bánh",
+      "confusableWith": ["banh-xeo"]
+    },
+    {
+      "id": 16,
+      "slug": "banh-cuon",
+      "name": "Bánh cuốn",
+      "food_name": "Bánh Cuốn",
+      "aliases": ["banh cuon"],
+      "group": "Bánh",
+      "confusableWith": ["banh-beo"]
+    },
+    {
+      "id": 17,
+      "slug": "banh-beo",
+      "name": "Bánh bèo",
+      "food_name": "Bánh Bèo",
+      "aliases": ["banh beo"],
+      "group": "Bánh",
+      "confusableWith": ["banh-cuon"]
+    },
+    {
+      "id": 18,
+      "slug": "goi-cuon",
+      "name": "Gỏi cuốn",
+      "food_name": "Gỏi Cuốn",
+      "aliases": ["goi cuon", "nem cuốn", "nem cuon"],
+      "group": "Món cuốn và chiên",
+      "confusableWith": ["cha-gio"]
+    },
+    {
+      "id": 19,
+      "slug": "cha-gio",
+      "name": "Chả giò",
+      "food_name": "Chả Giò",
+      "aliases": ["cha gio", "nem rán", "nem ran"],
+      "group": "Món cuốn và chiên",
+      "confusableWith": ["goi-cuon"]
+    },
+    {
+      "id": 20,
+      "slug": "ca-kho-to",
+      "name": "Cá kho tộ",
+      "food_name": "Cơm Cá Kho Tộ Ngon",
+      "aliases": ["ca kho to", "cá kho"],
+      "group": "Món kho",
+      "confusableWith": ["thit-kho-tau"]
+    },
+    {
+      "id": 21,
+      "slug": "thit-kho-tau",
+      "name": "Thịt kho tàu",
+      "food_name": "Thịt Kho Tàu",
+      "aliases": ["thit kho tau", "thịt kho trứng", "thịt kho"],
+      "group": "Món kho",
+      "confusableWith": ["ca-kho-to"]
+    },
+    {
+      "id": 22,
+      "slug": "ca-hap",
+      "name": "Cá hấp",
+      "food_name": "Cá Hấp",
+      "aliases": ["ca hap"],
+      "group": "Món chính",
+      "confusableWith": []
+    },
+    {
+      "id": 23,
+      "slug": "ga-nuong",
+      "name": "Gà nướng",
+      "food_name": "Gà Nướng",
+      "aliases": ["ga nuong"],
+      "group": "Món chính",
+      "confusableWith": []
+    },
+    {
+      "id": 24,
+      "slug": "oc-len-xao-dua",
+      "name": "Ốc len xào dừa",
+      "food_name": "Ốc Len Xào Dừa",
+      "aliases": ["oc len xao dua"],
+      "group": "Món chính",
+      "confusableWith": []
+    },
+    {
+      "id": 25,
+      "slug": "rau-muong-xao",
+      "name": "Rau muống xào",
+      "food_name": "Rau Muống Xào",
+      "aliases": ["rau muong xao", "rau muống xào tỏi"],
+      "group": "Món xào",
+      "confusableWith": []
+    },
+    {
+      "id": 26,
+      "slug": "canh-chua",
+      "name": "Canh chua",
+      "food_name": "Canh Chua Cá Mát Lạnh",
+      "aliases": ["canh chua ca", "canh chua cá"],
+      "group": "Món canh và lẩu",
+      "confusableWith": []
+    },
+    {
+      "id": 27,
+      "slug": "lau-thai",
+      "name": "Lẩu Thái",
+      "food_name": "Lẩu Thái",
+      "aliases": ["lau thai"],
+      "group": "Món canh và lẩu",
+      "confusableWith": []
+    },
+    {
+      "id": 28,
+      "slug": "che-ba-mau",
+      "name": "Chè ba màu",
+      "food_name": "Chè Ba Màu",
+      "aliases": ["che ba mau"],
+      "group": "Tráng miệng",
+      "confusableWith": []
+    },
+    {
+      "id": 29,
+      "slug": "dau-hu-sot-ca-chua",
+      "name": "Đậu hũ sốt cà chua",
+      "food_name": "Đậu Hũ Sốt Cà Chua",
+      "aliases": ["dau hu sot ca chua", "đậu sốt cà", "dau sot ca"],
+      "group": "Món chính",
+      "confusableWith": []
+    },
+    {
+      "id": 30,
+      "slug": "suon-xao-chua-ngot",
+      "name": "Sườn xào chua ngọt",
+      "food_name": "Sườn Xào Chua Ngọt",
+      "aliases": ["suon xao chua ngot"],
+      "group": "Món xào",
+      "confusableWith": []
+    }
+  ]
+}

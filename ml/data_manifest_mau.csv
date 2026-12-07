@@ -1,0 +1,4 @@
+file,class,source_group,author,license,source_url_or_note
+ml/data/raw/pho-bo/mau_khong_dung_01.jpg,pho-bo,nhom_mau_tu_chup_01,Nguyen Van A,CC-BY-4.0,MẪU MINH HOẠ - thay bằng đường dẫn ảnh thật tự thu thập
+ml/data/raw/pho-bo/mau_khong_dung_02.jpg,pho-bo,nhom_mau_tu_chup_01,Nguyen Van A,CC-BY-4.0,MẪU MINH HOẠ - cùng source_group vì chụp cùng một bát/buổi
+ml/data/raw/bun-bo-hue/mau_khong_dung_01.jpg,bun-bo-hue,nhom_mau_tu_chup_02,Tran Thi B,CC0-1.0,MẪU MINH HOẠ - buổi chụp khác nên dùng source_group khác

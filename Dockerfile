@@ -38,8 +38,8 @@ ENV ASPNETCORE_HTTP_PORTS=8080
 ENV ASPNETCORE_ENVIRONMENT=Production
 EXPOSE 8080
 
-# HEALTHCHECK kiểm tra endpoint /health
+# HEALTHCHECK kiểm tra endpoint /health (hỗ trợ cả cổng 8080 và PORT động trên Railway)
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
-    CMD curl -f http://localhost:8080/health || exit 1
+    CMD sh -c 'curl -f "http://localhost:${PORT:-8080}/health" || exit 1'
 
-ENTRYPOINT ["dotnet", "NauVi.dll"]
+ENTRYPOINT ["sh", "-c", "ASPNETCORE_HTTP_PORTS=${PORT:-8080} exec dotnet NauVi.dll"]

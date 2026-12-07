@@ -31,8 +31,13 @@ services:
       - "8001:8001"
     environment:
       - PORT=8001
+      - AI_ENGINE=${AI_ENGINE:-}
       - AI_MODE=${AI_MODE:-mock}
+      - AI_MODEL_PATH=${AI_MODEL_PATH:-/app/models/mobilenetv2.onnx}
+      - AI_LABELS_PATH=${AI_LABELS_PATH:-/app/models/labels.json}
       - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      - ./ai_service/models:/app/models:ro
     networks:
       - nauvi_net
     healthcheck:

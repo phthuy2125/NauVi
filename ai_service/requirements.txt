@@ -1,4 +1,4 @@
-# NauVi AI Service – Python dependencies
+# NauVi AI Service – Python dependencies (nhẹ, KHÔNG dùng PyTorch khi serving)
 # Cài đặt: pip install -r requirements.txt
 
 fastapi==0.111.0
@@ -6,3 +6,5 @@ uvicorn[standard]==0.29.0
 httpx==0.27.0
 python-multipart==0.0.9
 Pillow>=10.0.0
+numpy>=1.26.0
+onnxruntime>=1.17.0

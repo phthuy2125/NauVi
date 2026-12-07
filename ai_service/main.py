@@ -1,34 +1,45 @@
 """
-NauVi AI Service v7.0 – PHIÊN BẢN CUỐI CÙNG, SỬA DỨT ĐIỂM
-=============================================================
-- Engine: Gemini Vision API (thử nhiều model, ưu tiên model ổn định nhất)
-- KHÔNG CÓ FALLBACK ĐÁT MÒ — nếu AI thất bại thì trả 503 rõ ràng
-- Tự động ánh xạ tên món AI trả về → tên chính xác trong CSDL NauVi
-- Retry tối đa 2 lần cho lỗi 503 tạm thời
+NauVi AI Service v8.0
+======================
+- Hỗ trợ 3 engine tách biệt qua biến môi trường AI_ENGINE:
+  * onnx   : MobileNetV2 ONNX Runtime (CPU, nhẹ < 512 MB RAM, không PyTorch)
+  * gemini : Gemini Vision API (đối chứng và so sánh)
+  * mock   : Giả lập cố định cho CI / chạy thử ngoại tuyến
+- Giữ tương thích ngược với biến AI_MODE (mock / real) khi chưa đặt AI_ENGINE.
+- KHÔNG tự động chuyển engine khi lỗi: thiếu mô hình hoặc lỗi API sẽ trả HTTP 503 rõ ràng.
 """
 
-import os
-import io
-import re
-import json
-import base64
+from __future__ import annotations
+
 import asyncio
-import unicodedata
+import base64
+from datetime import datetime, timezone
+import hashlib
+import io
+import json
+import os
 from pathlib import Path
+import re
+import unicodedata
 
-from fastapi import FastAPI, File, UploadFile, HTTPException
+from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.responses import JSONResponse
-from PIL import Image
 import httpx
+import onnxruntime as ort
+from PIL import Image
 
-app = FastAPI(title="NauVi AI Food Recognition", version="7.0.0")
+from preprocessing import extract_top3, preprocess_image
+
+app = FastAPI(title="NauVi AI Food Recognition", version="8.0.0")
+
+SUPPORTED_ENGINES = {"onnx", "gemini", "mock"}
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
 # 1. NẠP CẤU HÌNH
 # ═══════════════════════════════════════════════════════════════════════════════
 
-def _load_env():
+def _load_env() -> None:
     """Đọc biến môi trường từ file .env (thư mục ai_service hoặc project root)."""
     for env_path in [
         Path(__file__).parent / ".env",
@@ -44,11 +55,12 @@ def _load_env():
                 if k and not os.environ.get(k):
                     os.environ[k] = v
 
+
 _load_env()
 
 
 def _load_foods() -> list:
-    """Nạp danh sách món ăn từ foods.json (SeedData)."""
+    """Nạp danh sách món ăn từ foods.json (SeedData hoặc bản cục bộ trong ai_service)."""
     for p in [
         Path(__file__).parent.parent / "SeedData" / "foods.json",
         Path(__file__).parent / "foods.json",
@@ -66,21 +78,65 @@ ALL_FOOD_NAMES = [f["name"] for f in ALL_FOODS if f.get("name")]
 MAX_FILE_SIZE = 5 * 1024 * 1024  # 5 MB
 
 
+def _get_model_paths() -> tuple[Path, Path]:
+    """Xác định đường dẫn tệp .onnx và labels.json từ biến môi trường hoặc mặc định."""
+    base_dir = Path(__file__).parent
+    default_model = base_dir / "models" / "mobilenetv2.onnx"
+    model_path = Path(os.getenv("AI_MODEL_PATH", "").strip() or str(default_model))
+
+    env_labels = os.getenv("AI_LABELS_PATH", "").strip()
+    if env_labels:
+        labels_path = Path(env_labels)
+    else:
+        local_labels = base_dir / "models" / "labels.json"
+        ml_labels = base_dir.parent / "ml" / "labels.json"
+        labels_path = local_labels if local_labels.exists() or not ml_labels.exists() else ml_labels
+
+    return model_path, labels_path
+
+
+def _resolve_engine() -> tuple[str, str | None]:
+    """
+    Xác định engine đang kích hoạt:
+    - Nếu có AI_ENGINE -> dùng đúng engine đó (không fallback).
+    - Nếu không có AI_ENGINE -> giữ tương thích AI_MODE (mock -> mock; real -> onnx nếu có model, ngược lại gemini nếu có key).
+    - Nếu không đặt cả hai -> onnx nếu có file model, ngược lại mock.
+    """
+    explicit_engine = os.getenv("AI_ENGINE", "").strip().lower()
+    if explicit_engine:
+        if explicit_engine not in SUPPORTED_ENGINES:
+            return "invalid", f"AI_ENGINE='{explicit_engine}' không hợp lệ (chỉ hỗ trợ onnx, gemini, mock)."
+        return explicit_engine, None
+
+    explicit_mode = os.getenv("AI_MODE", "").strip().lower()
+    model_path, _ = _get_model_paths()
+    has_model = model_path.is_file()
+    has_key = bool(os.getenv("GEMINI_API_KEY", "").strip())
+
+    if explicit_mode == "mock":
+        return "mock", None
+    if explicit_mode == "real":
+        if has_model:
+            return "onnx", None
+        if has_key:
+            return "gemini", None
+        return "onnx", None
+
+    return ("onnx" if has_model else "mock"), None
+
+
 # ═══════════════════════════════════════════════════════════════════════════════
 # 2. ÁNH XẠ TÊN MÓN (FUZZY MATCH)
 # ═══════════════════════════════════════════════════════════════════════════════
 
 def _normalize(text: str) -> str:
     """Chuẩn hóa Unicode, bỏ dấu, lowercase để so sánh fuzzy."""
-    text = text.lower().strip()
-    # Bỏ dấu tiếng Việt
+    text = text.replace("đ", "d").replace("Đ", "d").lower().strip()
     nfkd = unicodedata.normalize("NFKD", text)
     no_diacritics = "".join(c for c in nfkd if not unicodedata.combining(c))
-    # Bỏ ký tự đặc biệt, chỉ giữ chữ và số
     return re.sub(r"[^a-z0-9 ]", "", no_diacritics).strip()
 
 
-# Xây bảng tra cứu tên chuẩn hóa → tên gốc trong DB
 _NORMALIZED_FOOD_MAP: dict[str, str] = {}
 for _name in ALL_FOOD_NAMES:
     _NORMALIZED_FOOD_MAP[_normalize(_name)] = _name
@@ -88,23 +144,17 @@ for _name in ALL_FOOD_NAMES:
 
 def _match_food_name(ai_label: str) -> str:
     """
-    Ánh xạ tên món do AI trả về (có thể viết tắt, thiếu dấu, khác tên)
-    sang tên chính xác trong CSDL NauVi.
-    Ví dụ: "phở bò" → "Phở Bò Truyền Thống", "com suon" → "Cơm Sườn Chả"
+    Ánh xạ tên món do AI trả về sang tên chính xác trong CSDL NauVi.
     """
     norm_label = _normalize(ai_label)
 
-    # 1. Khớp chính xác sau chuẩn hóa
     if norm_label in _NORMALIZED_FOOD_MAP:
         return _NORMALIZED_FOOD_MAP[norm_label]
 
-    # 2. Tìm tên DB nào chứa tên AI (substring match)
     best_match = None
     best_score = 0
     for norm_db, original_name in _NORMALIZED_FOOD_MAP.items():
-        # Kiểm tra AI label có nằm trong tên DB không (hoặc ngược lại)
         if norm_label in norm_db or norm_db in norm_label:
-            # Ưu tiên match dài hơn (cụ thể hơn)
             score = len(set(norm_label.split()) & set(norm_db.split()))
             if score > best_score:
                 best_score = score
@@ -113,7 +163,6 @@ def _match_food_name(ai_label: str) -> str:
     if best_match:
         return best_match
 
-    # 3. Tìm theo từ khóa chính (từ đầu tiên có nghĩa)
     label_words = set(norm_label.split())
     best_match = None
     best_score = 0
@@ -127,12 +176,106 @@ def _match_food_name(ai_label: str) -> str:
     if best_match and best_score >= 1:
         return best_match
 
-    # 4. Không tìm thấy → giữ nguyên tên AI trả về
     return ai_label
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
-# 3. GỌI GEMINI VISION API
+# 3. ENGINE ONNX RUNTIME (CPU, NHẸ < 512 MB RAM)
+# ═══════════════════════════════════════════════════════════════════════════════
+
+_ONNX_CACHE: dict[str, object] = {}
+
+
+def _build_onnx_model_version(model_path: Path, labels_payload: dict, sha256_hex: str) -> str:
+    """Tạo chuỗi model_version dạng mobilenetv2-ft-<ngày>-<7 ký tự băm tệp mô hình>."""
+    raw_ver = str(labels_payload.get("model_version", ""))
+    m = re.search(r"mobilenetv2-ft-(\d{8})-", raw_ver)
+    if m:
+        date_str = m.group(1)
+    else:
+        mtime = datetime.fromtimestamp(model_path.stat().st_mtime, tz=timezone.utc)
+        date_str = mtime.strftime("%Y%m%d")
+    return f"mobilenetv2-ft-{date_str}-{sha256_hex[:7]}"
+
+
+def _load_onnx_bundle() -> tuple[ort.InferenceSession, list[dict], str]:
+    """
+    Nạp và cache phiên ONNX Runtime + labels.json.
+    Ghi nhận lỗi rõ ràng nếu thiếu tệp mô hình hoặc labels.json không hợp lệ.
+    """
+    model_path, labels_path = _get_model_paths()
+    if not model_path.is_file():
+        raise FileNotFoundError(f"Không tìm thấy tệp mô hình ONNX tại: {model_path}")
+    if not labels_path.is_file():
+        raise FileNotFoundError(f"Không tìm thấy tệp labels.json tại: {labels_path}")
+
+    cache_key = (
+        str(model_path.resolve()),
+        model_path.stat().st_mtime_ns,
+        str(labels_path.resolve()),
+        labels_path.stat().st_mtime_ns,
+    )
+    if _ONNX_CACHE.get("key") == cache_key:
+        return (
+            _ONNX_CACHE["session"],  # type: ignore[return-value]
+            _ONNX_CACHE["labels"],   # type: ignore[return-value]
+            _ONNX_CACHE["version"],  # type: ignore[return-value]
+        )
+
+    labels_payload = json.loads(labels_path.read_text(encoding="utf-8"))
+    labels = labels_payload.get("classes", [])
+    if not isinstance(labels, list) or len(labels) == 0:
+        raise ValueError(f"Tệp labels.json không hợp lệ hoặc rỗng: {labels_path}")
+
+    sha256_hex = hashlib.sha256(model_path.read_bytes()).hexdigest()
+    model_version = _build_onnx_model_version(model_path, labels_payload, sha256_hex)
+
+    # Giới hạn luồng CPU để kiểm soát mức RAM trong môi trường 0.5 GB
+    sess_opts = ort.SessionOptions()
+    sess_opts.intra_op_num_threads = 2
+    sess_opts.inter_op_num_threads = 1
+    session = ort.InferenceSession(str(model_path), sess_options=sess_opts, providers=["CPUExecutionProvider"])
+
+    _ONNX_CACHE.clear()
+    _ONNX_CACHE.update({
+        "key": cache_key,
+        "session": session,
+        "labels": labels,
+        "version": model_version,
+    })
+    return session, labels, model_version
+
+
+def _predict_onnx(image_bytes: bytes) -> tuple[list[dict], str]:
+    """Chạy tiền xử lý, suy luận ONNX Runtime và ánh xạ top-3 sang tên món trong foods.json."""
+    session, labels, model_version = _load_onnx_bundle()
+
+    with Image.open(io.BytesIO(image_bytes)) as img:
+        input_tensor = preprocess_image(img)
+
+    input_name = session.get_inputs()[0].name
+    logits = session.run(None, {input_name: input_tensor})[0][0]
+    raw_top3 = extract_top3(logits, labels)
+
+    # Ưu tiên food_name khớp DB nếu có trong labels.json, sau đó qua hàm so khớp mờ
+    label_to_food = {}
+    for entry in labels:
+        disp = str(entry.get("display_name") or entry.get("name") or entry.get("label") or entry.get("slug"))
+        if entry.get("food_name"):
+            label_to_food[disp] = str(entry["food_name"])
+
+    mapped_top3 = []
+    for item in raw_top3:
+        candidate_name = label_to_food.get(item["label"], item["label"])
+        mapped_top3.append({
+            "label": _match_food_name(candidate_name),
+            "confidence": item["confidence"],
+        })
+    return mapped_top3, model_version
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 4. ENGINE GEMINI VISION API (ĐỐI CHỨNG)
 # ═══════════════════════════════════════════════════════════════════════════════
 
 def _extract_json_top3(text: str) -> list | None:
@@ -140,8 +283,7 @@ def _extract_json_top3(text: str) -> list | None:
     if not text:
         return None
     try:
-        # Tìm khối JSON ngoài cùng
-        match = re.search(r'\{[\s\S]*\}', text)
+        match = re.search(r"\{[\s\S]*\}", text)
         if match:
             parsed = json.loads(match.group(0))
             top3 = parsed.get("top3", [])
@@ -151,11 +293,10 @@ def _extract_json_top3(text: str) -> list | None:
                     if isinstance(item, dict) and "label" in item:
                         label = str(item["label"]).strip()
                         conf = float(item.get("confidence", 0.5))
-                        # Ánh xạ tên AI → tên chính xác trong CSDL
                         matched_name = _match_food_name(label)
                         result.append({
                             "label": matched_name,
-                            "confidence": round(conf, 4)
+                            "confidence": round(conf, 4),
                         })
                 if result:
                     return result
@@ -168,7 +309,7 @@ async def _call_gemini_with_retry(
     image_bytes: bytes,
     mime_type: str,
     api_key: str,
-    max_retries: int = 2
+    max_retries: int = 2,
 ) -> tuple[list | None, str]:
     """
     Gọi Gemini Vision API với retry logic.
@@ -203,16 +344,13 @@ TRẢ VỀ JSON (không giải thích thêm):
 }}"""
 
     b64 = base64.b64encode(image_bytes).decode("utf-8")
-
-    # Danh sách model theo thứ tự ưu tiên: ổn định nhất trước
     models = [
-        "gemini-flash-lite-latest",   # Nhanh ~3s, ổn định nhất hiện tại
-        "gemini-3.5-flash-lite",      # Nhanh, có thể 503 khi cao tải
-        "gemini-2.5-flash",           # Tốt nhưng hay hết quota free tier
-        "gemini-3.5-flash",           # Mạnh hơn, có thể 503
-        "gemini-3.8-flash",           # Mới nhất
+        "gemini-flash-lite-latest",
+        "gemini-3.5-flash-lite",
+        "gemini-2.5-flash",
+        "gemini-3.5-flash",
+        "gemini-3.8-flash",
     ]
-
     last_error = "Không có model nào phản hồi"
 
     for model in models:
@@ -221,17 +359,16 @@ TRẢ VỀ JSON (không giải thích thêm):
             "contents": [{
                 "parts": [
                     {"text": prompt},
-                    {"inlineData": {"mimeType": mime_type, "data": b64}}
+                    {"inlineData": {"mimeType": mime_type, "data": b64}},
                 ]
             }],
             "generationConfig": {
                 "responseMimeType": "application/json",
                 "temperature": 0.1,
-                "maxOutputTokens": 2048
-            }
+                "maxOutputTokens": 2048,
+            },
         }
 
-        # Retry cho lỗi 503 tạm thời
         for attempt in range(max_retries):
             try:
                 async with httpx.AsyncClient(timeout=25.0) as client:
@@ -241,73 +378,87 @@ TRẢ VỀ JSON (không giải thích thêm):
                     data = res.json()
                     candidates = data.get("candidates", [])
                     if candidates:
-                        text = candidates[0].get("content", {}) \
-                            .get("parts", [{}])[0].get("text", "")
+                        text = candidates[0].get("content", {}).get("parts", [{}])[0].get("text", "")
                         top3 = _extract_json_top3(text)
                         if top3:
-                            print(f"[OK] {model} trả kết quả thành công (attempt {attempt+1})")
                             return top3, model
-                        else:
-                            last_error = f"{model}: JSON không hợp lệ"
-                            print(f"[WARN] {model}: JSON parse failed: {text[:150]}")
+                        last_error = f"{model}: JSON không hợp lệ"
                     else:
                         last_error = f"{model}: Không có candidates"
 
                 elif res.status_code == 503:
-                    # Model quá tải → retry sau 1.5 giây
                     last_error = f"{model}: Quá tải (503)"
-                    print(f"[RETRY] {model} 503, attempt {attempt+1}/{max_retries}")
                     if attempt < max_retries - 1:
                         await asyncio.sleep(1.5)
                     continue
 
                 elif res.status_code == 429:
-                    # Hết quota → chuyển model khác, không retry
                     last_error = f"{model}: Hết quota (429)"
-                    print(f"[SKIP] {model} hết quota 429")
                     break
 
                 else:
                     err_msg = res.json().get("error", {}).get("message", "")[:100]
                     last_error = f"{model}: HTTP {res.status_code} - {err_msg}"
-                    print(f"[ERR] {model}: HTTP {res.status_code}: {err_msg}")
-                    break  # Lỗi khác → chuyển model
+                    break
 
             except httpx.TimeoutException:
                 last_error = f"{model}: Timeout"
-                print(f"[TIMEOUT] {model}, attempt {attempt+1}")
                 if attempt < max_retries - 1:
                     await asyncio.sleep(1.0)
                 continue
 
             except Exception as e:
                 last_error = f"{model}: {str(e)[:80]}"
-                print(f"[EXC] {model}: {e}")
                 break
 
     return None, last_error
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
-# 4. ENDPOINTS
+# 5. ENDPOINTS
 # ═══════════════════════════════════════════════════════════════════════════════
 
 @app.get("/health")
 def health():
+    engine, config_err = _resolve_engine()
     key = os.getenv("GEMINI_API_KEY", "").strip()
-    explicit_mode = os.getenv("AI_MODE", "").strip().lower()
-    
-    # Mặc định KHÔNG được là mock nếu có khoá:
-    effective_mode = explicit_mode if explicit_mode else ("real" if key else "mock")
+    model_path, labels_path = _get_model_paths()
+
+    engine_ready = False
+    model_loaded = False
+    model_version = None
+    detail = config_err
+
+    if engine == "mock":
+        engine_ready = True
+    elif engine == "gemini":
+        engine_ready = bool(key)
+        if not engine_ready:
+            detail = "AI_ENGINE=gemini nhưng thiếu GEMINI_API_KEY."
+    elif engine == "onnx":
+        try:
+            _, _, model_version = _load_onnx_bundle()
+            engine_ready = True
+            model_loaded = True
+        except Exception as exc:
+            engine_ready = False
+            model_loaded = False
+            detail = str(exc)
 
     return {
-        "status": "healthy",
-        "version": "7.0.0",
-        "ai_mode": effective_mode,
-        "engine": "Mock AI Service (CI / Offline Test)" if effective_mode == "mock" else "Gemini Vision API (multi-model failover)",
+        "status": "healthy" if engine_ready else "degraded",
+        "version": "8.0.0",
+        "engine": engine,
+        "engine_ready": engine_ready,
+        "ai_mode": engine,  # Giữ trường ai_mode để tương thích bộ test & công cụ cũ
+        "model_loaded": model_loaded,
+        "model_version": model_version,
+        "model_path": str(model_path),
+        "labels_path": str(labels_path),
         "has_api_key": bool(key),
         "db_foods_loaded": len(ALL_FOOD_NAMES),
         "food_name_index": len(_NORMALIZED_FOOD_MAP),
+        "detail": detail,
     }
 
 
@@ -315,10 +466,8 @@ def health():
 async def predict(file: UploadFile = File(...)):
     """
     Nhận ảnh món ăn → trả top-3 món từ CSDL NauVi.
-    - AI_MODE=mock: Trả kết quả cố định đánh dấu "mock", dùng cho CI hoặc người chạy thử không có API key.
-    - AI_MODE=real (mặc định khi có khoá): Gọi Gemini Vision AI thật (cần GEMINI_API_KEY).
+    Giữ nguyên hợp đồng JSON: {"top3": [{"label", "confidence"}], "model_version", "engine"}.
     """
-    # ── Validate đầu vào ──
     if not file.content_type or not file.content_type.startswith("image/"):
         raise HTTPException(400, detail="Tập tin tải lên phải là hình ảnh (image/*).")
 
@@ -327,19 +476,16 @@ async def predict(file: UploadFile = File(...)):
         raise HTTPException(400, detail="Kích thước ảnh vượt quá 5MB.")
 
     try:
-        Image.open(io.BytesIO(image_bytes)).verify()
+        with Image.open(io.BytesIO(image_bytes)) as img:
+            img.verify()
     except Exception:
         raise HTTPException(400, detail="Tập tin ảnh bị lỗi hoặc không thể đọc.")
 
-    # ── Xác định chế độ AI_MODE ──
-    api_key = os.getenv("GEMINI_API_KEY", "").strip()
-    explicit_mode = os.getenv("AI_MODE", "").strip().lower()
+    engine, config_err = _resolve_engine()
+    if config_err:
+        raise HTTPException(503, detail=config_err)
 
-    # Mặc định KHÔNG được là mock nếu có khoá:
-    ai_mode = explicit_mode if explicit_mode else ("real" if api_key else "mock")
-
-    # ── Chế độ 1: Mock Test Mode (cho CI và người chạy thử không có key) ──
-    if ai_mode == "mock":
+    if engine == "mock":
         mock_food_1 = ALL_FOOD_NAMES[0] if ALL_FOOD_NAMES else "Phở Bò Truyền Thống"
         mock_food_2 = ALL_FOOD_NAMES[1] if len(ALL_FOOD_NAMES) > 1 else "Bánh Mì Kẹp Thịt"
         mock_food_3 = ALL_FOOD_NAMES[2] if len(ALL_FOOD_NAMES) > 2 else "Cơm Sườn Chả"
@@ -347,29 +493,45 @@ async def predict(file: UploadFile = File(...)):
             "top3": [
                 {"label": mock_food_1, "confidence": 0.94},
                 {"label": mock_food_2, "confidence": 0.04},
-                {"label": mock_food_3, "confidence": 0.02}
+                {"label": mock_food_3, "confidence": 0.02},
             ],
-            "model_version": "mock-ai-service-v1.0 (MOCK_MODE)"
+            "model_version": "mock-ai-service-v1.0 (MOCK_MODE)",
+            "engine": "mock",
         })
 
-    # ── Chế độ 2: Real Mode (gọi Gemini Vision AI thật) ──
+    if engine == "onnx":
+        try:
+            top3, model_version = _predict_onnx(image_bytes)
+            return JSONResponse(content={
+                "top3": top3,
+                "model_version": model_version,
+                "engine": "onnx",
+            })
+        except Exception as exc:
+            # Không tự chuyển engine sang Gemini hay mock khi thiếu/lỗi model
+            raise HTTPException(
+                503,
+                detail=f"Engine ONNX chưa sẵn sàng hoặc không nạp được mô hình: {exc}",
+            )
+
+    # Engine: gemini
+    api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise HTTPException(
-            503, 
-            detail="Chế độ AI_MODE=real yêu cầu cấu hình GEMINI_API_KEY hợp lệ trong file .env hoặc biến môi trường."
+            503,
+            detail="AI_ENGINE=gemini yêu cầu cấu hình GEMINI_API_KEY hợp lệ trong .env hoặc biến môi trường.",
         )
 
     mime_type = file.content_type or "image/jpeg"
     top3, model_or_error = await _call_gemini_with_retry(image_bytes, mime_type, api_key)
-
     if top3:
         return JSONResponse(content={
             "top3": top3,
-            "model_version": model_or_error
+            "model_version": model_or_error,
+            "engine": "gemini",
         })
 
-    # ── AI thất bại → trả 503 rõ ràng, KHÔNG đoán mò ──
     raise HTTPException(
         503,
-        detail=f"Dịch vụ AI không thể phân tích ảnh lúc này. Chi tiết: {model_or_error}"
+        detail=f"Dịch vụ Gemini không thể phân tích ảnh lúc này. Chi tiết: {model_or_error}",
     )

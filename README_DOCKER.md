@@ -35,19 +35,23 @@ Mở tệp `.env` vừa tạo để cấu hình chế độ chạy AI:
 # Cổng truy cập ứng dụng (mặc định: 7200)
 PORT=7200
 
-# Chế độ AI Service:
-# - AI_MODE=mock: Dành cho chạy thử nghiệm không cần API Key, hệ thống trả về kết quả giả lập mẫu.
-# - AI_MODE=real: Nhận diện ảnh thật bằng Google Gemini Vision (cần điền GEMINI_API_KEY).
+# Chọn engine cho AI Service:
+# - AI_ENGINE=mock   : Trả kết quả mẫu cố định (CI / chạy thử không cần model hay API key).
+# - AI_ENGINE=onnx   : Chạy MobileNetV2 ONNX Runtime nhẹ (< 512 MB RAM, không PyTorch).
+#                      Cần chép mobilenetv2.onnx và labels.json vào thư mục ai_service/models/.
+# - AI_ENGINE=gemini : Gọi Google Gemini Vision API để đối chứng (cần điền GEMINI_API_KEY).
+AI_ENGINE=mock
 AI_MODE=mock
 GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE
 
-# Tự động nạp dữ liệu món ăn mẫu chuẩn vào MongoDB khi khởi động
+# Tự động nạp dữ liệu món ăn mẫu chuẩn (106 món) vào MongoDB khi khởi động
 SEED_ON_STARTUP=true
 ```
 
-> **Lưu ý quan trọng về `AI_MODE`**:
-> - Khi chấm bài hoặc chạy thử trên máy người khác không có khóa API: Hãy để `AI_MODE=mock`. Ứng dụng sẽ nhận diện thành công các món ăn và gắn nhãn rõ ràng `isMock: true` để minh bạch.
-> - Khi muốn nhận diện bằng trí tuệ nhân tạo thực: Đổi sang `AI_MODE=real` và dán khóa Google Gemini API hợp lệ.
+> **Lưu ý quan trọng về `AI_ENGINE` & lưu trữ tệp mô hình**:
+> - Tệp mô hình `.onnx` (~9–14 MB) và `labels.json` không đẩy lên Git thường mà đặt vào `ai_service/models/mobilenetv2.onnx` và `ai_service/models/labels.json`. `docker-compose.yml` tự động mount thư mục `./ai_service/models` vào `/app/models` trong container.
+> - Dịch vụ AI không tự chuyển engine khi gặp lỗi: nếu chọn `AI_ENGINE=onnx` mà thiếu tệp mô hình, `/predict` trả HTTP `503` rõ ràng và `/health` báo `engine_ready: false`.
+> - Khi chấm bài hoặc chạy thử trên máy người khác không có mô hình/API key: để `AI_ENGINE=mock`.
 
 ### Bước 3: Khởi chạy toàn bộ hệ thống
 Chạy lệnh sau tại thư mục gốc của dự án:
@@ -58,8 +62,8 @@ docker compose up --build
 
 Docker Compose sẽ tự động xây dựng và khởi động theo đúng thứ tự phụ thuộc (`service_healthy`):
 1. **`nauvi_mongo`** (MongoDB 7.0): Khởi chạy và kiểm tra ping thành công.
-2. **`nauvi_ai_service`** (Python 3.11 / FastAPI): Khởi chạy và vượt qua `/health`.
-3. **`nauvi_web`** (ASP.NET Core 8): Kết nối vào MongoDB, nạp sẵn 30 món ăn mẫu chuẩn và lắng nghe tại cổng `7200`.
+2. **`nauvi_ai_service`** (Python 3.11 / FastAPI + ONNX Runtime CPU): Khởi chạy nhẹ (không PyTorch) và vượt qua `/health`.
+3. **`nauvi_web`** (ASP.NET Core 8): Kết nối vào MongoDB, nạp sẵn danh sách món ăn chuẩn và lắng nghe tại cổng `7200`.
 
 ---
 
