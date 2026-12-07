@@ -101,3 +101,197 @@ input[type=range]::-webkit-slider-thumb {
     background-color: #eef8ff;
     background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Ctext x='10' y='30' style='font-size:12px;opacity:0.03'%3E%F0%9F%8D%B1%3C/text%3E%3Ctext x='40' y='50' style='font-size:12px;opacity:0.03'%3E%F0%9F%8D%9C%3C/text%3E%3C/svg%3E");
 }
+
+/* =====================================================================
+   RESPONSIVE (mobile-first). Máy tính (>= 1024px) giữ nguyên diện mạo cũ.
+   ===================================================================== */
+
+/* Chiều cao theo dvh (tránh lỗi thanh địa chỉ trình duyệt di động) */
+.app-sidebar {
+    height: 100vh;
+    height: 100dvh;
+}
+
+/* Vùng chạm tối thiểu 44x44 (chỉ áp dụng dưới lg, không phình giao diện máy tính) */
+.touch-target {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+}
+
+@media (min-width: 1024px) {
+    .touch-target {
+        min-width: 0;
+        min-height: 0;
+    }
+}
+
+/* Focus rõ ràng khi dùng bàn phím */
+:focus-visible {
+    outline: 2px solid #006479;
+    outline-offset: 2px;
+}
+
+/* Thanh điều hướng dưới */
+#bottom-nav {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+#bottom-nav .bn-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: 56px;
+    padding: 6px 2px;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #326177;
+    text-align: center;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+#bottom-nav .bn-item.is-active {
+    color: #006479;
+    font-weight: 800;
+}
+
+#bottom-nav .bn-item.is-active > .material-symbols-outlined {
+    font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+#bottom-nav .bn-center .bn-fab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin-top: -22px;
+    border-radius: 9999px;
+    color: #e0f6ff;
+    background: linear-gradient(135deg, #006479, #40cef3);
+    box-shadow: 0 6px 18px rgba(0, 100, 121, 0.35);
+}
+
+/* Dưới lg: chừa chỗ cho thanh điều hướng dưới + vùng an toàn */
+@media (max-width: 1023px) {
+    main {
+        padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px)) !important;
+    }
+
+    .nav-link,
+    .group-header {
+        min-height: 44px;
+    }
+
+    /* Khung chat AI: bottom sheet cao >= 85dvh thay vì hộp nổi 400x560 */
+    #ai-chat-panel {
+        top: auto !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        width: 100% !important;
+        height: 88vh !important;
+        height: 88dvh !important;
+        max-height: 100dvh !important;
+        border-radius: 24px 24px 0 0 !important;
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    #ai-chat-panel button[onclick="toggleChat()"] {
+        width: 44px !important;
+        height: 44px !important;
+    }
+
+    #ai-send-btn {
+        width: 44px !important;
+        height: 44px !important;
+    }
+
+    /* Thông báo nổi không tràn màn hình nhỏ */
+    #info-toast,
+    #health-warning-toast {
+        width: auto !important;
+        left: 12px !important;
+        right: 12px !important;
+        top: 84px !important;
+    }
+
+    #fav-toast {
+        max-width: calc(100vw - 24px);
+        white-space: normal !important;
+        text-align: center;
+        bottom: calc(84px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+
+    #search-suggestion-dropdown {
+        position: fixed !important;
+        top: 80px !important;
+        left: 12px !important;
+        right: 12px !important;
+    }
+}
+
+/* Điện thoại: chữ ô nhập >= 16px để iOS không tự phóng to khi bấm vào */
+@media (max-width: 767px) {
+    input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="hidden"]),
+    select,
+    textarea {
+        font-size: 16px !important;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+        height: 32px;
+        width: 32px;
+        margin-top: -10px;
+    }
+
+    input[type="range"]::-webkit-slider-runnable-track {
+        height: 12px;
+    }
+
+    input[type="range"]::-moz-range-thumb {
+        height: 32px;
+        width: 32px;
+    }
+}
+
+/* Chặn ảnh/video/bảng làm tràn ngang */
+img,
+video,
+canvas,
+svg {
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+/* Tôn trọng giảm chuyển động */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Sao chọn đánh giá: vùng chạm đủ lớn trên điện thoại */
+@media (max-width: 1023px) {
+    .star-select {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 40px;
+        min-height: 44px;
+    }
+}
