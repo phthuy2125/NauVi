@@ -284,17 +284,17 @@ function renderCookingSteps(stepsData, food) {
                     <div class="flex justify-between text-xs font-bold text-on-surface-variant mb-1"><span>Bắt đầu</span><span id="dyn-timer-ptext-${idx}">0% Hoàn thành</span></div>
                     <div class="h-3 bg-white/50 rounded-full overflow-hidden w-full"><div id="dyn-timer-pbar-${idx}" class="bg-gradient-to-r from-primary to-primary-container h-full w-0 rounded-full relative transition-all duration-1000 ease-linear"><div class="absolute right-0 top-0 bottom-0 w-2 bg-white/50 animate-pulse"></div></div></div>
                 </div>
-                <button id="dyn-timer-btn-${idx}" onclick="toggleDynTimer(${idx})" class="w-full md:w-auto px-6 py-3 rounded-full bg-primary-container text-on-primary-container font-black shadow-md hover:bg-primary hover:text-on-primary transition-colors whitespace-nowrap">Bắt đầu</button>
+                <button id="dyn-timer-btn-${idx}" onclick="toggleDynTimer(${idx})" class="w-full md:w-auto min-h-[48px] px-6 py-3 rounded-full bg-primary-container text-on-primary-container font-black shadow-md hover:bg-primary hover:text-on-primary transition-colors whitespace-nowrap">Bắt đầu</button>
             </div>`;
         }
 
         container.innerHTML += `
-            <div class="bg-surface-container-lowest rounded-[2.5rem] p-10 shadow-[0_20px_40px_-15px_rgba(0,100,121,0.1)] relative overflow-hidden group">
+            <div class="bg-surface-container-lowest rounded-[2rem] lg:rounded-[2.5rem] p-5 sm:p-8 lg:p-10 shadow-[0_20px_40px_-15px_rgba(0,100,121,0.1)] relative overflow-hidden group">
                 <div class="absolute -top-10 -right-10 text-[200px] font-black text-surface-container-low opacity-50 select-none z-0">${num}</div>
                 <div class="relative z-10 flex flex-col gap-5">
-                    <div class="flex items-center gap-6 mb-2">
-                        <div class="h-16 w-16 rounded-full bg-gradient-to-br from-primary to-primary-container text-on-primary flex items-center justify-center font-black text-3xl shadow-lg">${num}</div>
-                        <h4 class="text-3xl font-black text-on-surface tracking-tight">${step.title}</h4>
+                    <div class="flex items-center gap-3 lg:gap-6 mb-2">
+                        <div class="shrink-0 h-12 w-12 lg:h-16 lg:w-16 rounded-full bg-gradient-to-br from-primary to-primary-container text-on-primary flex items-center justify-center font-black text-2xl lg:text-3xl shadow-lg">${num}</div>
+                        <h4 class="text-xl lg:text-3xl font-black text-on-surface tracking-tight">${step.title}</h4>
                     </div>
                     <p class="text-lg text-on-surface-variant leading-relaxed font-medium">${step.desc}</p>
                     ${metaBadges ? `<div class="flex flex-wrap gap-3">${metaBadges}</div>` : ''}
@@ -314,7 +314,7 @@ function renderCookingSteps(stepsData, food) {
         ? 'Dùng ly hoặc tô thủy tinh trong suốt giúp tôn lên màu sắc đẹp mắt của món tráng miệng.'
         : 'Dùng đĩa trắng để tôn lên màu sắc món ăn. Rắc thêm mè rang hoặc hành phi giúp tăng hương vị và tính thẩm mỹ.';
     container.innerHTML += `
-        <div class="bg-surface-container-lowest rounded-[2.5rem] p-10 shadow-[0_20px_40px_-15px_rgba(0,100,121,0.1)] relative overflow-hidden group">
+        <div class="bg-surface-container-lowest rounded-[2rem] lg:rounded-[2.5rem] p-5 sm:p-8 lg:p-10 shadow-[0_20px_40px_-15px_rgba(0,100,121,0.1)] relative overflow-hidden group">
             <div class="absolute -top-10 -right-10 text-[200px] font-black text-surface-container-low opacity-50 select-none z-0">${finalNum}</div>
             <div class="relative z-10 flex flex-col gap-5">
                 <div class="flex items-center gap-6 mb-2">

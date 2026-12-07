@@ -300,3 +300,10 @@ img {
 #global-search-input::placeholder {
     text-overflow: ellipsis;
 }
+
+/* Thanh điều khiển nấu ăn: nằm phía trên thanh điều hướng dưới trên điện thoại */
+@media (max-width: 1023px) {
+    .cook-bar {
+        bottom: calc(60px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+}
