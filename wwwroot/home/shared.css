@@ -295,3 +295,8 @@ img {
         min-height: 44px;
     }
 }
+
+/* Placeholder ô tìm kiếm dài: hiện dấu … thay vì bị cắt cụt */
+#global-search-input::placeholder {
+    text-overflow: ellipsis;
+}
