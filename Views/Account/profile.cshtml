@@ -127,15 +127,26 @@
         .toast.success {
             background: #00c853;
         }
+
+        /* Điện thoại: thông báo nằm trên thanh điều hướng dưới */
+        @@media (max-width: 1023px) {
+            .toast {
+                left: 16px;
+                right: 16px;
+                bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+                text-align: center;
+            }
+        }
     </style>
+    <link rel="stylesheet" href="/home/shared.css" />
 </head>
 
-<body class="bg-surface min-h-screen flex overflow-hidden">
+<body class="bg-surface min-h-screen flex overflow-hidden max-w-[100vw]">
     <!-- Emoji Pattern Background Overlay -->
     <div class="fixed inset-0 emoji-pattern-bg pointer-events-none"></div>
     <!-- SideNavBar (đồng bộ với các trang Home) -->
     <aside
-        class="fixed left-0 top-0 h-full flex flex-col p-6 h-screen w-64 border-r-0 bg-sky-50/70 dark:bg-sky-950/70 backdrop-blur-xl z-50">
+        class="hidden lg:flex fixed left-0 top-0 h-full flex-col p-6 h-screen w-64 border-r-0 bg-sky-50/70 dark:bg-sky-950/70 backdrop-blur-xl z-50">
         <div class="mb-10 px-4">
             <h1 class="text-2xl font-black text-sky-900 dark:text-sky-100 tracking-tighter">NauVi</h1>
             <p class="text-[10px] uppercase tracking-widest text-primary font-bold mt-1">Gợi ý món ăn theo sở thích của
@@ -186,15 +197,15 @@
         </div>
     </aside>
     <!-- Main Content Canvas -->
-    <main class="flex-1 h-screen overflow-y-auto relative z-10 px-4 md:px-12 py-8">
+    <main class="flex-1 min-w-0 h-[100dvh] overflow-y-auto overflow-x-hidden relative z-10 px-4 md:px-12 py-6 lg:py-8">
         <!-- Header Section -->
-        <header class="max-w-4xl mx-auto mb-12">
+        <header class="max-w-4xl mx-auto mb-6 lg:mb-12">
             <h2 class="text-3xl md:text-4xl font-extrabold text-on-surface tracking-tight mb-2">Chỉnh sửa tài khoản</h2>
             <p class="text-on-surface-variant body-lg">Cập nhật thông tin cá nhân và tinh chỉnh khẩu vị ẩm thực của bạn
                 để nhận đề xuất tốt nhất.</p>
         </header>
         <!-- Form Bento Layout -->
-        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 mb-24">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 mb-8 lg:mb-24">
             <!-- Section 1: Tài khoản & Bảo mật -->
             <section class="md:col-span-12 lg:col-span-5 flex flex-col gap-6">
                 <div
@@ -230,7 +241,7 @@
                                         class="w-full pl-12 pr-12 py-3 bg-surface-container-low border-none rounded-full focus:ring-2 focus:ring-primary-fixed-dim/30 transition-all text-on-surface"
                                         placeholder="Nhập mật khẩu hiện tại..." type="password" />
                                     <button type="button" onclick="togglePassword('current-password', this)"
-                                        class="absolute right-4 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors">
+                                        class="touch-target absolute right-1 lg:right-4 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors" aria-label="Hiện/ẩn mật khẩu">
                                         <span class="material-symbols-outlined">visibility_off</span>
                                     </button>
                                 </div>
@@ -244,7 +255,7 @@
                                         class="w-full pl-12 pr-12 py-3 bg-surface-container-low border-none rounded-full focus:ring-2 focus:ring-primary-fixed-dim/30 transition-all text-on-surface"
                                         placeholder="••••••••••••" type="password" />
                                     <button type="button" onclick="togglePassword('edit-password', this)"
-                                        class="absolute right-4 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors">
+                                        class="touch-target absolute right-1 lg:right-4 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors" aria-label="Hiện/ẩn mật khẩu">
                                         <span class="material-symbols-outlined">visibility_off</span>
                                     </button>
                                 </div>
@@ -303,7 +314,7 @@
                         </div>
 
                         <button type="button" onclick="document.getElementById('avatar-upload').click()"
-                            class="px-8 py-3 rounded-full bg-tertiary-container text-on-tertiary-container font-bold hover:bg-tertiary hover:text-on-tertiary transition-all active:scale-95 flex items-center gap-2 shadow-md hover:shadow-lg">
+                            class="min-h-[44px] px-8 py-3 rounded-full bg-tertiary-container text-on-tertiary-container font-bold hover:bg-tertiary hover:text-on-tertiary transition-all active:scale-95 flex items-center gap-2 shadow-md hover:shadow-lg">
                             <span class="material-symbols-outlined text-sm">cloud_upload</span>
                             Tải ảnh lên
                         </button>
@@ -312,38 +323,29 @@
             </section>
         </div>
         <!-- Sticky Bottom Actions -->
-        <div class="max-w-4xl mx-auto flex items-center justify-between gap-6 pb-12 sticky bottom-0 z-30 pt-6">
+        <div class="max-w-4xl mx-auto flex items-center justify-between gap-3 lg:gap-6 pb-4 lg:pb-12 sticky bottom-[60px] lg:bottom-0 z-30 pt-4 lg:pt-6 bg-gradient-to-t from-surface via-surface/95 to-transparent lg:bg-none">
             <button onclick="window.history.back()"
-                class="flex items-center gap-2 px-8 py-4 rounded-full bg-surface-container-highest/80 backdrop-blur-md text-on-surface font-bold hover:bg-surface-container-highest transition-all active:scale-95">
+                class="flex items-center whitespace-nowrap min-h-[52px] gap-2 px-5 lg:px-8 py-4 rounded-full bg-surface-container-highest/80 backdrop-blur-md text-on-surface font-bold hover:bg-surface-container-highest transition-all active:scale-95">
                 <span class="material-symbols-outlined">arrow_back</span>
                 Quay lại
             </button>
             <button onclick="saveProfile()"
-                class="flex-1 md:flex-none flex items-center justify-center gap-2 px-12 py-4 rounded-full bg-gradient-to-br from-primary to-primary-container text-white font-extrabold shadow-[0_12px_24px_rgba(0,100,121,0.25)] hover:shadow-[0_16px_32px_rgba(0,100,121,0.35)] transition-all active:scale-95">
+                class="flex-1 md:flex-none whitespace-nowrap min-h-[52px] flex items-center justify-center gap-2 px-6 lg:px-12 py-4 rounded-full bg-gradient-to-br from-primary to-primary-container text-white font-extrabold shadow-[0_12px_24px_rgba(0,100,121,0.25)] hover:shadow-[0_16px_32px_rgba(0,100,121,0.35)] transition-all active:scale-95">
                 Lưu thay đổi
                 <span class="material-symbols-outlined">save</span>
             </button>
         </div>
     </main>
-    <!-- Mobile Bottom NavBar (Visible only on small screens) -->
-    <nav
-        class="md:hidden fixed bottom-0 left-0 right-0 bg-sky-50/70 backdrop-blur-xl px-6 py-4 flex justify-between items-center z-50">
-        <div class="flex flex-col items-center gap-1 text-sky-600">
-            <span class="material-symbols-outlined">explore</span>
-            <span class="text-[10px]">Khám phá</span>
-        </div>
-        <div class="flex flex-col items-center gap-1 text-sky-600">
-            <span class="material-symbols-outlined">favorite</span>
-            <span class="text-[10px]">Yêu thích</span>
-        </div>
-        <div class="flex flex-col items-center gap-1 text-sky-900 font-bold">
-            <span class="material-symbols-outlined">person</span>
-            <span class="text-[10px]">Tài khoản</span>
-        </div>
-        <div class="flex flex-col items-center gap-1 text-sky-600">
-            <span class="material-symbols-outlined">shield_lock</span>
-            <span class="text-[10px]">Bảo mật</span>
-        </div>
+    <!-- Thanh điều hướng dưới (chỉ dưới lg), đồng nhất với _Layout -->
+    <nav id="bottom-nav" aria-label="Điều hướng nhanh"
+        class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-xl border-t border-sky-100 shadow-[0_-4px_20px_rgba(0,100,121,0.08)]">
+        <ul class="grid grid-cols-5 items-end">
+            <li><a href="/Home/Index" class="bn-item"><span class="material-symbols-outlined">home</span><span>Trang chủ</span></a></li>
+            <li><a href="/Home/ListFood" class="bn-item"><span class="material-symbols-outlined">restaurant_menu</span><span>Tất cả món</span></a></li>
+            <li><a href="/Home/FoodRecognition" class="bn-item bn-center" aria-label="Nhận diện qua ảnh"><span class="bn-fab"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">photo_camera</span></span><span>Nhận diện</span></a></li>
+            <li><a href="/Home/Community" class="bn-item"><span class="material-symbols-outlined">forum</span><span>Cộng đồng</span></a></li>
+            <li><a href="/Account/Profile" class="bn-item is-active" aria-current="page"><span class="material-symbols-outlined">person</span><span>Cá nhân</span></a></li>
+        </ul>
     </nav>
 
     <script>

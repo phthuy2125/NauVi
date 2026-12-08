@@ -1,0 +1,20 @@
+{
+ "fooddetail/dt": {
+  "scrollWidth": 375,
+  "innerWidth": 375,
+  "ok": true,
+  "url": "/Home/FoodDetail?id=6a032b731627fa38a2fef6b7"
+ },
+ "fooddetail/tb": {
+  "scrollWidth": 768,
+  "innerWidth": 768,
+  "ok": true,
+  "url": "/Home/FoodDetail?id=6a032b731627fa38a2fef6b7"
+ },
+ "fooddetail/pc": {
+  "scrollWidth": 1440,
+  "innerWidth": 1440,
+  "ok": true,
+  "url": "/Home/FoodDetail?id=6a032b731627fa38a2fef6b7"
+ }
+}

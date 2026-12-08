@@ -2,9 +2,9 @@
     ViewData["Title"] = "Trang chủ";
 }
 
-<div class="pt-28 px-10 space-y-12">
+<div class="pt-24 lg:pt-28 px-4 sm:px-6 lg:px-10 space-y-8 lg:space-y-12">
     <!-- ===== HERO BANNER (dynamic) ===== -->
-    <section id="hero-section" class="relative h-[480px] rounded-xl overflow-hidden group">
+    <section id="hero-section" class="relative h-[440px] sm:h-[480px] rounded-xl overflow-hidden group">
         <!-- Placeholder while loading -->
         <div id="hero-placeholder" class="absolute inset-0 bg-gradient-to-br from-sky-100 to-sky-200 animate-pulse flex items-center justify-center">
             <span class="material-symbols-outlined text-sky-300 text-6xl animate-spin">refresh</span>
@@ -14,12 +14,12 @@
 
     <!-- ===== EXPLORE BY FLAVOR ===== -->
     <section>
-        <div class="flex items-center justify-between mb-8">
-            <h3 class="text-2xl font-black text-on-surface tracking-tight">Khám phá theo hương vị</h3>
-            <a class="text-sm font-bold text-primary flex items-center gap-1" href="/Home/ListFood">Tất cả hương vị
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-6 lg:mb-8">
+            <h3 class="text-xl lg:text-2xl font-black text-on-surface tracking-tight">Khám phá theo hương vị</h3>
+            <a class="text-sm font-bold text-primary flex items-center gap-1 min-h-[44px] lg:min-h-0" href="/Home/ListFood">Tất cả hương vị
                 <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
         </div>
-        <div class="grid grid-cols-4 gap-6" id="flavor-cards-grid">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6" id="flavor-cards-grid">
             <!-- Card: Cay & Đậm đà -->
             <div class="flavor-card group cursor-pointer rounded-xl transition-all duration-300"
                 data-taste="cay,spicy,đậm đà,dam da"
@@ -30,7 +30,7 @@
                     <img alt="Cay & Đậm đà"
                         class="w-full h-full object-cover transition-transform group-hover:scale-110"
                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuADuBiX9Zgg9TigxVn8Bs6gbDNd2vH5y5esFZr9CsLqYWvKxRvdTy3jS6kIzfycmdP6aoAYuNNi3-lyP5plJBFDrMr_zATbkYPZLA3IBkvTPzdr06J0ZvG99shycih5L2T7zK254KFay7nci1x6EHlOi9jQTYVGfZaJ9hmjy8FHXx2byKOTNJzMJ-yWKYaMNsqmcjhbmWfRykw0J9zum6ZexUIryFO93Xhg4NEIxTbE0VPNjbEUUI523ufIn3heftSU6jYlHXtFEA" />
-                    <div class="absolute inset-0 bg-gradient-to-t from-tertiary-dim/80 to-transparent flex items-end p-6">
+                    <div class="absolute inset-0 bg-gradient-to-t from-tertiary-dim/80 to-transparent flex items-end p-4 lg:p-6">
                         <span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
                     </div>
                     <!-- Checkmark khi được chọn -->
@@ -38,7 +38,7 @@
                         <span class="material-symbols-outlined text-orange-500 text-sm" style="font-variation-settings:'FILL' 1">check_circle</span>
                     </div>
                 </div>
-                <h4 class="text-lg font-bold text-on-surface group-hover:text-orange-600 transition-colors">Cay & Đậm đà</h4>
+                <h4 class="text-base lg:text-lg font-bold text-on-surface group-hover:text-orange-600 transition-colors">Cay & Đậm đà</h4>
                 <p class="text-xs text-outline font-medium">Mạnh mẽ, cay nóng và phức hợp</p>
             </div>
             <!-- Card: Ngọt & Thanh mát -->
@@ -51,14 +51,14 @@
                     <img alt="Ngọt & Thanh mát"
                         class="w-full h-full object-cover transition-transform group-hover:scale-110"
                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqbSxu7fyoraXe0GdLXhsnt2OLV2W6MWiQGYpIZtUQ9TejT_eGYyWOHpyb7nrekSzrzUFbC66BBKxxgA-Tp5QrTOI68KdD2H-Wgzk8iEZbVEQtXMqwbVaFHEXlK3wPFYEWB2MiZ9UBz9C__TTMpA-o0rQlkJ6A7Rrq2tnAWgj2CfPzEAlC6NK4ayGQar01F525vjnKwSCwQIrASIo8-_puapQeyvheI3lMssVJy5zPaLaC14t8d6MvZXZVeSrAUPKAdxq_xzCjdA" />
-                    <div class="absolute inset-0 bg-gradient-to-t from-secondary/80 to-transparent flex items-end p-6">
+                    <div class="absolute inset-0 bg-gradient-to-t from-secondary/80 to-transparent flex items-end p-4 lg:p-6">
                         <span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">icecream</span>
                     </div>
                     <div class="flavor-check absolute top-3 left-3 w-7 h-7 bg-white rounded-full flex items-center justify-center shadow-lg opacity-0 scale-75 transition-all duration-300">
                         <span class="material-symbols-outlined text-pink-500 text-sm" style="font-variation-settings:'FILL' 1">check_circle</span>
                     </div>
                 </div>
-                <h4 class="text-lg font-bold text-on-surface group-hover:text-pink-500 transition-colors">Ngọt & Thanh mát</h4>
+                <h4 class="text-base lg:text-lg font-bold text-on-surface group-hover:text-pink-500 transition-colors">Ngọt & Thanh mát</h4>
                 <p class="text-xs text-outline font-medium">Tinh tế, hương hoa và tươi sáng</p>
             </div>
             <!-- Card: Mặn & Đậm đà -->
@@ -71,14 +71,14 @@
                     <img alt="Mặn & Đậm đà"
                         class="w-full h-full object-cover transition-transform group-hover:scale-110"
                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnATPerzQuiHvjrppyV6v6DlGziy5b-JObRDunyud6zDLCGUbhWa86s290YgGF8PQbBwL-um1YESmHlr26NNb0EJLNjQVzHxSlVc7gn0rb6abWonT-qmgo4RcZh00_8-I07AMVGOyoR8XXqE1laQHEZjsBeJJmSU-1PHNSkOwLVCYNH27RqpRsWLmqogr2ae-BaERegKaI-QZ8vHh5ppGpGzceQ890LUIRHvD4z0kCgOEzb7DX3TBeosJy6tgUWg6xPoxv-mUn4A" />
-                    <div class="absolute inset-0 bg-gradient-to-t from-primary-dim/80 to-transparent flex items-end p-6">
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary-dim/80 to-transparent flex items-end p-4 lg:p-6">
                         <span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">ramen_dining</span>
                     </div>
                     <div class="flavor-check absolute top-3 left-3 w-7 h-7 bg-white rounded-full flex items-center justify-center shadow-lg opacity-0 scale-75 transition-all duration-300">
                         <span class="material-symbols-outlined text-sky-500 text-sm" style="font-variation-settings:'FILL' 1">check_circle</span>
                     </div>
                 </div>
-                <h4 class="text-lg font-bold text-on-surface group-hover:text-sky-600 transition-colors">Mặn & Đậm đà</h4>
+                <h4 class="text-base lg:text-lg font-bold text-on-surface group-hover:text-sky-600 transition-colors">Mặn & Đậm đà</h4>
                 <p class="text-xs text-outline font-medium">Giàu vị umami, đậm đà, sâu lắng</p>
             </div>
             <!-- Card: Nhẹ nhàng & Tươi mới -->
@@ -91,14 +91,14 @@
                     <img alt="Nhẹ nhàng & Tươi mới"
                         class="w-full h-full object-cover transition-transform group-hover:scale-110"
                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzDtBJqiatfpCsXZdXk4rNI9Td1H_ugqnDuRYfAQB195nTyk60jBDs-4ECe9xd6w4pEElHhW_spgoGqjSiInX8OZH5rEWil4BvJBAHUDyeQkymqhqMgKPLtZ-gsSf4kHPUtFIMwYxtoGLQyB5r-Rntm5QALpFm_SXSknsVBy9787VhCgg53Wv7Vz3MazEftdHpKgZO3ykqeo--8Fdr99fqBN7twm87rcIC4g3Q34A6t_-i6Epx2Mg5_LzEDuJjWR_RyiULdAhaFQ" />
-                    <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-6">
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-4 lg:p-6">
                         <span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">eco</span>
                     </div>
                     <div class="flavor-check absolute top-3 left-3 w-7 h-7 bg-white rounded-full flex items-center justify-center shadow-lg opacity-0 scale-75 transition-all duration-300">
                         <span class="material-symbols-outlined text-emerald-500 text-sm" style="font-variation-settings:'FILL' 1">check_circle</span>
                     </div>
                 </div>
-                <h4 class="text-lg font-bold text-on-surface group-hover:text-emerald-600 transition-colors">Nhẹ nhàng & Tươi mới</h4>
+                <h4 class="text-base lg:text-lg font-bold text-on-surface group-hover:text-emerald-600 transition-colors">Nhẹ nhàng & Tươi mới</h4>
                 <p class="text-xs text-outline font-medium">Thanh đạm, vị cam chanh và sạch sẽ</p>
             </div>
         </div>
@@ -107,21 +107,21 @@
         <div id="flavor-result-panel"
             style="max-height:0; overflow:hidden; transition:max-height 0.5s cubic-bezier(0.4,0,0.2,1), opacity 0.4s ease; opacity:0;"
             class="mt-0">
-            <div class="mt-8 bg-surface-container-lowest rounded-2xl p-8 border border-sky-100">
+            <div class="mt-6 lg:mt-8 bg-surface-container-lowest rounded-2xl p-4 sm:p-6 lg:p-8 border border-sky-100">
                 <!-- Panel header -->
-                <div class="flex items-center justify-between mb-6">
-                    <div class="flex items-center gap-3">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+                    <div class="flex flex-wrap items-center gap-3">
                         <div id="flavor-panel-dot" class="w-3 h-3 rounded-full bg-primary"></div>
                         <h4 class="text-xl font-black text-on-surface" id="flavor-panel-title">Món ăn theo khẩu vị</h4>
                         <span class="text-sm text-outline font-medium" id="flavor-panel-count"></span>
                     </div>
                     <button onclick="closeFlavorsPanel()"
-                        class="flex items-center gap-1 text-sm text-outline hover:text-on-surface font-bold transition-colors px-3 py-1.5 rounded-full hover:bg-surface-container">
+                        class="flex items-center gap-1 text-sm text-outline hover:text-on-surface font-bold transition-colors px-3 py-1.5 min-h-[44px] lg:min-h-0 rounded-full hover:bg-surface-container">
                         <span class="material-symbols-outlined text-sm">close</span> Đóng
                     </button>
                 </div>
                 <!-- Food cards -->
-                <div id="flavor-result-grid" class="grid grid-cols-3 gap-6">
+                <div id="flavor-result-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-6">
                     <!-- populated by JS -->
                 </div>
             </div>
@@ -130,9 +130,9 @@
 
     <!-- ===== DAILY PERSONALIZED SUGGESTIONS ===== -->
     <section>
-        <div class="flex items-center justify-between mb-8">
+        <div class="flex items-center justify-between mb-6 lg:mb-8">
             <div>
-                <h3 class="text-2xl font-black text-on-surface tracking-tight flex items-center gap-3">
+                <h3 class="text-xl lg:text-2xl font-black text-on-surface tracking-tight flex flex-wrap items-center gap-2 lg:gap-3">
                     Gợi ý cá nhân hóa hàng ngày
                     <span id="time-status"></span>
                 </h3>
@@ -141,27 +141,27 @@
                 </p>
             </div>
         </div>
-        <div id="daily-suggestions" class="grid grid-cols-3 gap-8">
-            <div class="col-span-3 text-center py-10 text-outline animate-pulse">
+        <div id="daily-suggestions" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-8">
+            <div class="col-span-full text-center py-10 text-outline animate-pulse">
                 Đang phân tích khẩu vị của bạn...
             </div>
         </div>
     </section>
 
     <!-- ===== CTA: UPDATE TASTE PROFILE ===== -->
-    <section class="relative bg-secondary-container rounded-xl overflow-hidden p-12 flex items-center justify-between">
+    <section class="relative bg-secondary-container rounded-xl overflow-hidden p-6 sm:p-8 lg:p-12 flex items-center justify-between">
         <div class="absolute -right-20 -top-20 w-80 h-80 bg-secondary-fixed opacity-50 blur-[80px] rounded-full"></div>
         <div class="relative z-10 max-w-xl">
-            <h3 class="text-3xl font-black text-on-secondary-container leading-tight mb-4">
+            <h3 class="text-2xl lg:text-3xl font-black text-on-secondary-container leading-tight lg:leading-tight mb-4">
                 Khẩu vị của chúng tôi có khớp với bạn không?
             </h3>
-            <p class="text-on-secondary-fixed-variant font-medium text-lg mb-8">
+            <p class="text-on-secondary-fixed-variant font-medium text-base lg:text-lg mb-6 lg:mb-8">
                 Càng hiểu rõ về các loại gia vị và kết cấu yêu thích của bạn, chúng tôi càng có thể chuẩn bị
                 trải nghiệm 'Bistro bay bổng' tốt hơn.
             </p>
             <a href="/Home/TasteProfile">
                 <button
-                    class="px-8 py-4 bg-on-secondary-container text-white rounded-full font-bold shadow-xl shadow-secondary/20 flex items-center gap-2 group hover:gap-4 transition-all">
+                    class="px-6 lg:px-8 py-4 bg-on-secondary-container text-white rounded-full font-bold shadow-xl shadow-secondary/20 flex items-center gap-2 group hover:gap-4 transition-all">
                     Cập nhật hồ sơ khẩu vị
                     <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
                 </button>
@@ -231,7 +231,7 @@
 
                     // Tags HTML
                     const tagsHtml = tasteArr.slice(0, 3).map(t =>
-                        `<span class="px-5 py-2 bg-white/10 backdrop-blur-md rounded-full border border-white/20 text-sm font-semibold capitalize">${t}</span>`
+                        `<span class="px-4 lg:px-5 py-1.5 lg:py-2 bg-white/10 backdrop-blur-md rounded-full border border-white/20 text-sm font-semibold capitalize">${t}</span>`
                     ).join('');
 
                     heroSection.innerHTML = `
@@ -239,18 +239,18 @@
                             class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                             src="${imgSrc}" />
                         <div class="absolute inset-0 bg-gradient-to-t from-on-surface via-on-surface/40 to-transparent"></div>
-                        <div class="absolute bottom-0 left-0 p-12 w-full flex justify-between items-end">
+                        <div class="absolute bottom-0 left-0 p-5 sm:p-8 lg:p-12 w-full flex flex-col lg:flex-row justify-between items-start lg:items-end gap-4">
                             <div class="max-w-2xl text-on-primary">
-                                <div class="inline-flex items-center gap-2 px-4 py-1.5 ${badgeBg} rounded-full mb-6">
+                                <div class="inline-flex items-center gap-2 px-4 py-1.5 ${badgeBg} rounded-full mb-3 lg:mb-6">
                                     <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
                                     <span class="text-xs font-bold tracking-wider uppercase">${badgeText}</span>
                                 </div>
-                                <h2 class="text-5xl font-black tracking-tighter mb-4 leading-tight">${foodName}</h2>
-                                <p class="text-lg text-surface-container-low font-medium mb-8 leading-relaxed">${foodDesc}</p>
-                                <div class="flex gap-4">${tagsHtml}</div>
+                                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tighter mb-3 lg:mb-4 leading-tight lg:leading-tight">${foodName}</h2>
+                                <p class="text-sm sm:text-base lg:text-lg text-surface-container-low font-medium mb-4 lg:mb-8 leading-relaxed lg:leading-relaxed line-clamp-3 lg:line-clamp-none">${foodDesc}</p>
+                                <div class="flex flex-wrap gap-2 lg:gap-4">${tagsHtml}</div>
                             </div>
                             <a href="/Home/CookMode?id=${featured.id || featured._id || ''}">
-                                <button class="px-10 py-5 bg-white text-primary rounded-full font-extrabold text-lg shadow-2xl hover:bg-primary-container hover:text-on-primary-container transition-all">
+                                <button class="px-8 lg:px-10 py-4 lg:py-5 whitespace-nowrap bg-white text-primary rounded-full font-extrabold text-base lg:text-lg shadow-2xl hover:bg-primary-container hover:text-on-primary-container transition-all">
                                     Xem chi tiết
                                 </button>
                             </a>
@@ -305,9 +305,9 @@
                         ).join('');
 
                         const cardHtml = `
-                            <div class="bg-surface-container-lowest p-5 rounded-xl transition-shadow hover:shadow-2xl hover:shadow-primary/5" id="food-card-${foodId}">
-                                <div class="relative h-64 rounded-lg overflow-hidden mb-5">
-                                    <img alt="${foodName}" class="w-full h-full object-cover" src="${foodImg}" />
+                            <div class="bg-surface-container-lowest p-4 sm:p-5 rounded-xl transition-shadow hover:shadow-2xl hover:shadow-primary/5" id="food-card-${foodId}">
+                                <div class="relative h-52 sm:h-64 rounded-lg overflow-hidden mb-5">
+                                    <img alt="${foodName}" loading="lazy" decoding="async" class="w-full h-full object-cover" src="${foodImg}" />
                                     <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-black text-primary shadow-lg flex items-center gap-1">
                                         <span class="material-symbols-outlined text-sm text-yellow-500" style="font-variation-settings: 'FILL' 1;">star</span>
                                         ${foodRating}
@@ -318,7 +318,7 @@
                                         <h5 class="text-xl font-bold line-clamp-1" title="${foodName}">${foodName}</h5>
                                         <p class="text-xs text-outline font-medium line-clamp-1">${foodRestaurant}</p>
                                     </div>
-                                    <button class="fav-btn text-outline-variant hover:text-red-500 transition-all duration-300"
+                                    <button class="fav-btn touch-target -mr-2 text-outline-variant hover:text-red-500 transition-all duration-300"
                                         id="fav-btn-${foodId}"
                                         title="Thêm vào yêu thích"
                                         onclick="toggleFavorite(this, {id:'${foodId}', name:'${foodName.replace(/'/g,"\\'").replace(/"/g,'&quot;')}'})">
@@ -339,7 +339,7 @@
                         if (favBtn) applyFavoriteState(favBtn, foodId);
                     });
                 } else {
-                    suggestionsContainer.innerHTML = '<div class="col-span-3 text-center py-10 text-outline">Chưa có dữ liệu món ăn. Hãy chạy lệnh seed để thêm dữ liệu.</div>';
+                    suggestionsContainer.innerHTML = '<div class="col-span-full text-center py-10 text-outline">Chưa có dữ liệu món ăn. Hãy chạy lệnh seed để thêm dữ liệu.</div>';
                 }
 
                 // Lấy timeStatus từ API /api/foods/all
@@ -353,7 +353,7 @@
 
             } catch (err) {
                 console.error('Lỗi tải gợi ý trang chủ:', err);
-                suggestionsContainer.innerHTML = '<div class="col-span-3 text-center py-10 text-red-500">Lỗi kết nối máy chủ. Vui lòng thử lại sau.</div>';
+                suggestionsContainer.innerHTML = '<div class="col-span-full text-center py-10 text-red-500">Lỗi kết nối máy chủ. Vui lòng thử lại sau.</div>';
                 heroSection.innerHTML = `
                     <div class="absolute inset-0 bg-gradient-to-br from-sky-700 to-primary flex items-center justify-center">
                         <div class="text-center text-white">
@@ -408,10 +408,10 @@
 
             title.textContent = `Món ăn: ${label}`;
             count.textContent = '';
-            grid.innerHTML = `<div class="col-span-3 text-center py-8 animate-pulse text-outline">Đang tìm món phù hợp...</div>`;
+            grid.innerHTML = `<div class="col-span-full text-center py-8 animate-pulse text-outline">Đang tìm món phù hợp...</div>`;
 
             // Mở panel
-            panel.style.maxHeight = '900px';
+            panel.style.maxHeight = '3000px';
             panel.style.opacity = '1';
             panel.style.marginTop = '2rem';
 
@@ -425,7 +425,7 @@
                     const data = await res.json();
                     _cachedAllFoods = data.foods || [];
                 } catch {
-                    grid.innerHTML = '<div class="col-span-3 text-center py-8 text-red-500">Lỗi tải dữ liệu món ăn.</div>';
+                    grid.innerHTML = '<div class="col-span-full text-center py-8 text-red-500">Lỗi tải dữ liệu món ăn.</div>';
                     return;
                 }
             }
@@ -447,7 +447,7 @@
             count.textContent = matched.length > 0 ? `(${matched.length} món tìm thấy)` : '';
 
             if (top3.length === 0) {
-                grid.innerHTML = `<div class="col-span-3 text-center py-8 text-outline">
+                grid.innerHTML = `<div class="col-span-full text-center py-8 text-outline">
                     <span class="material-symbols-outlined text-4xl block mb-2">sentiment_dissatisfied</span>
                     Không tìm thấy món nào phù hợp với "<strong>${label}</strong>" trong hệ thống.
                 </div>`;
@@ -470,7 +470,7 @@
                 grid.insertAdjacentHTML('beforeend', `
                     <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-sky-50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
                         <div class="relative h-48">
-                            <img src="${fImg}" alt="${fName}" class="w-full h-full object-cover" />
+                            <img src="${fImg}" alt="${fName}" loading="lazy" decoding="async" class="w-full h-full object-cover" />
                             <div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2.5 py-1 rounded-full text-xs font-black text-primary flex items-center gap-1 shadow">
                                 <span class="material-symbols-outlined text-sm text-yellow-500" style="font-variation-settings:'FILL' 1">star</span>
                                 ${fRating}
@@ -483,13 +483,13 @@
                             <div class="flex flex-wrap gap-1.5 mb-4">${tasteHtml}</div>
 
                             <div class="flex gap-2">
-                                <button class="fav-btn flex-none w-10 h-10 flex items-center justify-center rounded-full bg-sky-50 hover:bg-red-50 transition-all text-outline-variant hover:text-red-500"
+                                <button class="fav-btn flex-none w-11 h-11 flex items-center justify-center rounded-full bg-sky-50 hover:bg-red-50 transition-all text-outline-variant hover:text-red-500"
                                     id="fav-btn-fp-${fId}"
                                     title="Thêm vào yêu thích"
                                     onclick="toggleFavorite(this, {id:'${fId}', name:'${fName.replace(/'/g,"\\'").replace(/"/g,'&quot;')}'})">
                                     <span class="material-symbols-outlined text-lg">favorite</span>
                                 </button>
-                                <button class="flex-1 py-2.5 bg-sky-50 text-primary font-bold rounded-full hover:bg-primary hover:text-on-primary transition-all text-sm"
+                                <button class="flex-1 min-h-[44px] py-2.5 bg-sky-50 text-primary font-bold rounded-full hover:bg-primary hover:text-on-primary transition-all text-sm"
                                     onclick="window.location.href='/Home/CookMode?id=${fId}'">
                                     Xem chi tiết
                                 </button>

@@ -2,11 +2,17 @@
     ViewData["Title"] = "Tất cả món ăn";
 }
 
-<div class="pt-24 px-8 pb-12 flex gap-8">
+<div class="pt-24 px-4 sm:px-6 lg:px-8 pb-12 flex flex-col lg:flex-row gap-4 lg:gap-8">
     <!-- Inner Sidebar Filter Section -->
-    <aside class="w-72 flex-shrink-0">
-        <div class="bg-surface-container-lowest rounded-xl p-6 sticky top-28 shadow-sm">
-            <h2 class="text-lg font-extrabold text-on-surface mb-6 flex items-center gap-2">
+    <aside class="w-full lg:w-72 flex-shrink-0">
+        <!-- Nút mở bộ lọc (chỉ điện thoại / máy tính bảng) -->
+        <button type="button" id="btn-toggle-filter" aria-expanded="false" aria-controls="filter-panel"
+            class="lg:hidden w-full min-h-[48px] flex items-center justify-between gap-2 px-5 py-3 bg-surface-container-lowest rounded-full shadow-sm font-bold text-on-surface">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">filter_list</span> Bộ lọc tìm kiếm</span>
+            <span id="filter-chevron" class="material-symbols-outlined transition-transform">expand_more</span>
+        </button>
+        <div id="filter-panel" class="hidden lg:block mt-3 lg:mt-0 bg-surface-container-lowest rounded-xl p-5 lg:p-6 lg:sticky lg:top-28 shadow-sm">
+            <h2 class="hidden lg:flex text-lg font-extrabold text-on-surface mb-6 items-center gap-2">
                 <span class="material-symbols-outlined text-primary">filter_list</span>
                 Bộ lọc tìm kiếm
             </h2>
@@ -59,56 +65,56 @@
         </div>
     </aside>
     <!-- Product Grid Area -->
-    <div class="flex-1">
+    <div class="flex-1 min-w-0">
         <!-- Featured Banner (Bento Style) -->
-        <div class="grid grid-cols-3 gap-6 mb-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6 mb-8 lg:mb-10">
             <div
-                class="col-span-2 relative h-64 rounded-xl overflow-hidden group cursor-pointer shadow-lg shadow-sky-100">
+                class="md:col-span-2 relative h-48 md:h-64 rounded-xl overflow-hidden group cursor-pointer shadow-lg shadow-sky-100">
                 <img alt="Healthy salad bowl"
                     class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     data-alt="Vibrant healthy salad bowl with salmon, avocado, and kale shot from above with natural morning light"
                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWaciownqds8Ysg15U0UDf6jIqworEbOngdz2zksqmWWQr8Jkc4QwPT2y5CvCO6dpD7W-pGYSirZhFvWo7KAxgQAw-PVgnPrFGtEK0sTLTPOIWI6Krf2dPnsKdl4BT_YYqhyKptyBfzisdhqZtnzE5u2JatR9Nly-Md5oT3oI3T17VEK6vrJ6dOpWAE2BgWLyqE6ANDpDzcBHnUMmLr82bh706XxGPd7cv4hd935bjthafIb8qwHUbuK6-lJq5ZCB0hICjqX3arQ" />
                 <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                <div class="absolute bottom-6 left-8">
+                <div class="absolute bottom-4 left-5 right-5 md:bottom-6 md:left-8 md:right-auto">
                     <span
                         class="bg-secondary text-white px-3 py-1 rounded-full text-xs font-bold mb-3 inline-block">GỢI Ý HÔM NAY</span>
-                    <h3 class="text-white text-3xl font-extrabold tracking-tight">Thực Đơn Xanh Mướt</h3>
+                    <h3 class="text-white text-2xl md:text-3xl font-extrabold tracking-tight">Thực Đơn Xanh Mướt</h3>
                     <p class="text-white/80 font-medium">Khám phá các món Salad thanh mát, tốt cho sức khỏe</p>
                 </div>
             </div>
             <div
-                class="bg-primary text-on-primary rounded-xl p-8 flex flex-col justify-center items-center text-center shadow-lg shadow-sky-200">
+                class="bg-primary text-on-primary rounded-xl p-6 md:p-8 flex flex-col justify-center items-center text-center shadow-lg shadow-sky-200">
                 <span class="material-symbols-outlined text-5xl mb-4"
                     style="font-variation-settings: 'FILL' 1;">restaurant_menu</span>
                 <h4 class="text-xl font-bold mb-2">Gợi ý riêng cho bạn</h4>
                 <p class="text-sm opacity-90 mb-6">Dựa trên những món bạn đã thích tuần qua</p>
                 <a href="/Home/IngredSuggestion">
                     <button
-                        class="bg-white text-primary px-6 py-2.5 rounded-full font-bold text-sm hover:bg-sky-50 transition-colors">Khám
+                        class="bg-white text-primary px-6 py-2.5 min-h-[44px] lg:min-h-0 rounded-full font-bold text-sm hover:bg-sky-50 transition-colors">Khám
                         phá ngay</button>
                 </a>
             </div>
         </div>
         <!-- Product Header -->
-        <div class="flex justify-between items-end mb-8">
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4 mb-6 lg:mb-8">
             <div>
-                <h1 class="text-3xl font-black text-sky-900 tracking-tight">Tất cả sản phẩm</h1>
+                <h1 class="text-2xl lg:text-3xl font-black text-sky-900 tracking-tight">Tất cả sản phẩm</h1>
                 <p class="text-sky-600 font-medium">Tìm thấy <span id="total-items">0</span> món ăn phù hợp</p>
             </div>
-            <div class="flex gap-3">
-                <button id="btn-sort-taste" class="px-4 py-2 bg-white border border-sky-100 rounded-full text-sky-700 font-bold text-sm shadow-sm hover:border-primary/50 transition-all flex items-center gap-2 active:scale-95">
+            <div class="flex flex-wrap gap-2 lg:gap-3">
+                <button id="btn-sort-taste" class="min-h-[44px] lg:min-h-0 px-4 py-2 bg-white border border-sky-100 rounded-full text-sky-700 font-bold text-sm shadow-sm hover:border-primary/50 transition-all flex items-center gap-2 active:scale-95">
                     <span class="material-symbols-outlined text-[18px]">favorite</span> Khẩu vị
                 </button>
-                <button id="btn-sort-asc" class="px-4 py-2 bg-white border border-sky-100 rounded-full text-sky-700 font-bold text-sm shadow-sm hover:border-primary/50 transition-all flex items-center gap-2 active:scale-95">
+                <button id="btn-sort-asc" class="min-h-[44px] lg:min-h-0 px-4 py-2 bg-white border border-sky-100 rounded-full text-sky-700 font-bold text-sm shadow-sm hover:border-primary/50 transition-all flex items-center gap-2 active:scale-95">
                     <span class="material-symbols-outlined text-[18px]">trending_down</span> Giá thấp
                 </button>
-                <button id="btn-sort-desc" class="px-4 py-2 bg-white border border-sky-100 rounded-full text-sky-700 font-bold text-sm shadow-sm hover:border-primary/50 transition-all flex items-center gap-2 active:scale-95">
+                <button id="btn-sort-desc" class="min-h-[44px] lg:min-h-0 px-4 py-2 bg-white border border-sky-100 rounded-full text-sky-700 font-bold text-sm shadow-sm hover:border-primary/50 transition-all flex items-center gap-2 active:scale-95">
                     <span class="material-symbols-outlined text-[18px]">trending_up</span> Giá cao
                 </button>
             </div>
         </div>
         <!-- Grid -->
-        <div id="food-grid-container" class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+        <div id="food-grid-container" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4 lg:gap-8">
             <!-- Data will be loaded here dynamically -->
             <div class="col-span-full text-center py-10 text-sky-600 font-bold">
                 <span class="material-symbols-outlined animate-spin text-4xl mb-4">refresh</span>
@@ -116,7 +122,7 @@
             </div>
         </div>
         <!-- Pagination -->
-        <div class="mt-12 flex justify-center items-center gap-3" id="pagination-container">
+        <div class="mt-10 lg:mt-12 flex flex-wrap justify-center items-center gap-2 lg:gap-3" id="pagination-container">
         </div>
     </div>
 </div>
@@ -262,7 +268,7 @@
                         const cardHtml = `
                         <div class="bg-white rounded-[2.5rem] p-4 shadow-sm border border-sky-50 group hover:shadow-xl transition-all">
                             <div class="relative h-48 mb-4">
-                                <img alt="${food.name}" class="w-full h-full object-cover rounded-[2rem] transition-transform duration-300 group-hover:scale-[1.02]" src="${food.imageUrl || 'https://via.placeholder.com/500'}" />
+                                <img alt="${food.name}" loading="lazy" decoding="async" class="w-full h-full object-cover rounded-[2rem] transition-transform duration-300 group-hover:scale-[1.02]" src="${food.imageUrl || 'https://via.placeholder.com/500'}" />
                                 ${tasteMatchBadge}
                                 ${priceSourceBadge}
                                 <div class="absolute top-4 right-4 bg-white px-3 py-1.5 rounded-full flex items-center gap-1 shadow-sm">
@@ -276,7 +282,7 @@
                                         <h3 class="text-xl font-black text-sky-950 line-clamp-1" title="${food.name}">${food.name}</h3>
                                         <p class="text-xs font-medium text-slate-500 mt-1">${food.category || 'Món ngon'}</p>
                                     </div>
-                                    <button class="fav-btn text-sky-300 hover:text-red-500 transition-all duration-300 mt-1"
+                                    <button class="fav-btn touch-target -mr-2 text-sky-300 hover:text-red-500 transition-all duration-300 mt-1"
                                         id="fav-btn-${food._id || food.id}"
                                         title="Thêm vào yêu thích"
                                         onclick="toggleFavorite(this, {id:'${food._id || food.id}', name:'${(food.name||'').replace(/'/g,"\\'").replace(/"/g,'&quot;')}'})">
@@ -435,5 +441,23 @@
                 });
             };
         });
+    
+        // Bộ lọc dạng thu gọn trên điện thoại / máy tính bảng
+        (function () {
+            const btn = document.getElementById('btn-toggle-filter');
+            const panel = document.getElementById('filter-panel');
+            const chev = document.getElementById('filter-chevron');
+            if (!btn || !panel) return;
+            function setOpen(open) {
+                panel.classList.toggle('hidden', !open);
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                if (chev) chev.style.transform = open ? 'rotate(180deg)' : '';
+            }
+            btn.addEventListener('click', () => setOpen(panel.classList.contains('hidden')));
+            ['btn-apply-filter', 'btn-clear-filter'].forEach(id => {
+                const b = document.getElementById(id);
+                if (b) b.addEventListener('click', () => { if (window.innerWidth < 1024) setOpen(false); });
+            });
+        })();
     </script>
 }
