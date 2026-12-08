@@ -152,7 +152,7 @@
     <section class="relative bg-secondary-container rounded-xl overflow-hidden p-6 sm:p-8 lg:p-12 flex items-center justify-between">
         <div class="absolute -right-20 -top-20 w-80 h-80 bg-secondary-fixed opacity-50 blur-[80px] rounded-full"></div>
         <div class="relative z-10 max-w-xl">
-            <h3 class="text-2xl lg:text-3xl font-black text-on-secondary-container leading-tight mb-4">
+            <h3 class="text-2xl lg:text-3xl font-black text-on-secondary-container leading-tight lg:leading-tight mb-4">
                 Khẩu vị của chúng tôi có khớp với bạn không?
             </h3>
             <p class="text-on-secondary-fixed-variant font-medium text-base lg:text-lg mb-6 lg:mb-8">
@@ -245,8 +245,8 @@
                                     <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
                                     <span class="text-xs font-bold tracking-wider uppercase">${badgeText}</span>
                                 </div>
-                                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tighter mb-3 lg:mb-4 leading-tight">${foodName}</h2>
-                                <p class="text-sm sm:text-base lg:text-lg text-surface-container-low font-medium mb-4 lg:mb-8 leading-relaxed line-clamp-3 lg:line-clamp-none">${foodDesc}</p>
+                                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tighter mb-3 lg:mb-4 leading-tight lg:leading-tight">${foodName}</h2>
+                                <p class="text-sm sm:text-base lg:text-lg text-surface-container-low font-medium mb-4 lg:mb-8 leading-relaxed lg:leading-relaxed line-clamp-3 lg:line-clamp-none">${foodDesc}</p>
                                 <div class="flex flex-wrap gap-2 lg:gap-4">${tagsHtml}</div>
                             </div>
                             <a href="/Home/CookMode?id=${featured.id || featured._id || ''}">
