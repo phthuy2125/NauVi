@@ -52,7 +52,7 @@ Kiểm tra mức phần tử (không chỉ `scrollWidth`) vì `overflow-x-hidden
 - Tương tác (Playwright, 18/18 đạt): drawer mở bằng nút ☰, đóng bằng Esc / chạm lớp phủ / bấm liên kết, `aria-expanded` đổi đúng, khoá cuộn nền; chat dạng bottom sheet ở 375px (rộng 375, cao ≥ 85dvh) gửi/nhận được tin nhắn và đóng được; ở 1440px sidebar cố định, không có thanh dưới/hamburger, chat giữ 400x560; ở 768px sidebar là drawer và có thanh dưới.
 - Luồng nhận diện ảnh trên giả lập điện thoại (AI ở chế độ `mock`): chọn ảnh từ thư viện, xem trước, nhận diện, ra 3 thẻ kết quả, không tràn ngang; nút chính cao 56px.
 - Vùng chạm và cỡ chữ ô nhập: đo lại sau khi sửa; các nút còn nhỏ là liên kết chữ nằm trong câu hoặc liên kết "Bỏ qua điều hướng" (ẩn cho đến khi focus).
-- Máy tính ≥ 1024px: so ảnh trước/sau (độ lệch trung bình trên thang 255): hầu hết trang ≤ 0,31; ListFood 0,14; FoodDetail 1,52 (nguyên nhân chưa xác định được, cần xem lại bằng mắt, chưa chạy lại sau lần sửa line-height vì server dev đã dừng); Community 3,18 (do dữ liệu bài đăng khác nhau giữa hai lần chụp); Index ≈14 (banner món nổi bật chọn ngẫu nhiên mỗi lần tải).
+- Máy tính ≥ 1024px: so ảnh trước/sau (độ lệch trung bình trên thang 255): hầu hết trang ≤ 0,31; ListFood 0,14; FoodDetail 0,02 (trước đó 1,52 do line-height bị ghi đè, đã sửa bằng lg:leading-* và chụp lại); Community 3,18 (do dữ liệu bài đăng khác nhau giữa hai lần chụp); Index ≈14 (banner món nổi bật chọn ngẫu nhiên mỗi lần tải).
 - `dotnet test tests/FoodWiseAi.Tests`: 34/34 đạt.
 
 ## 4. Chưa làm được / chưa chắc (nói thật)
