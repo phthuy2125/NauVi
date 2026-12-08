@@ -1,18 +1,20 @@
 """Tải ảnh món ăn có giấy phép mở từ Wikimedia Commons vào thư mục ỨNG VIÊN (cần duyệt tay).
 
     python ml/fetch_commons.py bun-cha bun-bo-hue mi-quang com-tam
-Ảnh -> ml/data/candidates/<slug>/ ; thông tin -> ml/data/candidates/manifest.csv
+Ảnh -> ml/data/candidates/<slug>/ ; thông tin -> ml/data/candidates/manifest2.csv
 (source_group = tác giả, đúng quy ước chống rò rỉ train/test của dự án).
 Chỉ lấy giấy phép CC-BY / CC-BY-SA / CC0 / public domain. Tên file Commons KHÔNG đảm bảo đúng món:
 phải xem ảnh và xoá ảnh sai trước khi chuyển vào ml/data/raw.
 """
-import csv, json, re, sys, time, urllib.parse, urllib.request
+import collections, csv, json, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
 API = "https://commons.wikimedia.org/w/api.php"
 UA = "NauViDatasetCollector/1.0 (student project; open-license images only)"
 OUT = Path("ml/data/candidates")
 OK_LIC = re.compile(r"^(cc[- ]by(-sa)?|cc0|pd|public domain)", re.I)
+MAX_PER_AUTHOR = 6  # tránh 1 người chiếm cả lớp (cần nhiều nhóm nguồn)
+MAX_KEEP = 70
 BAD_WORDS = re.compile(r"map|logo|flag|menu|sign|stamp|recipe|diagram|chart|poster|restaurant|street|market", re.I)
 
 
@@ -58,7 +60,13 @@ def info(titles):
 def main(slugs):
     classes = {c["slug"]: c for c in json.load(open("ml/classes.json", encoding="utf8"))["classes"]}
     OUT.mkdir(parents=True, exist_ok=True)
-    mpath = OUT / "manifest.csv"
+    mpath = OUT / "manifest2.csv"
+    known = set()
+    kp = Path("ml/data/raw/manifest_commons.csv")
+    if kp.exists():
+        known = {r["source_url_or_note"] for r in csv.DictReader(open(kp, encoding="utf8"))}
+    qfile = Path("ml/commons_queries.json")
+    custom = json.load(open(qfile, encoding="utf8")) if qfile.exists() else {}
     new = not mpath.exists()
     with open(mpath, "a", newline="", encoding="utf8") as mf:
         w = csv.writer(mf)
@@ -66,11 +74,11 @@ def main(slugs):
             w.writerow(["file", "class", "source_group", "author", "license", "source_url_or_note"])
         for slug in slugs:
             c = classes[slug]
-            queries = {c["name"], *c.get("aliases", [])}
+            queries = custom.get(slug) or [c["name"], *c.get("aliases", [])]
             titles = []
             for q in queries:
                 titles += [t for t in search(q) if t not in titles]
-            seen_authors, kept = {}, 0
+            seen_authors, kept, per_author = {}, 0, collections.Counter()
             (OUT / slug).mkdir(exist_ok=True)
             for title, ii in info(titles):
                 md = ii.get("extmetadata", {})
@@ -80,6 +88,11 @@ def main(slugs):
                 if min(ii["width"], ii["height"]) < 400 or BAD_WORDS.search(title):
                     continue
                 author = strip(md.get("Artist", {}).get("value"))[:60] or "unknown"
+                if ii["descriptionurl"] in known or per_author[author] >= MAX_PER_AUTHOR:
+                    continue
+                if kept >= MAX_KEEP:
+                    break
+                per_author[author] += 1
                 url = ii.get("thumburl") or ii["url"]
                 name = f"{slug}_{kept + 1:03d}.jpg"
                 try:
@@ -91,7 +104,7 @@ def main(slugs):
                 grp = seen_authors.setdefault(author, f"cm_{len(seen_authors) + 1:02d}")
                 w.writerow([f"{OUT.as_posix()}/{slug}/{name}", slug, grp, author, lic, ii["descriptionurl"]])
                 kept += 1
-                time.sleep(0.5)
+                time.sleep(0.2)
             print(f"{slug}: tìm {len(titles)} file, giữ {kept} ảnh, {len(seen_authors)} nhóm tác giả", flush=True)
 
 

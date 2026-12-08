@@ -54,12 +54,23 @@ def set_seed(seed: int) -> None:
     torch.backends.cudnn.benchmark = False
 
 
-def load_classes(classes_path: Path) -> list[dict]:
-    """Đọc danh sách 30 lớp chính thức từ ml/classes.json."""
+def load_classes(classes_path: Path, splits_path: Path | None = None) -> list[dict]:
+    """
+    Đọc danh sách 30 lớp chính thức từ ml/classes.json.
+
+    Nếu truyền `splits_path` (cờ --partial-classes): CHỈ giữ các lớp xuất hiện trong splits.csv
+    (giữ nguyên thứ tự id) để huấn luyện bản tạm khi chưa đủ ảnh cho cả 30 món.
+    """
     payload = json.loads(classes_path.read_text(encoding="utf-8"))
     classes = payload.get("classes", [])
     if len(classes) != 30:
         raise ValueError(f"classes.json phải có đúng 30 lớp, hiện có {len(classes)}.")
+    if splits_path is not None:
+        with splits_path.open("r", encoding="utf-8-sig", newline="") as f:
+            present = {(r.get("class") or "").strip() for r in csv.DictReader(f)}
+        classes = [c for c in classes if c["slug"] in present]
+        if len(classes) < 2:
+            raise ValueError("splits.csv phải có ít nhất 2 lớp để huấn luyện.")
     return classes
 
 
@@ -422,13 +433,20 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--patience", type=int, default=6)
     parser.add_argument("--equiv-samples", type=int, default=20)
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument(
+        "--partial-classes",
+        action="store_true",
+        help="BẢN TẠM: chỉ huấn luyện các lớp có trong splits.csv (chưa đủ 30 món). Mặc định bắt buộc đủ 30 lớp.",
+    )
     args = parser.parse_args(argv)
 
     set_seed(args.seed)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     print(f"[INFO] Thiết bị huấn luyện: {device} | Seed: {args.seed}")
 
-    classes = load_classes(args.classes)
+    classes = load_classes(args.classes, args.splits if args.partial_classes else None)
+    if args.partial_classes:
+        print(f"[CẢNH BÁO] BẢN TẠM: chỉ {len(classes)}/30 lớp: " + ", ".join(c["slug"] for c in classes))
     slug_to_idx = {c["slug"]: idx for idx, c in enumerate(classes)}
     train_items, val_items, split_counts = load_splits(args.splits, slug_to_idx, args.data_dir)
     print(f"[INFO] Số ảnh theo splits.csv -> train={split_counts['train']}, val={split_counts['val']}, test={split_counts['test']} (test KHÔNG dùng khi train)")
