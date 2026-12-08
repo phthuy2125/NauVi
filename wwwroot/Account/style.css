@@ -456,3 +456,11 @@ span[onclick^="togglePassword"] {
         min-height: 48px;
     }
 }
+
+@media (max-width: 480px) {
+    /* Liên kết chuyển giữa đăng nhập / đăng ký: vùng chạm >= 44px */
+    .container a {
+        display: inline-block;
+        padding: 14px 6px;
+    }
+}
