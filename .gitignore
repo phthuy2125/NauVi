@@ -506,3 +506,4 @@ ai_service/models/*.onnx
 ai_service/models/*.pt
 
 ml/data/raw_small/
+ml/data/candidates/
