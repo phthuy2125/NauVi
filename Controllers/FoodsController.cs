@@ -339,6 +339,10 @@ public sealed class FoodsController : ControllerBase
     {
         try
         {
+            // Id không phải ObjectId hợp lệ thì chắc chắn không có món tương ứng
+            if (!MongoDB.Bson.ObjectId.TryParse(id, out _))
+                return NotFound(new { message = "Không tìm thấy món ăn" });
+
             var food = await _dbContext.Foods.Find(x => x.Id == id).FirstOrDefaultAsync();
             if (food is null)
                 return NotFound(new { message = "Không tìm thấy món ăn" });
