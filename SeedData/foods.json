@@ -21,14 +21,6 @@
       "phổ biến",
       "bestseller"
     ],
-    "basePrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 62000
-    },
-    "currentPrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 62000
-    },
     "rating": 4.8,
     "reviewCount": 1250
   },
@@ -55,14 +47,6 @@
       "bestseller",
       "đầy đủ"
     ],
-    "basePrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
-    "currentPrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
     "rating": 4.7,
     "reviewCount": 980
   },
@@ -90,14 +74,6 @@
       "Tây",
       "phổ biến"
     ],
-    "basePrice": {
-      "coopmart": 125000,
-      "bachhoaxanh": 120000
-    },
-    "currentPrice": {
-      "coopmart": 125000,
-      "bachhoaxanh": 120000
-    },
     "rating": 4.9,
     "reviewCount": 2100
   },
@@ -125,14 +101,6 @@
       "healthy",
       "phổ biến"
     ],
-    "basePrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
-    "currentPrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
     "rating": 4.6,
     "reviewCount": 870
   },
@@ -158,14 +126,6 @@
       "healthy",
       "rau xanh"
     ],
-    "basePrice": {
-      "coopmart": 60000,
-      "bachhoaxanh": 58000
-    },
-    "currentPrice": {
-      "coopmart": 60000,
-      "bachhoaxanh": 58000
-    },
     "rating": 4.5,
     "reviewCount": 760
   },
@@ -192,14 +152,6 @@
       "đầy đủ",
       "phổ biến"
     ],
-    "basePrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
-    "currentPrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
     "rating": 4.7,
     "reviewCount": 1050
   },
@@ -228,14 +180,6 @@
       "dễ ăn",
       "healthy"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
     "rating": 4.6,
     "reviewCount": 620
   },
@@ -262,14 +206,6 @@
       "healthy",
       "giảm cân"
     ],
-    "basePrice": {
-      "coopmart": 48000,
-      "bachhoaxanh": 45000
-    },
-    "currentPrice": {
-      "coopmart": 48000,
-      "bachhoaxanh": 45000
-    },
     "rating": 4.8,
     "reviewCount": 430
   },
@@ -296,14 +232,6 @@
       "Sài Gòn",
       "bestseller"
     ],
-    "basePrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 62000
-    },
-    "currentPrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 62000
-    },
     "rating": 4.9,
     "reviewCount": 3120
   },
@@ -331,14 +259,6 @@
       "đường phố",
       "ngon rẻ"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 43000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 43000
-    },
     "rating": 4.7,
     "reviewCount": 1450
   },
@@ -367,14 +287,6 @@
       "nhanh",
       "sáng"
     ],
-    "basePrice": {
-      "coopmart": 30000,
-      "bachhoaxanh": 28000
-    },
-    "currentPrice": {
-      "coopmart": 30000,
-      "bachhoaxanh": 28000
-    },
     "rating": 4.8,
     "reviewCount": 2200
   },
@@ -400,14 +312,6 @@
       "thanh mát",
       "nhà làm"
     ],
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 33000
-    },
-    "currentPrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 33000
-    },
     "rating": 4.5,
     "reviewCount": 510
   },
@@ -433,14 +337,6 @@
       "giải cảm",
       "healthy"
     ],
-    "basePrice": {
-      "coopmart": 30000,
-      "bachhoaxanh": 28000
-    },
-    "currentPrice": {
-      "coopmart": 30000,
-      "bachhoaxanh": 28000
-    },
     "rating": 4.4,
     "reviewCount": 320
   },
@@ -468,14 +364,6 @@
       "hao cơm",
       "nhà làm"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
     "rating": 4.8,
     "reviewCount": 880
   },
@@ -502,14 +390,6 @@
       "hải sản",
       "nhậu"
     ],
-    "basePrice": {
-      "coopmart": 85000,
-      "bachhoaxanh": 82000
-    },
-    "currentPrice": {
-      "coopmart": 85000,
-      "bachhoaxanh": 82000
-    },
     "rating": 4.7,
     "reviewCount": 650
   },
@@ -535,14 +415,6 @@
       "hải sản",
       "phổ biến"
     ],
-    "basePrice": {
-      "coopmart": 75000,
-      "bachhoaxanh": 70000
-    },
-    "currentPrice": {
-      "coopmart": 75000,
-      "bachhoaxanh": 70000
-    },
     "rating": 4.5,
     "reviewCount": 1100
   },
@@ -569,14 +441,6 @@
       "giòn",
       "cá"
     ],
-    "basePrice": {
-      "coopmart": 95000,
-      "bachhoaxanh": 90000
-    },
-    "currentPrice": {
-      "coopmart": 95000,
-      "bachhoaxanh": 90000
-    },
     "rating": 4.6,
     "reviewCount": 420
   },
@@ -605,14 +469,6 @@
       "đặc sản",
       "giải nhiệt"
     ],
-    "basePrice": {
-      "coopmart": 85000,
-      "bachhoaxanh": 82000
-    },
-    "currentPrice": {
-      "coopmart": 85000,
-      "bachhoaxanh": 82000
-    },
     "rating": 4.8,
     "reviewCount": 1250
   },
@@ -638,14 +494,6 @@
       "ăn chay",
       "dễ làm"
     ],
-    "basePrice": {
-      "coopmart": 30000,
-      "bachhoaxanh": 28000
-    },
-    "currentPrice": {
-      "coopmart": 30000,
-      "bachhoaxanh": 28000
-    },
     "rating": 4.7,
     "reviewCount": 890
   },
@@ -672,14 +520,6 @@
       "hải sản",
       "no bụng"
     ],
-    "basePrice": {
-      "coopmart": 75000,
-      "bachhoaxanh": 72000
-    },
-    "currentPrice": {
-      "coopmart": 75000,
-      "bachhoaxanh": 72000
-    },
     "rating": 4.8,
     "reviewCount": 1540
   },
@@ -706,14 +546,6 @@
       "healthy",
       "giảm cân"
     ],
-    "basePrice": {
-      "coopmart": 85000,
-      "bachhoaxanh": 80000
-    },
-    "currentPrice": {
-      "coopmart": 85000,
-      "bachhoaxanh": 80000
-    },
     "rating": 4.6,
     "reviewCount": 920
   },
@@ -740,14 +572,6 @@
       "vegan",
       "thanh mát"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
     "rating": 4.8,
     "reviewCount": 560
   },
@@ -775,14 +599,6 @@
       "vegan",
       "bình dân"
     ],
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 33000
-    },
-    "currentPrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 33000
-    },
     "rating": 4.7,
     "reviewCount": 810
   },
@@ -809,14 +625,6 @@
       "cay nồng",
       "nhậu"
     ],
-    "basePrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 62000
-    },
-    "currentPrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 62000
-    },
     "rating": 4.5,
     "reviewCount": 630
   },
@@ -842,14 +650,6 @@
       "ngon rẻ",
       "bình dân"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
     "rating": 4.6,
     "reviewCount": 520
   },
@@ -877,14 +677,6 @@
       "sáng",
       "nhẹ bụng"
     ],
-    "basePrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
-    "currentPrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
     "rating": 4.8,
     "reviewCount": 1100
   },
@@ -913,14 +705,6 @@
       "ăn trưa",
       "đầy đặn"
     ],
-    "basePrice": {
-      "coopmart": 50000,
-      "bachhoaxanh": 48000
-    },
-    "currentPrice": {
-      "coopmart": 50000,
-      "bachhoaxanh": 48000
-    },
     "rating": 4.6,
     "reviewCount": 800
   },
@@ -949,14 +733,6 @@
       "nhuận tràng",
       "béo ngậy"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
     "rating": 4.7,
     "reviewCount": 950
   },
@@ -982,14 +758,6 @@
       "ăn vặt",
       "nhanh"
     ],
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 33000
-    },
-    "currentPrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 33000
-    },
     "rating": 4.5,
     "reviewCount": 610
   },
@@ -1017,14 +785,6 @@
       "keto",
       "healthy"
     ],
-    "basePrice": {
-      "coopmart": 48000,
-      "bachhoaxanh": 45000
-    },
-    "currentPrice": {
-      "coopmart": 48000,
-      "bachhoaxanh": 45000
-    },
     "rating": 4.8,
     "reviewCount": 880
   },
@@ -1051,14 +811,6 @@
       "chay",
       "cay"
     ],
-    "basePrice": {
-      "coopmart": 30000,
-      "bachhoaxanh": 28000
-    },
-    "currentPrice": {
-      "coopmart": 30000,
-      "bachhoaxanh": 28000
-    },
     "rating": 4.9,
     "reviewCount": 420
   },
@@ -1085,14 +837,6 @@
       "hao cơm",
       "nhanh"
     ],
-    "basePrice": {
-      "coopmart": 75000,
-      "bachhoaxanh": 70000
-    },
-    "currentPrice": {
-      "coopmart": 75000,
-      "bachhoaxanh": 70000
-    },
     "rating": 4.7,
     "reviewCount": 960
   },
@@ -1121,14 +865,6 @@
       "nhẹ bụng",
       "hải sản"
     ],
-    "basePrice": {
-      "coopmart": 60000,
-      "bachhoaxanh": 58000
-    },
-    "currentPrice": {
-      "coopmart": 60000,
-      "bachhoaxanh": 58000
-    },
     "rating": 4.6,
     "reviewCount": 650
   },
@@ -1154,14 +890,6 @@
       "sinh viên",
       "giá rẻ"
     ],
-    "basePrice": {
-      "coopmart": 25000,
-      "bachhoaxanh": 23000
-    },
-    "currentPrice": {
-      "coopmart": 25000,
-      "bachhoaxanh": 23000
-    },
     "rating": 4.4,
     "reviewCount": 1560
   },
@@ -1187,14 +915,6 @@
       "khuya",
       "đậm đà"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
     "rating": 4.8,
     "reviewCount": 1320
   },
@@ -1222,14 +942,6 @@
       "đặc sản",
       "thơm ngon"
     ],
-    "basePrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
-    "currentPrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
     "rating": 4.7,
     "reviewCount": 880
   },
@@ -1255,14 +967,6 @@
       "chay",
       "ăn kiêng"
     ],
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 33000
-    },
-    "currentPrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 33000
-    },
     "rating": 4.6,
     "reviewCount": 540
   },
@@ -1290,14 +994,6 @@
       "bình dân",
       "sáng"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
     "rating": 4.8,
     "reviewCount": 1400
   },
@@ -1324,14 +1020,6 @@
       "ấm bụng",
       "dinh dưỡng"
     ],
-    "basePrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 62000
-    },
-    "currentPrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 62000
-    },
     "rating": 4.7,
     "reviewCount": 710
   },
@@ -1359,14 +1047,6 @@
       "mát",
       "nhẹ bụng"
     ],
-    "basePrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
-    "currentPrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 52000
-    },
     "rating": 4.6,
     "reviewCount": 880
   },
@@ -1394,14 +1074,6 @@
       "nhậu",
       "cay xé"
     ],
-    "basePrice": {
-      "coopmart": 95000,
-      "bachhoaxanh": 92000
-    },
-    "currentPrice": {
-      "coopmart": 95000,
-      "bachhoaxanh": 92000
-    },
     "rating": 4.8,
     "reviewCount": 1100
   },
@@ -1430,14 +1102,6 @@
       "cơm nhà",
       "đậm đà"
     ],
-    "basePrice": {
-      "coopmart": 85000,
-      "bachhoaxanh": 82000
-    },
-    "currentPrice": {
-      "coopmart": 85000,
-      "bachhoaxanh": 82000
-    },
     "rating": 4.9,
     "reviewCount": 1450
   },
@@ -1463,14 +1127,6 @@
       "thanh nhiệt",
       "nhà nấu"
     ],
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 33000
-    },
-    "currentPrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 33000
-    },
     "rating": 4.5,
     "reviewCount": 540
   },
@@ -1497,14 +1153,6 @@
       "healthy",
       "khoa học"
     ],
-    "basePrice": {
-      "coopmart": 75000,
-      "bachhoaxanh": 70000
-    },
-    "currentPrice": {
-      "coopmart": 75000,
-      "bachhoaxanh": 70000
-    },
     "rating": 4.6,
     "reviewCount": 890
   },
@@ -1531,14 +1179,6 @@
       "diet",
       "nhẹ"
     ],
-    "basePrice": {
-      "coopmart": 80000,
-      "bachhoaxanh": 76000
-    },
-    "currentPrice": {
-      "coopmart": 80000,
-      "bachhoaxanh": 76000
-    },
     "rating": 4.7,
     "reviewCount": 770
   },
@@ -1565,14 +1205,6 @@
       "biển khơi",
       "no dai"
     ],
-    "basePrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 63000
-    },
-    "currentPrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 63000
-    },
     "rating": 4.6,
     "reviewCount": 960
   },
@@ -1601,14 +1233,6 @@
       "cưới hỏi",
       "đầy đủ"
     ],
-    "basePrice": {
-      "coopmart": 85000,
-      "bachhoaxanh": 82000
-    },
-    "currentPrice": {
-      "coopmart": 85000,
-      "bachhoaxanh": 82000
-    },
     "rating": 4.9,
     "reviewCount": 2200
   },
@@ -1635,14 +1259,6 @@
       "dinh dưỡng",
       "bồi bổ"
     ],
-    "basePrice": {
-      "coopmart": 95000,
-      "bachhoaxanh": 92000
-    },
-    "currentPrice": {
-      "coopmart": 95000,
-      "bachhoaxanh": 92000
-    },
     "rating": 4.8,
     "reviewCount": 1100
   },
@@ -1671,14 +1287,6 @@
       "sáng",
       "bình dân"
     ],
-    "basePrice": {
-      "coopmart": 25000,
-      "bachhoaxanh": 23000
-    },
-    "currentPrice": {
-      "coopmart": 25000,
-      "bachhoaxanh": 23000
-    },
     "rating": 4.7,
     "reviewCount": 1890
   },
@@ -1706,14 +1314,6 @@
       "giòn rụm",
       "no nê"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
     "rating": 4.8,
     "reviewCount": 2340
   },
@@ -1739,14 +1339,6 @@
       "giòn rụm",
       "đồ ăn nhanh"
     ],
-    "basePrice": {
-      "coopmart": 40000,
-      "bachhoaxanh": 38000
-    },
-    "currentPrice": {
-      "coopmart": 40000,
-      "bachhoaxanh": 38000
-    },
     "rating": 4.8,
     "reviewCount": 1500
   },
@@ -1770,14 +1362,6 @@
       "giòn",
       "đồ ăn nhanh"
     ],
-    "basePrice": {
-      "coopmart": 38000,
-      "bachhoaxanh": 36000
-    },
-    "currentPrice": {
-      "coopmart": 38000,
-      "bachhoaxanh": 36000
-    },
     "rating": 4.7,
     "reviewCount": 2100
   },
@@ -1805,14 +1389,6 @@
       "burger",
       "đồ ăn nhanh"
     ],
-    "basePrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 50000
-    },
     "rating": 4.9,
     "reviewCount": 3200
   },
@@ -1839,14 +1415,6 @@
       "burger",
       "đồ ăn nhanh"
     ],
-    "basePrice": {
-      "coopmart": 48000,
-      "bachhoaxanh": 45000
-    },
-    "currentPrice": {
-      "coopmart": 48000,
-      "bachhoaxanh": 45000
-    },
     "rating": 4.7,
     "reviewCount": 1800
   },
@@ -1870,14 +1438,6 @@
       "ăn vặt",
       "đồ ăn nhanh"
     ],
-    "basePrice": {
-      "coopmart": 25000,
-      "bachhoaxanh": 22000
-    },
-    "currentPrice": {
-      "coopmart": 25000,
-      "bachhoaxanh": 22000
-    },
     "rating": 4.8,
     "reviewCount": 2400
   },
@@ -1903,14 +1463,6 @@
       "ăn vặt",
       "đồ ăn nhanh"
     ],
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 32000
-    },
-    "currentPrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 32000
-    },
     "rating": 4.9,
     "reviewCount": 2100
   },
@@ -1937,14 +1489,6 @@
       "pizza",
       "đồ ăn nhanh"
     ],
-    "basePrice": {
-      "coopmart": 120000,
-      "bachhoaxanh": 110000
-    },
-    "currentPrice": {
-      "coopmart": 120000,
-      "bachhoaxanh": 110000
-    },
     "rating": 4.8,
     "reviewCount": 2500
   },
@@ -1970,14 +1514,6 @@
       "pizza",
       "đồ ăn nhanh"
     ],
-    "basePrice": {
-      "coopmart": 150000,
-      "bachhoaxanh": 140000
-    },
-    "currentPrice": {
-      "coopmart": 150000,
-      "bachhoaxanh": 140000
-    },
     "rating": 4.7,
     "reviewCount": 1600
   },
@@ -2006,14 +1542,6 @@
       "pizza",
       "hải sản"
     ],
-    "basePrice": {
-      "coopmart": 180000,
-      "bachhoaxanh": 170000
-    },
-    "currentPrice": {
-      "coopmart": 180000,
-      "bachhoaxanh": 170000
-    },
     "rating": 4.9,
     "reviewCount": 1950
   },
@@ -2037,14 +1565,6 @@
       "ăn vặt",
       "đồ ăn nhanh"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 40000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 40000
-    },
     "rating": 4.8,
     "reviewCount": 1400
   },
@@ -2071,14 +1591,6 @@
       "hotdog",
       "đồ ăn nhanh"
     ],
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "rating": 4.6,
     "reviewCount": 1200
   },
@@ -2106,14 +1618,6 @@
       "ăn vặt",
       "Hàn Quốc"
     ],
-    "basePrice": {
-      "coopmart": 40000,
-      "bachhoaxanh": 35000
-    },
-    "currentPrice": {
-      "coopmart": 40000,
-      "bachhoaxanh": 35000
-    },
     "rating": 4.8,
     "reviewCount": 2800
   },
@@ -2138,14 +1642,6 @@
       "gà rán",
       "đồ ăn nhanh"
     ],
-    "basePrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 60000
-    },
-    "currentPrice": {
-      "coopmart": 65000,
-      "bachhoaxanh": 60000
-    },
     "rating": 4.7,
     "reviewCount": 1700
   },
@@ -2174,14 +1670,6 @@
       "Hàn Quốc",
       "gà rán"
     ],
-    "basePrice": {
-      "coopmart": 70000,
-      "bachhoaxanh": 65000
-    },
-    "currentPrice": {
-      "coopmart": 70000,
-      "bachhoaxanh": 65000
-    },
     "rating": 4.9,
     "reviewCount": 2200
   },
@@ -2208,14 +1696,6 @@
       "burger",
       "hải sản"
     ],
-    "basePrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 50000
-    },
     "rating": 4.8,
     "reviewCount": 1600
   },
@@ -2242,14 +1722,6 @@
       "burger",
       "hải sản"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 40000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 40000
-    },
     "rating": 4.6,
     "reviewCount": 1300
   },
@@ -2276,14 +1748,6 @@
       "ăn vặt",
       "gà rán"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
     "rating": 4.8,
     "reviewCount": 1500
   },
@@ -2306,14 +1770,6 @@
       "ăn vặt",
       "nhanh gọn"
     ],
-    "basePrice": {
-      "coopmart": 20000,
-      "bachhoaxanh": 18000
-    },
-    "currentPrice": {
-      "coopmart": 20000,
-      "bachhoaxanh": 18000
-    },
     "rating": 4.7,
     "reviewCount": 900
   },
@@ -2339,14 +1795,6 @@
       "hải sản",
       "ăn vặt"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 42000
-    },
     "rating": 4.6,
     "reviewCount": 850
   },
@@ -2372,14 +1820,6 @@
       "ăn vặt",
       "béo ngậy"
     ],
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "rating": 4.8,
     "reviewCount": 1750
   },
@@ -2407,14 +1847,6 @@
       "sandwich",
       "nhanh gọn"
     ],
-    "basePrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 50000
-    },
     "rating": 4.7,
     "reviewCount": 1100
   },
@@ -2441,14 +1873,6 @@
       "gà rán",
       "phô mai"
     ],
-    "basePrice": {
-      "coopmart": 60000,
-      "bachhoaxanh": 55000
-    },
-    "currentPrice": {
-      "coopmart": 60000,
-      "bachhoaxanh": 55000
-    },
     "rating": 4.8,
     "reviewCount": 1300
   },
@@ -2475,14 +1899,6 @@
       "ngọt",
       "tráng miệng"
     ],
-    "basePrice": {
-      "coopmart": 25000,
-      "bachhoaxanh": 22000
-    },
-    "currentPrice": {
-      "coopmart": 25000,
-      "bachhoaxanh": 22000
-    },
     "rating": 4.9,
     "reviewCount": 3500
   },
@@ -2511,14 +1927,6 @@
       "đồ ăn nhanh",
       "bánh mì"
     ],
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "rating": 4.8,
     "reviewCount": 1900
   },
@@ -2546,14 +1954,6 @@
       "giải nhiệt",
       "ngọt"
     ],
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "rating": 4.9,
     "reviewCount": 1500
   },
@@ -2581,14 +1981,6 @@
       "ngọt",
       "tráng miệng"
     ],
-    "basePrice": {
-      "coopmart": 20000,
-      "bachhoaxanh": 18000
-    },
-    "currentPrice": {
-      "coopmart": 20000,
-      "bachhoaxanh": 18000
-    },
     "rating": 4.8,
     "reviewCount": 2100
   },
@@ -2617,14 +2009,6 @@
       "lạnh",
       "giải nhiệt"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 40000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 40000
-    },
     "rating": 4.7,
     "reviewCount": 1850
   },
@@ -2653,14 +2037,6 @@
       "Tây",
       "bánh ngọt"
     ],
-    "basePrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 40000
-    },
-    "currentPrice": {
-      "coopmart": 45000,
-      "bachhoaxanh": 40000
-    },
     "rating": 4.9,
     "reviewCount": 3200
   },
@@ -2688,14 +2064,6 @@
       "ngọt",
       "giải nhiệt"
     ],
-    "basePrice": {
-      "coopmart": 25000,
-      "bachhoaxanh": 22000
-    },
-    "currentPrice": {
-      "coopmart": 25000,
-      "bachhoaxanh": 22000
-    },
     "rating": 4.8,
     "reviewCount": 1800
   },
@@ -2723,14 +2091,6 @@
       "ngọt",
       "giới trẻ"
     ],
-    "basePrice": {
-      "coopmart": 40000,
-      "bachhoaxanh": 38000
-    },
-    "currentPrice": {
-      "coopmart": 40000,
-      "bachhoaxanh": 38000
-    },
     "rating": 4.9,
     "reviewCount": 4500
   },
@@ -2757,14 +2117,6 @@
       "matcha",
       "bánh ngọt"
     ],
-    "basePrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 50000
-    },
     "rating": 4.8,
     "reviewCount": 1650
   },
@@ -2791,14 +2143,6 @@
       "bánh ngọt",
       "kem"
     ],
-    "basePrice": {
-      "coopmart": 30000,
-      "bachhoaxanh": 28000
-    },
-    "currentPrice": {
-      "coopmart": 30000,
-      "bachhoaxanh": 28000
-    },
     "rating": 4.7,
     "reviewCount": 2100
   },
@@ -2827,14 +2171,6 @@
       "béo ngậy",
       "ngọt"
     ],
-    "basePrice": {
-      "coopmart": 40000,
-      "bachhoaxanh": 35000
-    },
-    "currentPrice": {
-      "coopmart": 40000,
-      "bachhoaxanh": 35000
-    },
     "rating": 4.9,
     "reviewCount": 2700
   },
@@ -2842,16 +2178,25 @@
     "name": "Bún Bò Huế",
     "nameEn": "Hue Beef Noodle Soup",
     "description": "Món bún nước đặc trưng xứ Huế với nước dùng thơm sả, mắm ruốc, thịt bò và chả cua.",
-    "taste": ["mặn", "cay"],
+    "taste": [
+      "mặn",
+      "cay"
+    ],
     "type": "nước",
     "calories": 0,
-    "ingredients": ["Bún sợi to", "Thịt bò", "Giò heo", "Sả", "Mắm ruốc"],
+    "ingredients": [
+      "Bún sợi to",
+      "Thịt bò",
+      "Giò heo",
+      "Sả",
+      "Mắm ruốc"
+    ],
     "category": "Bún",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -2859,16 +2204,25 @@
     "name": "Bún Riêu",
     "nameEn": "Vietnamese Crab Noodle Soup",
     "description": "Bún nước dùng thanh ngọt từ cua đồng, cà chua, đậu phụ rán và rau sống.",
-    "taste": ["mặn", "chua nhẹ"],
+    "taste": [
+      "mặn",
+      "chua nhẹ"
+    ],
     "type": "nước",
     "calories": 0,
-    "ingredients": ["Bún tươi", "Cua đồng", "Cà chua", "Đậu phụ", "Hành lá"],
+    "ingredients": [
+      "Bún tươi",
+      "Cua đồng",
+      "Cà chua",
+      "Đậu phụ",
+      "Hành lá"
+    ],
     "category": "Bún",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -2876,16 +2230,25 @@
     "name": "Hủ Tiếu",
     "nameEn": "Hu Tieu Noodle Soup",
     "description": "Món hủ tiếu Nam Bộ với nước dùng ngọt xương, thịt băm, tôm và hẹ.",
-    "taste": ["mặn", "ngọt thanh"],
+    "taste": [
+      "mặn",
+      "ngọt thanh"
+    ],
     "type": "nước",
     "calories": 0,
-    "ingredients": ["Hủ tiếu", "Thịt heo", "Tôm", "Hẹ", "Giá đỗ"],
+    "ingredients": [
+      "Hủ tiếu",
+      "Thịt heo",
+      "Tôm",
+      "Hẹ",
+      "Giá đỗ"
+    ],
     "category": "Hủ tiếu",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -2893,16 +2256,25 @@
     "name": "Mì Quảng",
     "nameEn": "Quang Style Noodles",
     "description": "Mì sợi vàng đặc trưng miền Trung ăn kèm thịt, tôm, trứng cút, bánh tráng và rau sống.",
-    "taste": ["mặn", "béo"],
+    "taste": [
+      "mặn",
+      "béo"
+    ],
     "type": "nước",
     "calories": 0,
-    "ingredients": ["Mì Quảng", "Thịt heo", "Tôm", "Trứng cút", "Đậu phộng"],
+    "ingredients": [
+      "Mì Quảng",
+      "Thịt heo",
+      "Tôm",
+      "Trứng cút",
+      "Đậu phộng"
+    ],
     "category": "Mì",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -2910,16 +2282,25 @@
     "name": "Bún Đậu Mắm Tôm",
     "nameEn": "Vermicelli with Fried Tofu and Shrimp Paste",
     "description": "Mẹt bún lá ăn cùng đậu hũ chiên giòn, chả cốm, thịt luộc và mắm tôm pha chanh ớt.",
-    "taste": ["mặn", "béo"],
+    "taste": [
+      "mặn",
+      "béo"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Bún lá", "Đậu phụ", "Thịt chân giò", "Chả cốm", "Mắm tôm"],
+    "ingredients": [
+      "Bún lá",
+      "Đậu phụ",
+      "Thịt chân giò",
+      "Chả cốm",
+      "Mắm tôm"
+    ],
     "category": "Bún",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -2927,16 +2308,25 @@
     "name": "Cơm Rang",
     "nameEn": "Vietnamese Fried Rice",
     "description": "Cơm hạt tơi rang vàng cùng trứng gà, rau củ và hành lá thơm dậy mùi.",
-    "taste": ["mặn", "béo"],
+    "taste": [
+      "mặn",
+      "béo"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Cơm nguội", "Trứng gà", "Cà rốt", "Đậu Hà Lan", "Hành lá"],
+    "ingredients": [
+      "Cơm nguội",
+      "Trứng gà",
+      "Cà rốt",
+      "Đậu Hà Lan",
+      "Hành lá"
+    ],
     "category": "Cơm",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -2944,16 +2334,25 @@
     "name": "Cháo Gà",
     "nameEn": "Vietnamese Chicken Congee",
     "description": "Cháo gạo ninh nhừ sánh mịn nấu cùng thịt gà xé, hành lá, gừng và tiêu.",
-    "taste": ["mặn", "ngọt thanh"],
+    "taste": [
+      "mặn",
+      "ngọt thanh"
+    ],
     "type": "nước",
     "calories": 0,
-    "ingredients": ["Gạo tẻ", "Thịt gà", "Hành lá", "Gừng", "Tiêu"],
+    "ingredients": [
+      "Gạo tẻ",
+      "Thịt gà",
+      "Hành lá",
+      "Gừng",
+      "Tiêu"
+    ],
     "category": "Cháo",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -2961,16 +2360,25 @@
     "name": "Xôi Xéo",
     "nameEn": "Sticky Rice with Mung Bean",
     "description": "Xôi nếp dẻo nhuộm nghệ vàng ươm phủ đậu xanh đồ tơi, hành phi giòn và mỡ hành.",
-    "taste": ["béo", "mặn nhẹ"],
+    "taste": [
+      "béo",
+      "mặn nhẹ"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Gạo nếp", "Đậu xanh", "Hành phi", "Nghệ", "Mỡ hành"],
+    "ingredients": [
+      "Gạo nếp",
+      "Đậu xanh",
+      "Hành phi",
+      "Nghệ",
+      "Mỡ hành"
+    ],
     "category": "Xôi",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -2978,16 +2386,25 @@
     "name": "Bánh Xèo",
     "nameEn": "Vietnamese Sizzling Crepe",
     "description": "Bánh vỏ bột gạo nghệ giòn rụm nhân tôm thịt, giá đỗ, cuốn rau sống chấm nước mắm chua ngọt.",
-    "taste": ["mặn", "béo"],
+    "taste": [
+      "mặn",
+      "béo"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Bột gạo", "Nước cốt dừa", "Tôm", "Thịt ba chỉ", "Giá đỗ"],
+    "ingredients": [
+      "Bột gạo",
+      "Nước cốt dừa",
+      "Tôm",
+      "Thịt ba chỉ",
+      "Giá đỗ"
+    ],
     "category": "Bánh",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -2995,16 +2412,25 @@
     "name": "Bánh Khọt",
     "nameEn": "Mini Savory Pancakes",
     "description": "Bánh khọt đúc khuôn nhỏ giòn rìa với nhân tôm tươi và mỡ hành, ăn kèm rau sống.",
-    "taste": ["mặn", "béo"],
+    "taste": [
+      "mặn",
+      "béo"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Bột gạo", "Nước cốt dừa", "Tôm", "Hành lá", "Nước mắm"],
+    "ingredients": [
+      "Bột gạo",
+      "Nước cốt dừa",
+      "Tôm",
+      "Hành lá",
+      "Nước mắm"
+    ],
     "category": "Bánh",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3012,16 +2438,25 @@
     "name": "Bánh Cuốn",
     "nameEn": "Steamed Rice Rolls",
     "description": "Lớp bánh bột gạo tráng mỏng mềm mịn cuốn nhân thịt băm mộc nhĩ, ăn cùng chả lụa và hành phi.",
-    "taste": ["mặn", "thanh"],
+    "taste": [
+      "mặn",
+      "thanh"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Bột gạo", "Thịt heo băm", "Mộc nhĩ", "Hành phi", "Chả lụa"],
+    "ingredients": [
+      "Bột gạo",
+      "Thịt heo băm",
+      "Mộc nhĩ",
+      "Hành phi",
+      "Chả lụa"
+    ],
     "category": "Bánh",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3029,16 +2464,25 @@
     "name": "Bánh Bèo",
     "nameEn": "Steamed Rice Cakes",
     "description": "Bánh bột gạo hấp chén nhỏ mềm dẻo phủ tôm chấy, tóp mỡ giòn và mỡ hành.",
-    "taste": ["mặn", "béo"],
+    "taste": [
+      "mặn",
+      "béo"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Bột gạo", "Tôm khô", "Hành lá", "Da heo chiên giòn", "Nước mắm"],
+    "ingredients": [
+      "Bột gạo",
+      "Tôm khô",
+      "Hành lá",
+      "Da heo chiên giòn",
+      "Nước mắm"
+    ],
     "category": "Bánh",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3046,16 +2490,25 @@
     "name": "Gỏi Cuốn",
     "nameEn": "Vietnamese Fresh Spring Rolls",
     "description": "Bánh tráng cuốn tôm thịt luộc, bún tươi và rau sống, chấm tương đậu hoặc nước mắm tỏi ớt.",
-    "taste": ["thanh", "mặn nhẹ"],
+    "taste": [
+      "thanh",
+      "mặn nhẹ"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Bánh tráng", "Tôm", "Thịt ba chỉ", "Bún tươi", "Rau sống"],
+    "ingredients": [
+      "Bánh tráng",
+      "Tôm",
+      "Thịt ba chỉ",
+      "Bún tươi",
+      "Rau sống"
+    ],
     "category": "Cuốn",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3063,16 +2516,25 @@
     "name": "Chả Giò",
     "nameEn": "Vietnamese Fried Spring Rolls",
     "description": "Bánh tráng cuốn nhân thịt băm, miến, mộc nhĩ, khoai môn chiên vàng giòn rụm.",
-    "taste": ["mặn", "béo"],
+    "taste": [
+      "mặn",
+      "béo"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Bánh tráng", "Thịt heo băm", "Miến", "Mộc nhĩ", "Cà rốt"],
+    "ingredients": [
+      "Bánh tráng",
+      "Thịt heo băm",
+      "Miến",
+      "Mộc nhĩ",
+      "Cà rốt"
+    ],
     "category": "Chiên",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3080,16 +2542,25 @@
     "name": "Thịt Kho Tàu",
     "nameEn": "Caramelized Pork and Eggs",
     "description": "Thịt ba chỉ kho mềm rục với nước dừa tươi và trứng vịt luộc đậm đà màu cánh gián.",
-    "taste": ["mặn", "ngọt"],
+    "taste": [
+      "mặn",
+      "ngọt"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Thịt ba chỉ", "Trứng vịt", "Nước dừa", "Nước mắm", "Đường"],
+    "ingredients": [
+      "Thịt ba chỉ",
+      "Trứng vịt",
+      "Nước dừa",
+      "Nước mắm",
+      "Đường"
+    ],
     "category": "Món kho",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3097,16 +2568,25 @@
     "name": "Cá Hấp",
     "nameEn": "Vietnamese Steamed Fish",
     "description": "Cá tươi hấp cùng gừng, hành lá, thì là và xì dầu giữ trọn vị ngọt tự nhiên.",
-    "taste": ["mặn", "thanh"],
+    "taste": [
+      "mặn",
+      "thanh"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Cá", "Gừng", "Hành lá", "Thì là", "Xì dầu"],
+    "ingredients": [
+      "Cá",
+      "Gừng",
+      "Hành lá",
+      "Thì là",
+      "Xì dầu"
+    ],
     "category": "Món chính",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3114,16 +2594,25 @@
     "name": "Gà Nướng",
     "nameEn": "Vietnamese Grilled Chicken",
     "description": "Thịt gà ướp sả, tỏi, mật ong và gia vị nướng vàng thơm lừng.",
-    "taste": ["mặn", "ngọt nhẹ"],
+    "taste": [
+      "mặn",
+      "ngọt nhẹ"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Thịt gà", "Sả", "Tỏi", "Mật ong", "Nước mắm"],
+    "ingredients": [
+      "Thịt gà",
+      "Sả",
+      "Tỏi",
+      "Mật ong",
+      "Nước mắm"
+    ],
     "category": "Món nướng",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3131,16 +2620,26 @@
     "name": "Ốc Len Xào Dừa",
     "nameEn": "Sea Snails in Coconut Milk",
     "description": "Ốc len xào béo ngậy với nước cốt dừa, sả và lá rau răm thơm đặc trưng.",
-    "taste": ["béo", "mặn", "cay nhẹ"],
+    "taste": [
+      "béo",
+      "mặn",
+      "cay nhẹ"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Ốc len", "Nước cốt dừa", "Sả", "Rau răm", "Ớt"],
+    "ingredients": [
+      "Ốc len",
+      "Nước cốt dừa",
+      "Sả",
+      "Rau răm",
+      "Ớt"
+    ],
     "category": "Hải sản",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3148,16 +2647,24 @@
     "name": "Rau Muống Xào",
     "nameEn": "Stir-fried Morning Glory with Garlic",
     "description": "Rau muống xanh giòn xào lửa lớn cùng tỏi đập dập thơm nồng.",
-    "taste": ["mặn", "thanh"],
+    "taste": [
+      "mặn",
+      "thanh"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Rau muống", "Tỏi", "Dầu ăn", "Hạt nêm"],
+    "ingredients": [
+      "Rau muống",
+      "Tỏi",
+      "Dầu ăn",
+      "Hạt nêm"
+    ],
     "category": "Món xào",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3165,16 +2672,26 @@
     "name": "Lẩu Thái",
     "nameEn": "Thai-style Hotpot",
     "description": "Nước lẩu chua cay thơm lá chanh, sả, riềng ăn cùng hải sản, thịt bò và rau nấm.",
-    "taste": ["chua", "cay", "mặn"],
+    "taste": [
+      "chua",
+      "cay",
+      "mặn"
+    ],
     "type": "nước",
     "calories": 0,
-    "ingredients": ["Tôm", "Mực", "Thịt bò", "Sả", "Lá chanh"],
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Thịt bò",
+      "Sả",
+      "Lá chanh"
+    ],
     "category": "Lẩu",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3182,16 +2699,25 @@
     "name": "Chè Ba Màu",
     "nameEn": "Three-Color Dessert",
     "description": "Món chè mát lạnh gồm đậu đỏ, đậu xanh, thạch lá dứa và nước cốt dừa béo ngậy.",
-    "taste": ["ngọt", "béo"],
+    "taste": [
+      "ngọt",
+      "béo"
+    ],
     "type": "nước",
     "calories": 0,
-    "ingredients": ["Đậu đỏ", "Đậu xanh", "Thạch lá dứa", "Nước cốt dừa", "Đá bào"],
+    "ingredients": [
+      "Đậu đỏ",
+      "Đậu xanh",
+      "Thạch lá dứa",
+      "Nước cốt dừa",
+      "Đá bào"
+    ],
     "category": "Tráng miệng",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3199,16 +2725,25 @@
     "name": "Đậu Hũ Sốt Cà Chua",
     "nameEn": "Tofu in Tomato Sauce",
     "description": "Đậu hũ chiên vàng om mềm trong nước sốt cà chua đậm đà, rắc hành lá.",
-    "taste": ["mặn", "chua nhẹ"],
+    "taste": [
+      "mặn",
+      "chua nhẹ"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Đậu hũ", "Cà chua", "Hành lá", "Hành tím", "Nước mắm"],
+    "ingredients": [
+      "Đậu hũ",
+      "Cà chua",
+      "Hành lá",
+      "Hành tím",
+      "Nước mắm"
+    ],
     "category": "Món chính",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   },
@@ -3216,16 +2751,26 @@
     "name": "Sườn Xào Chua Ngọt",
     "nameEn": "Sweet and Sour Pork Ribs",
     "description": "Sườn heo chiên sơ rim cùng sốt cà chua, giấm, đường và tỏi ớt óng ả.",
-    "taste": ["chua", "ngọt", "mặn"],
+    "taste": [
+      "chua",
+      "ngọt",
+      "mặn"
+    ],
     "type": "khô",
     "calories": 0,
-    "ingredients": ["Sườn heo", "Cà chua", "Giấm", "Đường", "Tỏi"],
+    "ingredients": [
+      "Sườn heo",
+      "Cà chua",
+      "Giấm",
+      "Đường",
+      "Tỏi"
+    ],
     "category": "Món xào",
     "imageUrl": "",
     "restaurant": "",
-    "tags": ["việt nam"],
-    "basePrice": { "coopmart": 0, "bachhoaxanh": 0 },
-    "currentPrice": { "coopmart": 0, "bachhoaxanh": 0 },
+    "tags": [
+      "việt nam"
+    ],
     "rating": 0,
     "reviewCount": 0
   }
