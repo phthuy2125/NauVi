@@ -74,6 +74,7 @@ services:
       - SmtpSettings__Password=${SMTP_PASS:-}
       - SmtpSettings__SenderEmail=${SMTP_SENDER_EMAIL:-}
       - SmtpSettings__SenderName=NauVi - Nền tảng ẩm thực
+      - BREVO_API_KEY=${BREVO_API_KEY:-}
     volumes:
       - nauvi_uploads:/app/uploads
     networks:

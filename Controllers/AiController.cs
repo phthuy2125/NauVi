@@ -18,8 +18,8 @@ public sealed class AiController : ControllerBase
     private static readonly string[] ModelsToTry =
     {
         "gemini-2.5-flash",
-        "gemini-1.5-flash",
-        "gemini-1.5-flash-8b"
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest"
     };
 
     private string GetSystemPrompt(IEnumerable<Food> dbFoods, int dailyCalories = 0)
@@ -148,7 +148,11 @@ QUY TẮC QUAN TRỌNG:
                             var escapedName = System.Text.RegularExpressions.Regex.Escape(f.Name);
                             var pattern = $"(?<![\\w\\dÀ-ỹ]){escapedName}(?![\\w\\dÀ-ỹ])";
                             
-                            reply = System.Text.RegularExpressions.Regex.Replace(reply, pattern, m => $"[{m.Value}](id:{f.Id})", System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+                            // Bỏ qua các link markdown đã có sẵn ([..](id:..)) để không bọc link lồng nhau
+                            var combined = $@"\[[^\]]*\]\(id:[^)]*\)|{pattern}";
+                            reply = System.Text.RegularExpressions.Regex.Replace(reply, combined,
+                                m => m.Value.StartsWith("[") ? m.Value : $"[{m.Value}](id:{f.Id})",
+                                System.Text.RegularExpressions.RegexOptions.IgnoreCase);
                         }
 
                         return Ok(new { reply });
