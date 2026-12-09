@@ -7,8 +7,8 @@
     <section class="relative min-h-[380px] md:h-[500px] rounded-xl overflow-hidden mb-8 lg:mb-12 flex items-end">
         <img id="detail-img" alt="Hình ảnh món ăn" decoding="async" class="absolute inset-0 w-full h-full object-cover" src="https://via.placeholder.com/1200x800?text=Đang+tải..."/>
         <div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-on-surface/20 to-transparent"></div>
-        <div class="relative z-10 p-5 sm:p-8 lg:p-12 w-full flex flex-col md:flex-row justify-between items-start md:items-end gap-5 lg:gap-6">
-            <div class="max-w-2xl">
+        <div class="relative z-10 p-5 sm:p-8 lg:p-12 w-full flex flex-col items-start gap-5 lg:gap-6">
+            <div class="max-w-3xl">
                 <div class="flex items-center gap-2 mb-4">
                     <span id="detail-category" class="bg-secondary text-on-secondary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Đang tải</span>
                     <div class="flex items-center gap-1 bg-surface-container-lowest/20 backdrop-blur-md px-3 py-1 rounded-full text-white text-sm">
@@ -22,7 +22,7 @@
                     ...
                 </p>
             </div>
-            <div class="flex flex-wrap items-center gap-3 mb-2 w-full md:w-auto">
+            <div class="flex flex-wrap items-center gap-3 w-full">
                 <button id="btn-favorite" class="bg-white/10 backdrop-blur-xl hover:bg-white/20 text-white p-4 rounded-full transition-all" title="Lưu món" onclick="toggleFavoriteCurrent()">
                     <span class="material-symbols-outlined pb-1">favorite</span>
                 </button>
@@ -36,7 +36,7 @@
                 <button class="bg-white/10 backdrop-blur-xl hover:bg-white/20 text-white p-4 rounded-full transition-all" title="Chia sẻ">
                     <span class="material-symbols-outlined pb-1">share</span>
                 </button>
-                <button class="grow md:grow-0 bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 py-4 rounded-full font-bold shadow-xl shadow-primary/30 text-lg hover:brightness-110 active:scale-95 transition-all"
+                <button class="grow sm:grow-0 bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 py-4 rounded-full font-bold shadow-xl shadow-primary/30 text-lg hover:brightness-110 active:scale-95 transition-all"
                     onclick="window.location.href='/Home/CookMode?id=' + currentFoodId">
                     Nấu Ngay
                 </button>
