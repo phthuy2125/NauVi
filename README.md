@@ -103,6 +103,5 @@ NauVi/
 - 📸 **Nhận diện món ăn từ ảnh** — mô hình học chuyển giao **MobileNetV2 (ONNX Runtime)** cho 30 món Việt (hỗ trợ đối chứng `AI_ENGINE=gemini` và chế độ `AI_ENGINE=mock`)
 - 🤖 **Chatbot AI** — gợi ý món ăn, tư vấn dinh dưỡng theo sở thích cá nhân
 - 🥗 **Gợi ý theo nguyên liệu** — chọn nguyên liệu có sẵn, hệ thống gợi ý món phù hợp
-- 💰 **Giá nguyên liệu thực tế** — cập nhật giá từ Coopmart và Bách Hoá Xanh
 - 👤 **Hệ thống tài khoản** — đăng ký, đăng nhập, lưu lịch sử nấu ăn, khẩu vị cá nhân
 - 🔐 **Đăng nhập Google** — xác thực OAuth2 qua Google
