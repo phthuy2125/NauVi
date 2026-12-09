@@ -36,8 +36,6 @@ public sealed class DatabaseSeeder
                 item.Id = null;
                 item.CreatedAt = now;
                 item.UpdatedAt = now;
-                item.CurrentPrice ??= new CurrentPriceInfo();
-                item.CurrentPrice.UpdatedAt = now;
                 await _dbContext.Foods.InsertOneAsync(item);
             }
             else
@@ -46,8 +44,6 @@ public sealed class DatabaseSeeder
                 item.Id = existing.Id;
                 item.CreatedAt = existing.CreatedAt;
                 item.UpdatedAt = now;
-                item.CurrentPrice ??= existing.CurrentPrice ?? new CurrentPriceInfo();
-                item.CurrentPrice.UpdatedAt = now;
                 await _dbContext.Foods.ReplaceOneAsync(x => x.Id == existing.Id, item);
             }
         }
@@ -66,12 +62,8 @@ public sealed class DatabaseSeeder
                 item.Id = null;
                 item.CreatedAt = now;
                 item.UpdatedAt = now;
-                item.CurrentPrice ??= new CurrentPriceInfo();
                     // Nếu không có ảnh sơ chế riêng, dùng ảnh chính làm ảnh sơ chế
                     if (string.IsNullOrWhiteSpace(item.PrepImageUrl)) item.PrepImageUrl = item.ImageUrl;
-                if (item.CurrentPrice.Coopmart == 0) item.CurrentPrice.Coopmart = item.BasePrice.Coopmart;
-                if (item.CurrentPrice.Bachhoaxanh == 0) item.CurrentPrice.Bachhoaxanh = item.BasePrice.Bachhoaxanh;
-                item.CurrentPrice.UpdatedAt = now;
                 await _dbContext.Ingredients.InsertOneAsync(item);
             }
             else
@@ -80,13 +72,9 @@ public sealed class DatabaseSeeder
                 item.Id = existing.Id;
                 item.CreatedAt = existing.CreatedAt;
                 item.UpdatedAt = now;
-                item.CurrentPrice ??= existing.CurrentPrice ?? new CurrentPriceInfo();
                     // Preserve existing prep image if present; otherwise fallback to existing image or new image
                     if (string.IsNullOrWhiteSpace(item.PrepImageUrl))
                         item.PrepImageUrl = existing.PrepImageUrl ?? existing.ImageUrl ?? item.ImageUrl;
-                if (item.CurrentPrice.Coopmart == 0) item.CurrentPrice.Coopmart = item.BasePrice.Coopmart;
-                if (item.CurrentPrice.Bachhoaxanh == 0) item.CurrentPrice.Bachhoaxanh = item.BasePrice.Bachhoaxanh;
-                item.CurrentPrice.UpdatedAt = now;
                 await _dbContext.Ingredients.ReplaceOneAsync(x => x.Id == existing.Id, item);
             }
         }

@@ -381,8 +381,6 @@ public sealed class UsersController : ControllerBase
                 rating = f.Rating,
                 taste = f.Taste,
                 tags = f.Tags,
-                basePrice = new { coopmart = f.BasePrice.Coopmart, bachhoaxanh = f.BasePrice.Bachhoaxanh },
-                currentPrice = new { coopmart = f.CurrentPrice.Coopmart, bachhoaxanh = f.CurrentPrice.Bachhoaxanh },
             });
 
             return Ok(new { foods = result, favoriteFoodIds = user.FavoriteFoodIds });

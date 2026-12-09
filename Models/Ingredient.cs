@@ -11,12 +11,6 @@ public sealed class Ingredient : MongoEntity
     [BsonElement("category")]
     public string Category { get; set; } = string.Empty;
 
-    [BsonElement("basePrice")]
-    public PricePair BasePrice { get; set; } = new();
-
-    [BsonElement("currentPrice")]
-    public CurrentPriceInfo CurrentPrice { get; set; } = new();
-
     [BsonElement("imageUrl")]
     public string? ImageUrl { get; set; }
 

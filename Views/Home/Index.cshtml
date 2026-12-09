@@ -277,8 +277,7 @@
                         <span class="inline-flex items-center gap-1 text-primary font-semibold">
                             <span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1">auto_awesome</span>
                             Được cá nhân hóa theo hồ sơ khẩu vị của bạn
-                        </span>
-                        &nbsp;·&nbsp; Giá thay đổi theo khung giờ`;
+                        </span>`;
                 } else {
                     personalizeHint.innerHTML = isLoggedIn
                         ? 'Chưa có dữ liệu khẩu vị — <a href="/Home/TasteProfile" class="text-primary font-bold underline">Cập nhật hồ sơ</a> để nhận gợi ý chính xác hơn'
@@ -292,8 +291,6 @@
                     suggestionsContainer.innerHTML = '';
 
                     suggestions.forEach(food => {
-                        const currentCoop = (food.currentPrice?.coopmart ?? food.currentPrice?.Coopmart ?? food.basePrice?.coopmart ?? food.basePrice?.Coopmart ?? 0);
-                        const currentBHX = (food.currentPrice?.bachhoaxanh ?? food.currentPrice?.Bachhoaxanh ?? food.basePrice?.bachhoaxanh ?? food.basePrice?.Bachhoaxanh ?? 0);
                         const foodId = food.id ?? food._id ?? '';
                         const foodName = food.name ?? food.Name ?? '';
                         const foodImg = food.imageUrl ?? food.ImageUrl ?? 'https://via.placeholder.com/500';
@@ -462,8 +459,6 @@
                 const fRating = food.rating ?? food.Rating ?? '4.5';
                 const fRestaurant = food.restaurant ?? food.Restaurant ?? 'Nhà hàng đối tác';
                 const fDesc = food.description ?? food.Description ?? '';
-                const coop = Number(food.currentPrice?.coopmart ?? food.currentPrice?.Coopmart ?? food.basePrice?.coopmart ?? food.basePrice?.Coopmart ?? 0);
-                const bhx  = Number(food.currentPrice?.bachhoaxanh ?? food.currentPrice?.Bachhoaxanh ?? food.basePrice?.bachhoaxanh ?? food.basePrice?.Bachhoaxanh ?? 0);
                 const tasteList = (food.taste || food.Taste || []).slice(0, 3);
                 const tasteHtml = tasteList.map(t => `<span class="px-3 py-1 bg-sky-100 text-sky-800 rounded-full text-[11px] font-bold capitalize">${t}</span>`).join('');
 

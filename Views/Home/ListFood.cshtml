@@ -16,23 +16,6 @@
                 <span class="material-symbols-outlined text-primary">filter_list</span>
                 Bộ lọc tìm kiếm
             </h2>
-            <!-- Price Range -->
-            <div class="mb-8">
-                <label class="block text-sm font-bold text-on-surface-variant mb-4">Khoảng giá (VNĐ)</label>
-                <div class="space-y-4">
-                    <div class="flex gap-2">
-                        <input id="price-min"
-                            class="w-1/2 bg-surface-container-low border-none rounded-full px-4 py-2 text-sm focus:ring-2 focus:ring-primary/20"
-                            placeholder="Từ" type="number" />
-                        <input id="price-max"
-                            class="w-1/2 bg-surface-container-low border-none rounded-full px-4 py-2 text-sm focus:ring-2 focus:ring-primary/20"
-                            placeholder="Đến" type="number" />
-                    </div>
-                    <input id="price-range" min="0" max="500000" step="10000" value="500000"
-                        class="w-full accent-primary h-1.5 bg-surface-container-high rounded-full appearance-none cursor-pointer"
-                        type="range" />
-                </div>
-            </div>
             <!-- Taste Filter -->
             <div class="mb-8">
                 <label class="block text-sm font-bold text-on-surface-variant mb-4">Khẩu vị</label>
@@ -105,12 +88,6 @@
                 <button id="btn-sort-taste" class="min-h-[44px] lg:min-h-0 px-4 py-2 bg-white border border-sky-100 rounded-full text-sky-700 font-bold text-sm shadow-sm hover:border-primary/50 transition-all flex items-center gap-2 active:scale-95">
                     <span class="material-symbols-outlined text-[18px]">favorite</span> Khẩu vị
                 </button>
-                <button id="btn-sort-asc" class="min-h-[44px] lg:min-h-0 px-4 py-2 bg-white border border-sky-100 rounded-full text-sky-700 font-bold text-sm shadow-sm hover:border-primary/50 transition-all flex items-center gap-2 active:scale-95">
-                    <span class="material-symbols-outlined text-[18px]">trending_down</span> Giá thấp
-                </button>
-                <button id="btn-sort-desc" class="min-h-[44px] lg:min-h-0 px-4 py-2 bg-white border border-sky-100 rounded-full text-sky-700 font-bold text-sm shadow-sm hover:border-primary/50 transition-all flex items-center gap-2 active:scale-95">
-                    <span class="material-symbols-outlined text-[18px]">trending_up</span> Giá cao
-                </button>
             </div>
         </div>
         <!-- Grid -->
@@ -132,87 +109,20 @@
         let allFoods = [];
         let userHasPreferences = false;
 
-        // Hàm ước tính giá dựa theo nguyên liệu (giống FoodDetail)
-        const basePricePerGram = {
-            'bò': 280, 'gà': 120, 'heo': 150, 'lợn': 150, 'cá': 180, 'tôm': 300, 'cua': 400, 'mực': 250,
-            'rau': 40, 'nấm': 150, 'hành': 50, 'tỏi': 80, 'tiêu': 200, 'ớt': 80,
-            'gạo': 30, 'phở': 40, 'bún': 30, 'mì': 35,
-            'đường': 25, 'mắm': 50, 'muối': 10, 'dầu': 60, 'sữa': 45, 'trứng': 60
-        };
-        function parseGrams(qty) {
-            const num = parseFloat(qty) || 1;
-            if (/kg|lít|l/.test(qty)) return num * 1000;
-            if (/g|ml/.test(qty)) return num;
-            if (/muỗng|thìa/.test(qty)) return num * 15;
-            if (/quả|trái/.test(qty)) return num * 50;
-            if (/tép/.test(qty)) return num * 5;
-            return 100;
-        }
-        function extractQty(name) {
-            const m = name.match(/(\d+(?:\.\d+)?)\s*(g|kg|ml|l|muỗng|thìa|quả|trái|tép|gr)/i);
-            return m ? m[0] : '100g';
-        }
-        function estimatePrice(food) {
-            const ingredients = food.ingredients || food.Ingredients || [];
-            let total = 0;
-            ingredients.forEach(ing => {
-                const qty = extractQty(ing);
-                const grams = parseGrams(qty);
-                const lower = ing.toLowerCase();
-                let ppg = 50;
-                for (const [key, val] of Object.entries(basePricePerGram)) {
-                    if (lower.includes(key)) { ppg = val; break; }
-                }
-                total += grams * ppg;
-            });
-            // Nếu không tính được từ nguyên liệu, fallback về giá DB
-            if (total < 1000) {
-                const dbPrice = food.currentPrice?.coopmart || food.basePrice?.coopmart || 0;
-                return dbPrice;
-            }
-            const currentHour = new Date().getHours();
-            const fluctuation = 1 + Math.sin(currentHour) * 0.05;
-            return Math.round(total * 1.05 * fluctuation / 1000) * 1000;
-        }
-        
         document.addEventListener('DOMContentLoaded', async () => {
             const container = document.getElementById('food-grid-container');
             const totalItemsEl = document.querySelector('.flex.justify-between.items-end.mb-8 p.text-sky-600');
             
             // Tham chiếu các thẻ input bộ lọc
-            const priceMinInput = document.getElementById('price-min');
-            const priceMaxInput = document.getElementById('price-max');
-            const priceRangeInput = document.getElementById('price-range');
             const tasteCheckboxes = document.querySelectorAll('.taste-checkbox');
             const btnApplyFilter = document.getElementById('btn-apply-filter');
             const btnClearFilter = document.getElementById('btn-clear-filter');
-            const btnSortAsc = document.getElementById('btn-sort-asc');
-            const btnSortDesc = document.getElementById('btn-sort-desc');
             const btnSortTaste = document.getElementById('btn-sort-taste');
 
             let currentSortMode = 'none';
             
             // Lấy userId từ localStorage
             const userId = localStorage.getItem('userId');
-
-            if (btnSortAsc && btnSortDesc) {
-                btnSortAsc.addEventListener('click', () => {
-                    currentSortMode = currentSortMode === 'price-asc' ? 'none' : 'price-asc';
-                    btnSortAsc.classList.toggle('ring-2', currentSortMode === 'price-asc');
-                    btnSortAsc.classList.toggle('ring-primary', currentSortMode === 'price-asc');
-                    btnSortDesc.classList.remove('ring-2', 'ring-primary');
-                    btnSortTaste.classList.remove('ring-2', 'ring-primary');
-                    applyFilters();
-                });
-                btnSortDesc.addEventListener('click', () => {
-                    currentSortMode = currentSortMode === 'price-desc' ? 'none' : 'price-desc';
-                    btnSortDesc.classList.toggle('ring-2', currentSortMode === 'price-desc');
-                    btnSortDesc.classList.toggle('ring-primary', currentSortMode === 'price-desc');
-                    btnSortAsc.classList.remove('ring-2', 'ring-primary');
-                    btnSortTaste.classList.remove('ring-2', 'ring-primary');
-                    applyFilters();
-                });
-            }
 
             // Thêm listener cho nút sắp xếp theo khẩu vị
             if (btnSortTaste) {
@@ -224,16 +134,9 @@
                     currentSortMode = currentSortMode === 'taste' ? 'none' : 'taste';
                     btnSortTaste.classList.toggle('ring-2', currentSortMode === 'taste');
                     btnSortTaste.classList.toggle('ring-primary', currentSortMode === 'taste');
-                    btnSortAsc.classList.remove('ring-2', 'ring-primary');
-                    btnSortDesc.classList.remove('ring-2', 'ring-primary');
                     applyFilters();
                 });
             }
-
-            // Cập nhật text input khi kéo thanh range
-            priceRangeInput.addEventListener('input', (e) => {
-                priceMaxInput.value = e.target.value;
-            });
 
             const renderFoods = (foodsToRender) => {
                 if (foodsToRender && foodsToRender.length > 0) {
@@ -242,8 +145,6 @@
                         totalItemsEl.innerText = `Tìm thấy ${foodsToRender.length} món ăn phù hợp`;
                     }
                     foodsToRender.forEach(food => {
-                        const currentCoop = food.currentPrice?.coopmart || food.basePrice?.coopmart || 0;
-                        const currentBHX = food.currentPrice?.bachhoaxanh || food.basePrice?.bachhoaxanh || 0;
                         const tagsList = food.tags ? (typeof food.tags === 'string' ? food.tags.split(',') : food.tags) : [];
                         const tagsHtml = tagsList.slice(0, 2).map(tag =>
                             `<span class="bg-sky-200/60 text-sky-800 px-3 py-1 rounded-full text-xs font-bold">${tag.trim()}</span>`
@@ -256,21 +157,11 @@
                                 </div>`
                             : '';
                         
-                        // Hiển thị badge nguồn giá
-                        const priceSourceBadge = food.priceSource === 'GoogleGrounding' 
-                            ? `<div class="absolute bottom-4 left-4 bg-blue-500 text-white px-2 py-1 rounded-full text-xs font-bold shadow-sm">
-                                    ✓ Giá thực
-                                </div>`
-                            : `<div class="absolute bottom-4 left-4 bg-orange-400 text-white px-2 py-1 rounded-full text-xs font-bold shadow-sm">
-                                    ~ Giá ước tính
-                                </div>`;
-
                         const cardHtml = `
                         <div class="bg-white rounded-[2.5rem] p-4 shadow-sm border border-sky-50 group hover:shadow-xl transition-all">
                             <div class="relative h-48 mb-4">
                                 <img alt="${food.name}" loading="lazy" decoding="async" class="w-full h-full object-cover rounded-[2rem] transition-transform duration-300 group-hover:scale-[1.02]" src="${food.imageUrl || 'https://via.placeholder.com/500'}" />
                                 ${tasteMatchBadge}
-                                ${priceSourceBadge}
                                 <div class="absolute top-4 right-4 bg-white px-3 py-1.5 rounded-full flex items-center gap-1 shadow-sm">
                                     <span class="text-yellow-400 text-sm">★</span>
                                     <span class="text-xs font-black text-sky-900">${food.rating || '4.8'}</span>
@@ -332,19 +223,6 @@
                     });
                 }
 
-                // Lọc theo khoảng giá ước tính từ nguyên liệu
-                const min = parseInt(priceMinInput.value);
-                const max = parseInt(priceMaxInput.value);
-
-                if (!isNaN(min) || !isNaN(max)) {
-                    filtered = filtered.filter(f => {
-                        const price = f.estimatedPrice || 0;
-                        if (!isNaN(min) && price < min) return false;
-                        if (!isNaN(max) && price > max) return false;
-                        return true;
-                    });
-                }
-
                 // Lọc theo khẩu vị
                 const selectedTastes = Array.from(tasteCheckboxes)
                     .filter(cb => cb.checked)
@@ -358,21 +236,13 @@
                     });
                 }
 
-                // Sắp xếp theo khẩu vị hoặc giá ước tính
+                // Sắp xếp theo khẩu vị
                 if (currentSortMode === 'taste') {
                     // Sắp xếp giảm dần theo % khẩu vị khớp
                     filtered.sort((a, b) => {
                         const aMatch = a.matchPercent || 0;
                         const bMatch = b.matchPercent || 0;
                         return bMatch - aMatch;
-                    });
-                } else if (currentSortMode !== 'none') {
-                    filtered.sort((a, b) => {
-                        const pa = a.estimatedPrice || 0;
-                        const pb = b.estimatedPrice || 0;
-                        if (currentSortMode === 'price-asc') return pa - pb;
-                        if (currentSortMode === 'price-desc') return pb - pa;
-                        return 0;
                     });
                 }
 
@@ -389,9 +259,6 @@
             btnApplyFilter.addEventListener('click', applyFilters);
 
             btnClearFilter.addEventListener('click', () => {
-                priceMinInput.value = '';
-                priceMaxInput.value = '';
-                priceRangeInput.value = '500000';
                 tasteCheckboxes.forEach(cb => cb.checked = false);
                 const searchInput = document.getElementById("global-search-input");
                 if (searchInput) searchInput.value = '';
@@ -409,8 +276,7 @@
                 const res = await fetch(apiUrl);
                 const data = await res.json();
                 if (data.foods && data.foods.length > 0) {
-                    // Tính sẵn giá ước tính cho từng món
-                    allFoods = data.foods.map(f => ({ ...f, estimatedPrice: estimatePrice(f) }));
+                    allFoods = data.foods;
                     
                     // Kiểm tra xem user có preferences hay không (nếu có matchPercent)
                     userHasPreferences = allFoods.some(f => f.matchPercent !== null && f.matchPercent !== undefined);
@@ -427,19 +293,6 @@
             } catch (err) {
                 console.error("Lỗi:", err);
             }
-
-            const sse = new EventSource('/api/foods/realtime-prices');
-            sse.onmessage = (event) => {
-                const updatedFoods = JSON.parse(event.data);
-                updatedFoods.forEach(food => {
-                    const coopEl = document.getElementById(`coop-price-${food.id}`);
-                    const bhxEl = document.getElementById(`bhx-price-${food.id}`);
-                    if (coopEl && bhxEl) {
-                        coopEl.innerText = food.coopmartPrice.toLocaleString("vi-VN") + "đ";
-                        bhxEl.innerText = food.bachhoaxanhPrice.toLocaleString("vi-VN") + "đ";
-                    }
-                });
-            };
         });
     
         // Bộ lọc dạng thu gọn trên điện thoại / máy tính bảng

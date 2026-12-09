@@ -1,17 +1,7 @@
 [
   {
-    "name": "Th\u1ECBt b\u00F2",
+    "name": "Thịt bò",
     "category": "Proteins",
-    "basePrice": {
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:42:01.5801917Z",
-      "priceSource": "Copilot",
-      "coopmart": 130000,
-      "bachhoaxanh": 120000
-    },
     "imageUrl": "https://thitbonhat.vn/wp-content/uploads/2024/05/Tai-sao-thit-bo-bi-hoi.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
@@ -21,19 +11,9 @@
     "updatedAt": "2026-05-16T05:18:20.819058Z"
   },
   {
-    "name": "Th\u1ECBt g\u00E0",
+    "name": "Thịt gà",
     "category": "Proteins",
-    "basePrice": {
-      "coopmart": 60000,
-      "bachhoaxanh": 55000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:42:11.5945085Z",
-      "priceSource": "Copilot",
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?ixlib=rb-4.0.3\u0026auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     "prepImageUrl": null,
     "isAvailable": true,
     "unit": "500g",
@@ -42,18 +22,8 @@
     "updatedAt": "2026-05-16T05:18:20.821541Z"
   },
   {
-    "name": "Th\u1ECBt heo",
+    "name": "Thịt heo",
     "category": "Proteins",
-    "basePrice": {
-      "coopmart": 62000,
-      "bachhoaxanh": 60000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:42:21.0026084Z",
-      "priceSource": "Copilot",
-      "coopmart": 50000,
-      "bachhoaxanh": 52000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
@@ -63,19 +33,9 @@
     "updatedAt": "2026-05-16T05:18:20.8215534Z"
   },
   {
-    "name": "T\u00F4m",
+    "name": "Tôm",
     "category": "Proteins",
-    "basePrice": {
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:42:30.7286146Z",
-      "priceSource": "Copilot",
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?ixlib=rb-4.0.3\u0026auto=format\u0026fit=crop\u0026w=800\u0026q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
     "prepImageUrl": null,
     "isAvailable": true,
     "unit": "khay 200g",
@@ -84,60 +44,30 @@
     "updatedAt": "2026-05-16T05:18:20.8215583Z"
   },
   {
-    "name": "Tr\u1EE9ng",
+    "name": "Trứng",
     "category": "Proteins",
-    "basePrice": {
-      "coopmart": 32000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:42:40.1477699Z",
-      "priceSource": "Copilot",
-      "coopmart": 32000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "qu\u1EA3",
+    "unit": "quả",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8215631Z",
     "updatedAt": "2026-05-16T05:18:20.8215631Z"
   },
   {
-    "name": "\u0110\u1EADu ph\u1EE5",
+    "name": "Đậu phụ",
     "category": "Proteins",
-    "basePrice": {
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:42:51.1039084Z",
-      "priceSource": "Copilot",
-      "coopmart": 6000,
-      "bachhoaxanh": 5000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "mi\u1EBFng",
+    "unit": "miếng",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8215684Z",
     "updatedAt": "2026-05-16T05:18:20.8215684Z"
   },
   {
-    "name": "M\u1EF1c",
+    "name": "Mực",
     "category": "Proteins",
-    "basePrice": {
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:43:01.4225979Z",
-      "priceSource": "Copilot",
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
@@ -147,18 +77,8 @@
     "updatedAt": "2026-05-16T05:18:20.8215732Z"
   },
   {
-    "name": "C\u00E1",
+    "name": "Cá",
     "category": "Proteins",
-    "basePrice": {
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:43:10.9716915Z",
-      "priceSource": "Copilot",
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
@@ -168,102 +88,52 @@
     "updatedAt": "2026-05-16T05:18:20.8215778Z"
   },
   {
-    "name": "Rau c\u1EA3i",
+    "name": "Rau cải",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 32000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:43:20.55141Z",
-      "priceSource": "Copilot",
-      "coopmart": 32000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "b\u00F3 500g",
+    "unit": "bó 500g",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8215824Z",
     "updatedAt": "2026-05-16T05:18:20.8215825Z"
   },
   {
-    "name": "X\u00E0 l\u00E1ch",
+    "name": "Xà lách",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:43:29.8317079Z",
-      "priceSource": "Copilot",
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "b\u00F3 500g",
+    "unit": "bó 500g",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8215873Z",
     "updatedAt": "2026-05-16T05:18:20.8215873Z"
   },
   {
-    "name": "C\u00E0 chua",
+    "name": "Cà chua",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:43:40.2572645Z",
-      "priceSource": "Copilot",
-      "coopmart": 30000,
-      "bachhoaxanh": 25000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "b\u00F3 500g",
+    "unit": "bó 500g",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.821607Z",
     "updatedAt": "2026-05-16T05:18:20.821607Z"
   },
   {
-    "name": "N\u1EA5m",
+    "name": "Nấm",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:43:49.9057903Z",
-      "priceSource": "Copilot",
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "b\u00F3 500g",
+    "unit": "bó 500g",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216116Z",
     "updatedAt": "2026-05-16T05:18:20.8216116Z"
   },
   {
-    "name": "C\u00E0 r\u1ED1t",
+    "name": "Cà rốt",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:43:59.7148782Z",
-      "priceSource": "Copilot",
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
@@ -273,39 +143,19 @@
     "updatedAt": "2026-05-16T05:18:20.8216162Z"
   },
   {
-    "name": "Gi\u00E1 \u0111\u1ED7",
+    "name": "Giá đỗ",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:44:10.9786341Z",
-      "priceSource": "Copilot",
-      "coopmart": 30000,
-      "bachhoaxanh": 25000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "b\u00F3 500g",
+    "unit": "bó 500g",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216208Z",
     "updatedAt": "2026-05-16T05:18:20.8216208Z"
   },
   {
-    "name": "D\u01B0a leo",
+    "name": "Dưa leo",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:44:22.1797584Z",
-      "priceSource": "Copilot",
-      "coopmart": 27000,
-      "bachhoaxanh": 25000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
@@ -315,22 +165,12 @@
     "updatedAt": "2026-05-16T05:18:20.8216255Z"
   },
   {
-    "name": "Khoai t\u00E2y",
+    "name": "Khoai tây",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:44:32.5844969Z",
-      "priceSource": "Copilot",
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "c\u1EE7/tr\u00E1i",
+    "unit": "củ/trái",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.82163Z",
     "updatedAt": "2026-05-16T05:18:20.82163Z"
@@ -338,79 +178,39 @@
   {
     "name": "Khoai lang",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 32000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:44:42.3198283Z",
-      "priceSource": "Copilot",
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "c\u1EE7/tr\u00E1i",
+    "unit": "củ/trái",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216347Z",
     "updatedAt": "2026-05-16T05:18:20.8216348Z"
   },
   {
-    "name": "Rau d\u1EC1n",
+    "name": "Rau dền",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 32000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:44:51.7385394Z",
-      "priceSource": "Copilot",
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "b\u00F3 500g",
+    "unit": "bó 500g",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216396Z",
     "updatedAt": "2026-05-16T05:18:20.8216397Z"
   },
   {
-    "name": "X\u00FAp l\u01A1 xanh",
+    "name": "Xúp lơ xanh",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 32000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:45:01.469448Z",
-      "priceSource": "Copilot",
-      "coopmart": 40000,
-      "bachhoaxanh": 35000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "c\u00E2y 500g",
+    "unit": "cây 500g",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216442Z",
     "updatedAt": "2026-05-16T05:18:20.8216442Z"
   },
   {
-    "name": "\u1EDAt chu\u00F4ng",
+    "name": "Ớt chuông",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:45:11.1962844Z",
-      "priceSource": "Copilot",
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
@@ -420,60 +220,30 @@
     "updatedAt": "2026-05-16T05:18:20.8216489Z"
   },
   {
-    "name": "B\u00ED \u0111\u1ECF",
+    "name": "Bí đỏ",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 32000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:45:20.4540049Z",
-      "priceSource": "Copilot",
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "c\u1EE7/tr\u00E1i",
+    "unit": "củ/trái",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216535Z",
     "updatedAt": "2026-05-16T05:18:20.8216535Z"
   },
   {
-    "name": "B\u1EAFp",
+    "name": "Bắp",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:45:29.6613863Z",
-      "priceSource": "Copilot",
-      "coopmart": 16000,
-      "bachhoaxanh": 15000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "c\u1EE7/tr\u00E1i",
+    "unit": "củ/trái",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216581Z",
     "updatedAt": "2026-05-16T05:18:20.8216581Z"
   },
   {
-    "name": "H\u00E0nh t\u00E2y",
+    "name": "Hành tây",
     "category": "Vegetables",
-    "basePrice": {
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:45:39.2471665Z",
-      "priceSource": "Copilot",
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
@@ -483,337 +253,177 @@
     "updatedAt": "2026-05-16T05:18:20.8216659Z"
   },
   {
-    "name": "C\u01A1m",
+    "name": "Cơm",
     "category": "Carbs",
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:45:48.577552Z",
-      "priceSource": "Copilot",
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "ph\u1EA7n",
+    "unit": "phần",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216708Z",
     "updatedAt": "2026-05-16T05:18:20.8216709Z"
   },
   {
-    "name": "B\u00FAn",
+    "name": "Bún",
     "category": "Carbs",
-    "basePrice": {
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:45:58.2063374Z",
-      "priceSource": "Copilot",
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
     "imageUrl": "https://cdn.tgdd.vn/2020/12/content/meo-chon-mua-cach-che-bien-thit-bo-khong-hoi-va-cac-mon-ngon-5-800x494.jpg",
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "ph\u1EA7n",
+    "unit": "phần",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216756Z",
     "updatedAt": "2026-05-16T05:18:20.8216757Z"
   },
   {
-    "name": "Ph\u1EDF",
+    "name": "Phở",
     "category": "Carbs",
-    "basePrice": {
-      "coopmart": 55000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:46:07.7514697Z",
-      "priceSource": "Copilot",
-      "coopmart": 55000,
-      "bachhoaxanh": 50000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "ph\u1EA7n",
+    "unit": "phần",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216803Z",
     "updatedAt": "2026-05-16T05:18:20.8216803Z"
   },
   {
-    "name": "M\u00EC t\u00F4m",
+    "name": "Mì tôm",
     "category": "Carbs",
-    "basePrice": {
-      "coopmart": 13000,
-      "bachhoaxanh": 12000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:46:19.4907223Z",
-      "priceSource": "Copilot",
-      "coopmart": 3500,
-      "bachhoaxanh": 3000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "g\u00F3i",
+    "unit": "gói",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.821684Z",
     "updatedAt": "2026-05-16T05:18:20.821684Z"
   },
   {
-    "name": "M\u00EC \u00DD",
+    "name": "Mì Ý",
     "category": "Carbs",
-    "basePrice": {
-      "coopmart": 52000,
-      "bachhoaxanh": 50000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:46:30.5004681Z",
-      "priceSource": "Copilot",
-      "coopmart": 30000,
-      "bachhoaxanh": 25000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "g\u00F3i",
+    "unit": "gói",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216877Z",
     "updatedAt": "2026-05-16T05:18:20.8216877Z"
   },
   {
-    "name": "B\u00E1nh m\u00EC",
+    "name": "Bánh mì",
     "category": "Carbs",
-    "basePrice": {
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:46:40.3002394Z",
-      "priceSource": "Copilot",
-      "coopmart": 16000,
-      "bachhoaxanh": 15000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "\u1ED5",
+    "unit": "ổ",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216912Z",
     "updatedAt": "2026-05-16T05:18:20.8216912Z"
   },
   {
-    "name": "Mi\u1EBFn",
+    "name": "Miến",
     "category": "Carbs",
-    "basePrice": {
-      "coopmart": 27000,
-      "bachhoaxanh": 25000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:46:50.004254Z",
-      "priceSource": "Copilot",
-      "coopmart": 27000,
-      "bachhoaxanh": 25000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "ph\u1EA7n",
+    "unit": "phần",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216948Z",
     "updatedAt": "2026-05-16T05:18:20.8216948Z"
   },
   {
-    "name": "H\u00E0nh l\u00E1",
+    "name": "Hành lá",
     "category": "Spices",
-    "basePrice": {
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:47:00.1436617Z",
-      "priceSource": "Copilot",
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "g\u00F3i/b\u00F3 nh\u1ECF",
+    "unit": "gói/bó nhỏ",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8216983Z",
     "updatedAt": "2026-05-16T05:18:20.8216983Z"
   },
   {
-    "name": "\u1EDAt",
+    "name": "Ớt",
     "category": "Spices",
-    "basePrice": {
-      "coopmart": 32000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:47:09.8214704Z",
-      "priceSource": "Copilot",
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "g\u00F3i/b\u00F3 nh\u1ECF",
+    "unit": "gói/bó nhỏ",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.821702Z",
     "updatedAt": "2026-05-16T05:18:20.821702Z"
   },
   {
-    "name": "T\u1ECFi",
+    "name": "Tỏi",
     "category": "Spices",
-    "basePrice": {
-      "coopmart": 42000,
-      "bachhoaxanh": 40000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:47:19.9761724Z",
-      "priceSource": "Copilot",
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "g\u00F3i/b\u00F3 nh\u1ECF",
+    "unit": "gói/bó nhỏ",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8217057Z",
     "updatedAt": "2026-05-16T05:18:20.8217058Z"
   },
   {
-    "name": "G\u1EEBng",
+    "name": "Gừng",
     "category": "Spices",
-    "basePrice": {
-      "coopmart": 42000,
-      "bachhoaxanh": 40000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:47:29.7719756Z",
-      "priceSource": "Copilot",
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "g\u00F3i/b\u00F3 nh\u1ECF",
+    "unit": "gói/bó nhỏ",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8217284Z",
     "updatedAt": "2026-05-16T05:18:20.8217284Z"
   },
   {
-    "name": "H\u00E0nh t\u00EDm",
+    "name": "Hành tím",
     "category": "Spices",
-    "basePrice": {
-      "coopmart": 32000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:47:39.7424571Z",
-      "priceSource": "Copilot",
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "g\u00F3i/b\u00F3 nh\u1ECF",
+    "unit": "gói/bó nhỏ",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8217342Z",
     "updatedAt": "2026-05-16T05:18:20.8217342Z"
   },
   {
-    "name": "S\u1EA3",
+    "name": "Sả",
     "category": "Spices",
-    "basePrice": {
-      "coopmart": 32000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:47:49.3959838Z",
-      "priceSource": "Copilot",
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "g\u00F3i/b\u00F3 nh\u1ECF",
+    "unit": "gói/bó nhỏ",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8217377Z",
     "updatedAt": "2026-05-16T05:18:20.8217378Z"
   },
   {
-    "name": "L\u00E1 chanh",
+    "name": "Lá chanh",
     "category": "Spices",
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:48:00.9268126Z",
-      "priceSource": "Copilot",
-      "coopmart": 25000,
-      "bachhoaxanh": 20000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "g\u00F3i/b\u00F3 nh\u1ECF",
+    "unit": "gói/bó nhỏ",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8217413Z",
     "updatedAt": "2026-05-16T05:18:20.8217414Z"
   },
   {
-    "name": "Rau m\u00F9i (ng\u00F2)",
+    "name": "Rau mùi (ngò)",
     "category": "Spices",
-    "basePrice": {
-      "coopmart": 22000,
-      "bachhoaxanh": 20000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:48:12.8054395Z",
-      "priceSource": "Copilot",
-      "coopmart": 6000,
-      "bachhoaxanh": 5000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "g\u00F3i/b\u00F3 nh\u1ECF",
+    "unit": "gói/bó nhỏ",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8217449Z",
     "updatedAt": "2026-05-16T05:18:20.821745Z"
   },
   {
-    "name": "H\u00FAng qu\u1EBF",
+    "name": "Húng quế",
     "category": "Spices",
-    "basePrice": {
-      "coopmart": 35000,
-      "bachhoaxanh": 30000
-    },
-    "currentPrice": {
-      "updatedAt": "2026-06-02T10:48:23.2899354Z",
-      "priceSource": "Copilot",
-      "coopmart": 25000,
-      "bachhoaxanh": 20000
-    },
     "imageUrl": null,
     "prepImageUrl": null,
     "isAvailable": true,
-    "unit": "g\u00F3i/b\u00F3 nh\u1ECF",
+    "unit": "gói/bó nhỏ",
     "id": null,
     "createdAt": "2026-05-16T05:18:20.8217486Z",
     "updatedAt": "2026-05-16T05:18:20.8217486Z"
