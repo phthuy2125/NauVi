@@ -74,6 +74,13 @@ services:
       - SmtpSettings__Password=${SMTP_PASS:-}
       - SmtpSettings__SenderEmail=${SMTP_SENDER_EMAIL:-}
       - SmtpSettings__SenderName=NauVi - Nền tảng ẩm thực
+      - BREVO_API_KEY=${BREVO_API_KEY:-}
+      - RESEND_API_KEY=${RESEND_API_KEY:-}
+      - RESEND_FROM=${RESEND_FROM:-}
+      - GMAIL_CLIENT_ID=${GMAIL_CLIENT_ID:-}
+      - GMAIL_CLIENT_SECRET=${GMAIL_CLIENT_SECRET:-}
+      - GMAIL_REFRESH_TOKEN=${GMAIL_REFRESH_TOKEN:-}
+      - GMAIL_SENDER=${GMAIL_SENDER:-}
     volumes:
       - nauvi_uploads:/app/uploads
     networks:
