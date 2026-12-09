@@ -119,34 +119,12 @@
 
         <!-- Right: Summary & Suggestions -->
         <div class="lg:col-span-4 space-y-8">
-            <!-- Price Calculator Card -->
+            <!-- Thẻ nguyên liệu đã chọn -->
             <div class="bg-surface-container-lowest rounded-3xl p-6 shadow-xl border border-outline-variant/20 sticky top-28">
                 <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
-                    <span class="material-symbols-outlined text-primary">calculate</span>
-                    Tổng chi phí dự kiến
+                    <span class="material-symbols-outlined text-primary">checklist</span>
+                    Nguyên liệu đã chọn
                 </h3>
-                <div class="space-y-4 mb-8">
-                    <div class="bg-blue-50 dark:bg-blue-950/20 p-5 rounded-2xl border border-blue-100 dark:border-blue-900/30">
-                        <div class="flex justify-between items-center mb-2">
-                            <span class="text-blue-700 dark:text-blue-400 font-bold flex items-center gap-2">
-                                <div class="w-6 h-6 rounded-full bg-blue-600 text-white flex justify-center items-center text-[10px] font-bold">C</div>
-                                Coopmart
-                            </span>
-                            <span class="bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300 text-[10px] px-2 py-0.5 rounded-full font-bold">NHANH</span>
-                        </div>
-                        <p class="text-2xl font-800 text-blue-800 dark:text-blue-300" id="total-coop">0đ</p>
-                    </div>
-                    <div class="bg-green-50 dark:bg-green-950/20 p-5 rounded-2xl border border-green-100 dark:border-green-900/30">
-                        <div class="flex justify-between items-center mb-2">
-                            <span class="text-green-700 dark:text-green-400 font-bold flex items-center gap-2">
-                                <div class="w-6 h-6 rounded-full bg-green-500 text-white flex justify-center items-center text-[10px] font-bold">B</div>
-                                Bách Hóa Xanh
-                            </span>
-                            <span class="bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300 text-[10px] px-2 py-0.5 rounded-full font-bold">RẺ HƠN</span>
-                        </div>
-                        <p class="text-2xl font-800 text-green-800 dark:text-green-300" id="total-bhx">0đ</p>
-                    </div>
-                </div>
                 <div id="selected-list" class="space-y-2 mb-6 max-h-48 overflow-y-auto pr-2 custom-scrollbar">
                     <p class="text-on-surface-variant text-sm text-center italic">Chưa chọn nguyên liệu nào</p>
                 </div>
@@ -256,26 +234,18 @@
 
         function updateSummary() {
             const listContainer = document.getElementById("selected-list");
-            const totalCoopEl = document.getElementById("total-coop");
-            const totalBHXEl = document.getElementById("total-bhx");
             if (selectedNames.size === 0) {
                 listContainer.innerHTML = `<p class="text-on-surface-variant text-sm text-center italic">Chưa chọn nguyên liệu nào</p>`;
-                totalCoopEl.innerText = "0đ";
-                totalBHXEl.innerText = "0đ";
                 return;
             }
-            let totalCoop = 0, totalBHX = 0, html = "";
+            let html = "";
             selectedNames.forEach(name => {
                 const ing = allIngredients.find(i => i.name === name);
                 if (ing) {
-                    totalCoop += ing.currentPrice.coopmart;
-                    totalBHX += ing.currentPrice.bachhoaxanh;
                     html += `<div class="flex items-center justify-between bg-surface-container-high/50 p-3 rounded-xl"><span class="text-sm font-medium">${getEmojiForIngredient(name)} ${name}</span><button onclick="toggleIngredient('${name}'); event.stopPropagation();" class="text-error"><span class="material-symbols-outlined text-sm">close</span></button></div>`;
                 }
             });
             listContainer.innerHTML = html;
-            totalCoopEl.innerText = formatPrice(totalCoop);
-            totalBHXEl.innerText = formatPrice(totalBHX);
         }
 
         async function getSuggestions() {
@@ -368,7 +338,6 @@
             }).join("");
         }
 
-        function formatPrice(price) { return new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND' }).format(price); }
         function getEmojiForIngredient(name) {
             const map = { 
                 "Thịt bò": "🥩", "Thịt gà": "🍗", "Thịt heo": "🥓", "Tôm": "🍤", "Trứng": "🥚",  "Mực": "🦑", "Cá": "🐟", "Đậu phụ": "⬛",
