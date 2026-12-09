@@ -75,6 +75,8 @@ services:
       - SmtpSettings__SenderEmail=${SMTP_SENDER_EMAIL:-}
       - SmtpSettings__SenderName=NauVi - Nền tảng ẩm thực
       - BREVO_API_KEY=${BREVO_API_KEY:-}
+      - RESEND_API_KEY=${RESEND_API_KEY:-}
+      - RESEND_FROM=${RESEND_FROM:-}
     volumes:
       - nauvi_uploads:/app/uploads
     networks:

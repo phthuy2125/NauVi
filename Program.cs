@@ -58,7 +58,11 @@ builder.Services.AddHttpClient<IFoodImagePredictionService, FoodImagePredictionS
 // Đăng ký dịch vụ tra cứu món ăn & gửi email công thức
 builder.Services.AddScoped<IFoodService, FoodService>();
 // Render free chặn cổng SMTP (25/465/587) → khi có BREVO_API_KEY thì gửi mail qua HTTPS API (cổng 443)
-if (!string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable("BREVO_API_KEY")))
+if (!string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable("RESEND_API_KEY")))
+{
+    builder.Services.AddHttpClient<IEmailSender, ResendEmailSender>();
+}
+else if (!string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable("BREVO_API_KEY")))
 {
     builder.Services.AddHttpClient<IEmailSender, BrevoEmailSender>();
 }
