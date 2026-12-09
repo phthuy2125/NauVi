@@ -52,7 +52,6 @@ builder.Services.AddSingleton<MongoDbContext>();
 builder.Services.AddSingleton<JwtService>();
 builder.Services.AddSingleton<GoogleAuthService>();
 builder.Services.AddHttpClient<GeminiService>();
-builder.Services.AddHttpClient<CopilotService>();
 builder.Services.AddHttpClient<IFoodImagePredictionService, FoodImagePredictionService>();
 
 // Đăng ký dịch vụ tra cứu món ăn & gửi email công thức
@@ -82,8 +81,6 @@ builder.Services.AddScoped<IImageStorage, LocalImageStorage>();
 
 builder.Services.AddSingleton<DatabaseSeeder>();
 
-// Service lưu vào MongoDB collection "price_records"
-builder.Services.AddSingleton<MongoDbService>();
 
 
 builder.Services.AddCors(options =>
@@ -254,21 +251,6 @@ if (args.Contains("--seed-posts", StringComparer.OrdinalIgnoreCase))
     return;
 }
 
-
-if (args.Contains("--seed-copilot", StringComparer.OrdinalIgnoreCase))
-{
-    Console.WriteLine("🔍 Bắt đầu lấy giá thực từ BachHoaXanh & Coop Online qua Microsoft Copilot...");
-    using var scope = app.Services.CreateScope();
-    
-    var copilotSvc = scope.ServiceProvider.GetRequiredService<CopilotService>();
-    await copilotSvc.UpdateIngredientsJsonAsync();
-    
-    var seeder = scope.ServiceProvider.GetRequiredService<DatabaseSeeder>();
-    await seeder.SeedIngredientsAsync();
-    
-    Console.WriteLine("\n✅ Hoàn tất! Dữ liệu đã được lưu vào ingredients.json và MongoDB.");
-    return;
-}
 
 if (args.Contains("--list-models", StringComparer.OrdinalIgnoreCase))
 {

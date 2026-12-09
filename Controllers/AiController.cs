@@ -332,9 +332,6 @@ JSON mẫu:
         [JsonPropertyName("tags")]
         public List<string>? Tags { get; set; }
 
-        [JsonPropertyName("basePrice")]
-        public object? BasePrice { get; set; }
-
         [JsonPropertyName("huong_dan_nau")]
         public List<string>? HuongDanNau { get; set; }
 

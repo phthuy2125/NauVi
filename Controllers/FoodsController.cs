@@ -317,10 +317,6 @@ public sealed class FoodsController : ControllerBase
                 food.ImageUrl,
                 food.Restaurant,
                 food.Tags,
-                food.BasePrice,
-                food.CurrentPrice,
-                priceSource = food.CurrentPrice?.PriceSource ?? "GeminiKnowledge",
-                food.PriceHistory,
                 food.IsAvailable,
                 food.Rating,
                 food.ReviewCount,
@@ -498,39 +494,6 @@ public sealed class FoodsController : ControllerBase
         }
     }
 
-    [HttpGet("realtime-prices")]
-    public async Task RealtimePrices(CancellationToken cancellationToken)
-    {
-        Response.Headers.Append("Content-Type", "text/event-stream");
-        Response.Headers.Append("Cache-Control", "no-cache");
-        Response.Headers.Append("Connection", "keep-alive");
-
-        while (!cancellationToken.IsCancellationRequested)
-        {
-            try
-            {
-                var foods = await _dbContext.Foods.Find(x => x.IsAvailable).ToListAsync(cancellationToken);
-                var payload = foods.Select(food => new
-                {
-                    id = food.Id,
-                    coopmartPrice = food.CurrentPrice?.Coopmart ?? 0,
-                    bachhoaxanhPrice = food.CurrentPrice?.Bachhoaxanh ?? 0,
-                    status = LocalTimeStatusHelper.GetCurrentStatus(),
-                    currentHour = DateTime.Now.Hour
-                });
-
-                await Response.WriteAsync($"data: {JsonSerializer.Serialize(payload)}\n\n", cancellationToken);
-                await Response.Body.FlushAsync(cancellationToken);
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine("Lỗi khi lấy dữ liệu giá thời gian thực: " + ex.Message);
-            }
-
-            await Task.Delay(TimeSpan.FromSeconds(10), cancellationToken);
-        }
-    }
-
     [Authorize]
     [HttpPost]
     [Consumes("multipart/form-data")]
@@ -571,17 +534,6 @@ public sealed class FoodsController : ControllerBase
                 Restaurant = form.Restaurant,
                 Tags = ParseArray(form.Tags),
                 ImageUrl = imageUrl,
-                BasePrice = new PricePair
-                {
-                    Coopmart = decimal.TryParse(form.BasePriceCoop, out var coop) ? coop : 0,
-                    Bachhoaxanh = decimal.TryParse(form.BasePriceBHX, out var bhx) ? bhx : 0
-                },
-                CurrentPrice = new CurrentPriceInfo
-                {
-                    Coopmart = decimal.TryParse(form.BasePriceCoop, out var currentCoop) ? currentCoop : 0,
-                    Bachhoaxanh = decimal.TryParse(form.BasePriceBHX, out var currentBhx) ? currentBhx : 0,
-                    UpdatedAt = DateTime.UtcNow
-                },
                 Rating = 5.0m,
                 ReviewCount = 0,
                 IsAvailable = true,
@@ -667,8 +619,6 @@ KHÔNG giải thích thêm, chỉ trả về mảng JSON.
             }
 
             var ingredients = await _dbContext.Ingredients.Find(x => names.Contains(x.Name)).ToListAsync();
-            var totalCoop = ingredients.Sum(x => x.CurrentPrice?.Coopmart ?? 0);
-            var totalBhx = ingredients.Sum(x => x.CurrentPrice?.Bachhoaxanh ?? 0);
 
             var foods = await _dbContext.Foods.Find(Builders<Food>.Filter.Empty).ToListAsync();
             var matches = foods
@@ -686,7 +636,6 @@ KHÔNG giải thích thêm, chỉ trả về mảng JSON.
 
             return Ok(new
             {
-                totalPrice = new { coopmart = totalCoop, bachhoaxanh = totalBhx },
                 selectedIngredients = ingredients,
                 suggestedFoods = matches
             });
@@ -701,149 +650,6 @@ KHÔNG giải thích thêm, chỉ trả về mảng JSON.
     {
         if (string.IsNullOrWhiteSpace(raw)) return new List<string>();
         return raw.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries).ToList();
-    }
-
-    // =====================================================================
-    // ENDPOINT CHO OPENCLAW: Nhận dữ liệu giá scrape từ BHX / Coopmart
-    // POST /api/prices/update-scraped
-    // Header: X-Scraper-Key: <giá trị trong appsettings.json>
-    // Body: danh sách ScrapedPriceItem
-    // =====================================================================
-    [HttpPost("/api/prices/update-scraped")]
-    public async Task<IActionResult> UpdateScrapedPrices(
-        [FromHeader(Name = "X-Scraper-Key")] string? scraperKey,
-        [FromBody] List<ScrapedPriceItem>? items)
-    {
-        // Xác thực bằng scraper key đơn giản (không cần JWT)
-        var expectedKey = _dbContext.GetType().Assembly
-            .GetType("Microsoft.Extensions.Configuration.IConfiguration") is null
-            ? "foodwise-scraper-key"
-            : "foodwise-scraper-key";
-
-        // Đọc key từ config thông qua HttpContext
-            var cfg = HttpContext.RequestServices.GetService<IConfiguration>();
-            var configKey = cfg?["NauVi:ScraperApiKey"] ?? cfg?["FoodWise:ScraperApiKey"] ?? "nauvi-scraper-key";
-
-        if (string.IsNullOrWhiteSpace(scraperKey) || scraperKey != configKey)
-        {
-            return Unauthorized(new { message = "Scraper key không hợp lệ. Thêm header: X-Scraper-Key" });
-        }
-
-        if (items is null || items.Count == 0)
-        {
-            return BadRequest(new { message = "Không có dữ liệu giá nào được gửi lên." });
-        }
-
-        var updatedIngredients = 0;
-        var updatedFoods = 0;
-        var skipped = new List<string>();
-        var utcNow = DateTime.UtcNow;
-
-        foreach (var item in items)
-        {
-            if (string.IsNullOrWhiteSpace(item.Name)) continue;
-
-            // Tìm trong Ingredients trước
-            var ingredient = await _dbContext.Ingredients
-                .Find(x => x.Name.ToLower() == item.Name.ToLower())
-                .FirstOrDefaultAsync();
-
-            if (ingredient is not null)
-            {
-                var update = Builders<Ingredient>.Update
-                    .Set(x => x.CurrentPrice.UpdatedAt, utcNow)
-                    .Set(x => x.UpdatedAt, utcNow);
-
-                if (item.Store?.ToLower().Contains("coopmart") == true && item.Price > 0)
-                    update = update.Set(x => x.CurrentPrice.Coopmart, item.Price);
-                else if (item.Store?.ToLower().Contains("bach") == true && item.Price > 0)
-                    update = update.Set(x => x.CurrentPrice.Bachhoaxanh, item.Price);
-                else
-                {
-                    // Cập nhật cả hai nếu không rõ cửa hàng
-                    if (item.Price > 0)
-                        update = update
-                            .Set(x => x.CurrentPrice.Coopmart, item.Price)
-                            .Set(x => x.CurrentPrice.Bachhoaxanh, item.Price);
-                }
-
-                await _dbContext.Ingredients.UpdateOneAsync(x => x.Id == ingredient.Id, update);
-                updatedIngredients++;
-                continue;
-            }
-
-            // Nếu không tìm thấy trong Ingredients, tìm trong Foods
-            var food = await _dbContext.Foods
-                .Find(x => x.Name.ToLower() == item.Name.ToLower())
-                .FirstOrDefaultAsync();
-
-            if (food is not null)
-            {
-                var update = Builders<Food>.Update
-                    .Set(x => x.CurrentPrice.UpdatedAt, utcNow)
-                    .Set(x => x.UpdatedAt, utcNow);
-
-                if (item.Store?.ToLower().Contains("coopmart") == true && item.Price > 0)
-                    update = update.Set(x => x.CurrentPrice.Coopmart, item.Price);
-                else if (item.Store?.ToLower().Contains("bach") == true && item.Price > 0)
-                    update = update.Set(x => x.CurrentPrice.Bachhoaxanh, item.Price);
-                else if (item.Price > 0)
-                    update = update
-                        .Set(x => x.CurrentPrice.Coopmart, item.Price)
-                        .Set(x => x.CurrentPrice.Bachhoaxanh, item.Price);
-
-                await _dbContext.Foods.UpdateOneAsync(x => x.Id == food.Id, update);
-                updatedFoods++;
-                continue;
-            }
-
-            skipped.Add(item.Name);
-        }
-
-        return Ok(new
-        {
-            message = $"Cập nhật thành công {updatedIngredients} nguyên liệu, {updatedFoods} món ăn.",
-            updatedIngredients,
-            updatedFoods,
-            skipped,
-            updatedAt = utcNow
-        });
-    }
-
-    // =====================================================================
-    // ENDPOINT HỖ TRỢ OPENCLAW: Lấy danh sách tên nguyên liệu có trong DB
-    // GET /api/prices/ingredient-names
-    // Dùng để OpenClaw biết cần tìm kiếm giá của những nguyên liệu nào
-    // =====================================================================
-    [HttpGet("/api/prices/ingredient-names")]
-    public async Task<IActionResult> GetIngredientNames()
-    {
-        try
-        {
-            var ingredients = await _dbContext.Ingredients
-                .Find(x => x.IsAvailable)
-                .ToListAsync();
-
-            var result = ingredients.Select(i => new
-            {
-                name = i.Name,
-                category = i.Category,
-                currentCoopmart = i.CurrentPrice?.Coopmart ?? 0,
-                currentBHX = i.CurrentPrice?.Bachhoaxanh ?? 0,
-                lastUpdated = i.CurrentPrice?.UpdatedAt
-            });
-
-            return Ok(new
-            {
-                count = result.Count(),
-                ingredients = result,
-                hint = "Dùng danh sách này để OpenClaw tìm kiếm giá trên BachHoaXanh và Coopmart"
-            });
-        }
-        catch (Exception ex)
-        {
-            return StatusCode(500, new { error = ex.Message });
-        }
     }
 
     /// <summary>
@@ -1003,25 +809,4 @@ public class AddCommentRequest
 public class UpdatePrepImageRequest
 {
     public string ImageUrl { get; set; } = string.Empty;
-}
-
-/// <summary>
-/// Dữ liệu giá một sản phẩm do OpenClaw scrape từ web.
-/// </summary>
-public class ScrapedPriceItem
-{
-    /// <summary>Tên sản phẩm (phải khớp tên trong DB)</summary>
-    public string Name { get; set; } = string.Empty;
-
-    /// <summary>Giá (VND)</summary>
-    public decimal Price { get; set; }
-
-    /// <summary>Tên cửa hàng: "coopmart" hoặc "bachhoaxanh"</summary>
-    public string? Store { get; set; }
-
-    /// <summary>Đơn vị tính (tùy chọn)</summary>
-    public string? Unit { get; set; }
-
-    /// <summary>URL nguồn đã scrape (tùy chọn, để debug)</summary>
-    public string? SourceUrl { get; set; }
 }

@@ -41,15 +41,6 @@ public sealed class Food : MongoEntity
     [BsonElement("tags")]
     public List<string> Tags { get; set; } = new();
 
-    [BsonElement("basePrice")]
-    public PricePair BasePrice { get; set; } = new();
-
-    [BsonElement("currentPrice")]
-    public CurrentPriceInfo CurrentPrice { get; set; } = new();
-
-    [BsonElement("priceHistory")]
-    public List<PriceHistoryItem> PriceHistory { get; set; } = new();
-
     [BsonElement("isAvailable")]
     public bool IsAvailable { get; set; } = true;
 
