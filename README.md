@@ -12,8 +12,8 @@ Tên đề tài (Eng):Developing NauVi - A Food Discovery and Sharing Platform R
 
 | Chỉ số | Cách đo | Trước | Sau (mục tiêu) | Ngày đo | Bằng chứng |
 |---|---|---|---|---|---|
-| **Top-3 accuracy** của mô hình nhận diện món ăn | Chạy mô hình trên tập ảnh kiểm thử đã gán nhãn; tính tỉ lệ ảnh có nhãn đúng nằm trong 3 dự đoán có xác suất cao nhất | Chưa đo (baseline: mô hình cơ sở) | --- | W1 - W2 và W8 | Bảng kết quả đánh giá trên tập kiểm thử, confusion matrix, nhật ký chạy mô hình |
-| **Thời gian tìm thông tin và công thức từ ảnh món ăn** | Bấm giờ từ lúc bắt đầu tìm đến khi tìm được công thức phù hợp | ~35 giấy | Giảm dự kiến ít nhất 30% so với trước | W1 - W2 và W8 | Bảng ghi kết quả thử nghiệm |
+| **Top-3 accuracy** của mô hình nhận diện món ăn | Chạy mô hình trên tập ảnh kiểm thử đã gán nhãn; tính tỉ lệ ảnh có nhãn đúng nằm trong 3 dự đoán có xác suất cao nhất | (baseline: MobileNetV2 đóng băng trên 20 món) - 81,2% | (MobileNetV2 đóng băng trên 20 món)- 84,4%  | 10/12/2026 | ml/results/phieu_do.csv |
+| **Thời gian tìm thông tin và công thức từ ảnh món ăn** | Bấm giờ từ lúc bắt đầu tìm đến khi tìm được công thức phù hợp | ~30 giây | ~15 giây | 10/12/2026 | Bảng ghi kết quả thử nghiệm |
 ---
 
 ## 🚀 Hướng dẫn cài đặt và chạy dự án
