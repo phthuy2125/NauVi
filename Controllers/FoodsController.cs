@@ -23,6 +23,7 @@ public sealed class FoodsController : ControllerBase
     private readonly IWebHostEnvironment _environment;
     private readonly IFoodImagePredictionService _predictionService;
     private readonly IConfiguration _configuration;
+    private readonly ICloudImageUploader? _cloud;
 
     public FoodsController(
         MongoDbContext dbContext,
@@ -30,8 +31,10 @@ public sealed class FoodsController : ControllerBase
         GeminiService geminiService,
         IWebHostEnvironment environment,
         IFoodImagePredictionService predictionService,
-        IConfiguration configuration)
+        IConfiguration configuration,
+        ICloudImageUploader? cloud = null)
     {
+        _cloud = cloud;
         _dbContext = dbContext;
         _jwtService = jwtService;
         _geminiService = geminiService;
@@ -470,18 +473,26 @@ public sealed class FoodsController : ControllerBase
             if (food is null)
                 return NotFound(new { message = "Không tìm thấy món ăn." });
 
-            // Save file to uploads/
-            var uploadsDir = Path.Combine(_environment.ContentRootPath, "uploads");
-            Directory.CreateDirectory(uploadsDir);
-            var fileName = $"prep-{id}-{DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()}{ext}";
-            var filePath = Path.Combine(uploadsDir, fileName);
-
-            await using (var stream = System.IO.File.Create(filePath))
+            string imageUrl;
+            if (_cloud is { IsConfigured: true })
             {
-                await file.CopyToAsync(stream);
+                imageUrl = await _cloud!.UploadAsync(file, "nauvi/foods");
             }
+            else
+            {
+                // Lưu file vào uploads/
+                var uploadsDir = Path.Combine(_environment.ContentRootPath, "uploads");
+                Directory.CreateDirectory(uploadsDir);
+                var fileName = $"prep-{id}-{DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()}{ext}";
+                var filePath = Path.Combine(uploadsDir, fileName);
 
-            var imageUrl = $"{Request.Scheme}://{Request.Host}/uploads/{fileName}";
+                await using (var stream = System.IO.File.Create(filePath))
+                {
+                    await file.CopyToAsync(stream);
+                }
+
+                imageUrl = $"{Request.Scheme}://{Request.Host}/uploads/{fileName}";
+            }
 
             // Persist URL to MongoDB
             var update = Builders<Food>.Update
@@ -548,14 +559,21 @@ public sealed class FoodsController : ControllerBase
             var imageUrl = form.ImageUrl ?? string.Empty;
             if (form.ImageFile is not null)
             {
-                var uploadsDir = Path.Combine(_environment.ContentRootPath, "uploads");
-                Directory.CreateDirectory(uploadsDir);
-                var fileName = $"{DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()}-{Path.GetFileName(form.ImageFile.FileName)}";
-                var filePath = Path.Combine(uploadsDir, fileName);
+                if (_cloud is { IsConfigured: true })
+                {
+                    imageUrl = await _cloud!.UploadAsync(form.ImageFile, "nauvi/foods");
+                }
+                else
+                {
+                    var uploadsDir = Path.Combine(_environment.ContentRootPath, "uploads");
+                    Directory.CreateDirectory(uploadsDir);
+                    var fileName = $"{DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()}-{Path.GetFileName(form.ImageFile.FileName)}";
+                    var filePath = Path.Combine(uploadsDir, fileName);
 
-                await using var stream = System.IO.File.Create(filePath);
-                await form.ImageFile.CopyToAsync(stream);
-                imageUrl = $"{Request.Scheme}://{Request.Host}/uploads/{fileName}";
+                    await using var stream = System.IO.File.Create(filePath);
+                    await form.ImageFile.CopyToAsync(stream);
+                    imageUrl = $"{Request.Scheme}://{Request.Host}/uploads/{fileName}";
+                }
             }
 
             var newFood = new Food

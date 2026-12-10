@@ -78,7 +78,9 @@ builder.Services.AddSingleton<IRecipeEmailRateLimiter, RecipeEmailRateLimiter>()
 
 // Đăng ký dịch vụ bài đăng cộng đồng & lưu trữ ảnh
 builder.Services.AddScoped<IPostRepository, MongoPostRepository>();
-builder.Services.AddScoped<IImageStorage, LocalImageStorage>();
+builder.Services.AddHttpClient<ICloudImageUploader, CloudinaryUploader>();
+builder.Services.AddScoped<LocalImageStorage>();
+builder.Services.AddScoped<IImageStorage, CloudinaryImageStorage>();
 
 builder.Services.AddSingleton<DatabaseSeeder>();
 
