@@ -15,13 +15,16 @@ public sealed class UsersController : ControllerBase
     private readonly GoogleAuthService _googleAuthService;
     private readonly JwtService _jwtService;
     private readonly IWebHostEnvironment _environment;
+    private readonly ICloudImageUploader _cloud;
 
     public UsersController(
         MongoDbContext dbContext,
         GoogleAuthService googleAuthService,
         JwtService jwtService,
-        IWebHostEnvironment environment)
+        IWebHostEnvironment environment,
+        ICloudImageUploader cloud)
     {
+        _cloud = cloud;
         _dbContext = dbContext;
         _googleAuthService = googleAuthService;
         _jwtService = jwtService;
@@ -275,19 +278,27 @@ public sealed class UsersController : ControllerBase
                 return BadRequest(new { message = "Thiếu thông tin người dùng hoặc file ảnh!" });
             }
 
-            var uploadDir = Path.Combine(_environment.ContentRootPath, "uploads");
-            Directory.CreateDirectory(uploadDir);
-
-            var extension = Path.GetExtension(request.Avatar.FileName);
-            var fileName = $"avatar-{DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()}-{Random.Shared.Next(100000000, 999999999)}{extension}";
-            var filePath = Path.Combine(uploadDir, fileName);
-
-            await using (var stream = System.IO.File.Create(filePath))
+            string avatarUrl;
+            if (_cloud.IsConfigured)
             {
-                await request.Avatar.CopyToAsync(stream);
+                avatarUrl = await _cloud.UploadAsync(request.Avatar, "nauvi/avatars");
             }
+            else
+            {
+                var uploadDir = Path.Combine(_environment.ContentRootPath, "uploads");
+                Directory.CreateDirectory(uploadDir);
 
-            var avatarUrl = $"{Request.Scheme}://{Request.Host}/uploads/{fileName}";
+                var extension = Path.GetExtension(request.Avatar.FileName);
+                var fileName = $"avatar-{DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()}-{Random.Shared.Next(100000000, 999999999)}{extension}";
+                var filePath = Path.Combine(uploadDir, fileName);
+
+                await using (var stream = System.IO.File.Create(filePath))
+                {
+                    await request.Avatar.CopyToAsync(stream);
+                }
+
+                avatarUrl = $"{Request.Scheme}://{Request.Host}/uploads/{fileName}";
+            }
             var filter = Builders<User>.Filter.Eq(x => x.Id, request.UserId);
             var options = new FindOneAndUpdateOptions<User, User>
             {

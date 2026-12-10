@@ -75,6 +75,7 @@ services:
       - SmtpSettings__SenderEmail=${SMTP_SENDER_EMAIL:-}
       - SmtpSettings__SenderName=NauVi - Nền tảng ẩm thực
       - BREVO_API_KEY=${BREVO_API_KEY:-}
+      - CLOUDINARY_URL=${CLOUDINARY_URL:-}
       - RESEND_API_KEY=${RESEND_API_KEY:-}
       - RESEND_FROM=${RESEND_FROM:-}
       - GMAIL_CLIENT_ID=${GMAIL_CLIENT_ID:-}
