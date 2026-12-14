@@ -49,7 +49,7 @@ SEED_ON_STARTUP=true
 ```
 
 > **Lưu ý quan trọng về `AI_ENGINE` & lưu trữ tệp mô hình**:
-> - Tệp mô hình `.onnx` (~9–14 MB) và `labels.json` không đẩy lên Git thường mà đặt vào `ai_service/models/mobilenetv2.onnx` và `ai_service/models/labels.json`. `docker-compose.yml` tự động mount thư mục `./ai_service/models` vào `/app/models` trong container.
+> - Mô hình MobileNetV2 30 lớp (`ai_service/models/mobilenetv2.onnx`, ~9 MB) và `labels.json` được commit sẵn và `COPY` vào image `ai_service`, nên deploy trên Render chỉ cần đặt `AI_ENGINE=onnx` (mặc định trong Dockerfile), không cần volume. Nếu muốn thay mô hình, đặt vào `ai_service/models/mobilenetv2.onnx` và `ai_service/models/labels.json`. `docker-compose.yml` tự động mount thư mục `./ai_service/models` vào `/app/models` trong container.
 > - Dịch vụ AI không tự chuyển engine khi gặp lỗi: nếu chọn `AI_ENGINE=onnx` mà thiếu tệp mô hình, `/predict` trả HTTP `503` rõ ràng và `/health` báo `engine_ready: false`.
 > - Khi chấm bài hoặc chạy thử trên máy người khác không có mô hình/API key: để `AI_ENGINE=mock`.
 

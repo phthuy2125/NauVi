@@ -504,6 +504,8 @@ ml/artifacts/*.onnx
 ml/artifacts/*.onnx.data
 ai_service/models/*.onnx
 ai_service/models/*.pt
+# Ngoại lệ: mô hình MobileNetV2 30 lớp (9 MB) được đóng gói vào image AI service để deploy trên Render
+!ai_service/models/mobilenetv2.onnx
 
 ml/data/raw_small/
 ml/data/candidates/
