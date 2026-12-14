@@ -43,6 +43,12 @@ public sealed class CloudinaryUploader : ICloudImageUploader
                 _cloudName = uri.Host;
             }
         }
+
+        if (!string.IsNullOrWhiteSpace(raw) && !IsConfigured)
+        {
+            // Không ghi giá trị biến ra log vì chứa API secret
+            _logger.LogWarning("CLOUDINARY_URL có giá trị nhưng sai định dạng (cần cloudinary://API_KEY:API_SECRET@CLOUD_NAME, không kèm dấu ngoặc kép hay tiền tố). Ảnh sẽ lưu vào thư mục uploads.");
+        }
     }
 
     public bool IsConfigured => _apiKey != null && _apiSecret != null && _cloudName != null;

@@ -8,7 +8,8 @@ FROM python:3.11-slim-bookworm
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     OMP_NUM_THREADS=2 \
-    PORT=8001
+    PORT=8001 \
+    AI_ENGINE=onnx
 
 WORKDIR /app
 
@@ -23,8 +24,10 @@ RUN groupadd -r appuser && useradd -r -g appuser -d /app -s /sbin/nologin appuse
 COPY main.py preprocessing.py ./
 COPY foods.json ./
 
-# Thư mục chứa mobilenetv2.onnx và labels.json (mount volume khi chạy thật)
-RUN mkdir -p /app/models && chown -R appuser:appuser /app
+# Mô hình MobileNetV2 (30 lớp) + nhãn được đóng gói sẵn trong image để chạy được trên Render/Railway (không cần volume).
+# docker-compose vẫn có thể mount đè thư mục ./ai_service/models vào /app/models.
+COPY models/mobilenetv2.onnx models/labels.json ./models/
+RUN chown -R appuser:appuser /app
 
 USER appuser
 

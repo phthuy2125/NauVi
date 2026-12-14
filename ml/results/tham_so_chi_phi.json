@@ -1,0 +1,26 @@
+{
+  "_ghi_chu": "Cau hinh that cua NauVi hien tai: Render (web + ai_service), MongoDB Atlas, email qua Gmail API (mien phi), anh qua Cloudinary, nhan dien anh qua Gemini. Gia cac moc 1.000 va 10.000 nguoi la UOC TINH theo bang gia cong khai (can doi chieu lai truoc khi nop); luot dung/nguoi la gia dinh.",
+  "ty_gia_vnd_usd": 25500,
+  "gemini": {
+    "luot_nhan_dien_moi_nguoi_moi_thang": 10,
+    "token_vao_moi_luot": 1000,
+    "token_ra_moi_luot": 300,
+    "usd_moi_trieu_token_vao": 0.30,
+    "usd_moi_trieu_token_ra": 2.50,
+    "mien_phi_usd_moi_thang": 0
+  },
+  "moc": [
+    {"so_nguoi": 100,
+     "ha_tang": {"render_web_ai_free": 0, "mongodb_atlas_M0_free": 0},
+     "dich_vu_khac": {"gmail_api_email": 0, "cloudinary_free": 0},
+     "onnx_them_tai_nguyen_usd": 0},
+    {"so_nguoi": 1000,
+     "ha_tang": {"render_web_starter": 7, "render_ai_starter": 7, "mongodb_atlas_M0_free": 0},
+     "dich_vu_khac": {"gmail_api_email": 0, "cloudinary_free": 0},
+     "onnx_them_tai_nguyen_usd": 7},
+    {"so_nguoi": 10000,
+     "ha_tang": {"render_web_standard": 25, "render_ai_standard": 25, "mongodb_atlas_M10": 57},
+     "dich_vu_khac": {"gmail_api_email": 0, "cloudinary_tra_phi": 89},
+     "onnx_them_tai_nguyen_usd": 50}
+  ]
+}

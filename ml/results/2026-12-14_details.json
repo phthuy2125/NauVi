@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-14",
+  "commit": "26aa96d",
+  "total_test_images": 423,
+  "test_class_counts": {
+    "banh-beo": 14,
+    "banh-cuon": 9,
+    "banh-khot": 17,
+    "banh-mi": 11,
+    "banh-xeo": 16,
+    "bun-bo-hue": 19,
+    "bun-cha": 17,
+    "bun-dau-mam-tom": 16,
+    "bun-rieu": 14,
+    "bun-thit-nuong": 16,
+    "cha-gio": 15,
+    "com-tam": 18,
+    "goi-cuon": 15,
+    "hu-tieu": 17,
+    "mi-quang": 18,
+    "pho-bo": 12,
+    "rau-muong-xao": 16,
+    "thit-kho-tau": 13,
+    "ga-nuong": 15,
+    "suon-xao-chua-ngot": 14,
+    "ca-kho-to": 10,
+    "lau-thai": 12,
+    "ca-hap": 15,
+    "canh-chua": 12,
+    "chao-ga": 20,
+    "com-rang": 11,
+    "dau-hu-sot-ca-chua": 10,
+    "che-ba-mau": 10,
+    "oc-len-xao-dua": 10,
+    "xoi-xeo": 11
+  },
+  "model_hashes": {
+    "frozen": "c225bb05158d14081d1e887f37f6d2f6e0f63432e221befb0015dfaa327cc438",
+    "finetuned": "fa188641f8eddde30197ae1b4b4f6e570596b08f3ea0c85b86ff55ee56cc3a06"
+  },
+  "gemini_meta": null,
+  "delta_paired": null,
+  "models": {
+    "frozen": {
+      "n_valid": 423,
+      "top1": 0.7021276595744681,
+      "top3": 0.8888888888888888,
+      "top3_ci": [
+        0.8605200945626478,
+        0.9196217494089834
+      ],
+      "top5_confused": [
+        {
+          "true": "bun-bo-hue",
+          "pred": "pho-bo",
+          "count": 6
+        },
+        {
+          "true": "banh-beo",
+          "pred": "banh-khot",
+          "count": 3
+        },
+        {
+          "true": "bun-bo-hue",
+          "pred": "chao-ga",
+          "count": 3
+        },
+        {
+          "true": "bun-thit-nuong",
+          "pred": "hu-tieu",
+          "count": 3
+        },
+        {
+          "true": "hu-tieu",
+          "pred": "pho-bo",
+          "count": 3
+        }
+      ],
+      "unknown_count": 0
+    },
+    "finetuned": {
+      "n_valid": 423,
+      "top1": 0.7848699763593381,
+      "top3": 0.9290780141843972,
+      "top3_ci": [
+        0.9030732860520094,
+        0.9527186761229315
+      ],
+      "top5_confused": [
+        {
+          "true": "bun-bo-hue",
+          "pred": "pho-bo",
+          "count": 5
+        },
+        {
+          "true": "bun-cha",
+          "pred": "ca-kho-to",
+          "count": 3
+        },
+        {
+          "true": "banh-beo",
+          "pred": "banh-khot",
+          "count": 2
+        },
+        {
+          "true": "bun-bo-hue",
+          "pred": "chao-ga",
+          "count": 2
+        },
+        {
+          "true": "bun-bo-hue",
+          "pred": "mi-quang",
+          "count": 2
+        }
+      ],
+      "unknown_count": 0
+    }
+  }
+}
