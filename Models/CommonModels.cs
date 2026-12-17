@@ -17,38 +17,6 @@ public abstract class MongoEntity
     public DateTime UpdatedAt { get; set; } = DateTime.UtcNow;
 }
 
-public class PricePair
-{
-    [BsonElement("coopmart")]
-    public decimal Coopmart { get; set; }
-
-    [BsonElement("bachhoaxanh")]
-    public decimal Bachhoaxanh { get; set; }
-}
-
-public sealed class CurrentPriceInfo : PricePair
-{
-    [BsonElement("updatedAt")]
-    [BsonDateTimeOptions(Kind = DateTimeKind.Utc)]
-    public DateTime UpdatedAt { get; set; } = DateTime.UtcNow;
-
-    [BsonElement("priceSource")]
-    public string PriceSource { get; set; } = "GeminiKnowledge"; // "GoogleGrounding" hoặc "GeminiKnowledge"
-}
-
-public sealed class PriceHistoryItem
-{
-    [BsonElement("price")]
-    public decimal Price { get; set; }
-
-    [BsonElement("source")]
-    public string Source { get; set; } = string.Empty;
-
-    [BsonElement("recordedAt")]
-    [BsonDateTimeOptions(Kind = DateTimeKind.Utc)]
-    public DateTime RecordedAt { get; set; } = DateTime.UtcNow;
-}
-
 [BsonIgnoreExtraElements]
 public sealed class UserPreferences
 {

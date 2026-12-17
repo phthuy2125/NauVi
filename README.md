@@ -40,7 +40,6 @@ Trình duyệt ──► NauVi (ASP.NET Core 8, MVC + REST API) ──► MongoD
 - **Cộng đồng** – đăng bài, bình luận, ảnh tải lên (lưu bằng Cloudinary khi có `CLOUDINARY_URL`, nếu không thì lưu trong `uploads/`).
 - **Gửi công thức qua email** (SMTP / Brevo / Resend / Gmail API, có giới hạn tần suất).
 - **Tài khoản** – đăng ký, đăng nhập (JWT), đăng nhập Google, API quản trị (`AdminController`).
-- **Giá nguyên liệu tham khảo** – dữ liệu giá Coopmart / Bách Hóa Xanh lưu trong CSDL (xem `FoodsController`); repo không có bộ thu thập giá tự động.
 
 ## Yêu cầu hệ thống
 

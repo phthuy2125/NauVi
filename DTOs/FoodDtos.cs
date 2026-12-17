@@ -14,8 +14,6 @@ public sealed class FoodCreateForm
     public string? Category { get; set; }
     public string? Restaurant { get; set; }
     public string? Tags { get; set; }
-    public string? BasePriceCoop { get; set; }
-    public string? BasePriceBHX { get; set; }
     public string? ImageUrl { get; set; }
     public IFormFile? ImageFile { get; set; }
 }

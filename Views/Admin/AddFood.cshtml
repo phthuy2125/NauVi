@@ -84,24 +84,6 @@
                     <textarea id="description" required rows="3" class="w-full rounded-2xl border-sky-200/80 bg-sky-50/40 focus:bg-white focus:border-sky-500 focus:ring-sky-500/20 text-sky-950 placeholder:text-sky-400 text-sm p-4 transition-all" placeholder="Mô tả hương vị, đặc trưng và cảm nhận của món ăn..."></textarea>
                 </div>
 
-                <!-- Giá tham khảo -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 bg-sky-50/50 p-6 rounded-2xl border border-sky-100">
-                    <div>
-                        <label class="block text-xs font-bold text-sky-800 mb-2 flex items-center gap-2">
-                            <span class="w-5 h-5 rounded-full bg-sky-600 flex items-center justify-center text-white text-[10px] font-bold">C</span>
-                            Giá gốc Coopmart <span class="text-rose-500">*</span>
-                        </label>
-                        <input type="number" id="basePriceCoop" required class="w-full rounded-xl border-sky-200 bg-white focus:border-sky-500 focus:ring-sky-500/20 text-sky-950 text-sm py-2.5 px-3.5" placeholder="VD: 65000">
-                    </div>
-                    <div>
-                        <label class="block text-xs font-bold text-teal-800 mb-2 flex items-center gap-2">
-                            <span class="w-5 h-5 rounded-full bg-teal-600 flex items-center justify-center text-white text-[10px] font-bold">B</span>
-                            Giá gốc Bách Hóa Xanh <span class="text-rose-500">*</span>
-                        </label>
-                        <input type="number" id="basePriceBHX" required class="w-full rounded-xl border-sky-200 bg-white focus:border-teal-500 focus:ring-teal-500/20 text-sky-950 text-sm py-2.5 px-3.5" placeholder="VD: 62000">
-                    </div>
-                </div>
-
                 <!-- Phân loại & Tags -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div>
@@ -228,8 +210,6 @@
                     formData.append("nameEn", document.getElementById('nameEn').value);
                     formData.append("restaurant", document.getElementById('restaurant').value);
                     formData.append("description", document.getElementById('description').value);
-                    formData.append("basePriceCoop", document.getElementById('basePriceCoop').value);
-                    formData.append("basePriceBHX", document.getElementById('basePriceBHX').value);
                     formData.append("category", document.getElementById('category').value);
                     formData.append("tags", document.getElementById('tags').value);
                     
@@ -251,8 +231,6 @@
                         nameEn: document.getElementById('nameEn').value,
                         restaurant: document.getElementById('restaurant').value,
                         description: document.getElementById('description').value,
-                        basePriceCoop: document.getElementById('basePriceCoop').value,
-                        basePriceBHX: document.getElementById('basePriceBHX').value,
                         category: document.getElementById('category').value,
                         tags: document.getElementById('tags').value,
                         imageUrl: imageUrl
