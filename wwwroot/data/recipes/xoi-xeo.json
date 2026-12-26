@@ -1,0 +1,56 @@
+{
+ "slug": "xoi-xeo",
+ "name": "Xôi Xéo",
+ "servings": "4 người",
+ "totalTime": "khoảng 3 giờ (ngâm 8 giờ trước)",
+ "prepTime": "20:00",
+ "prepDesc": "Gạo nếp 400 g vo sạch, ngâm nước ấm pha 1 muỗng cà phê bột nghệ trong 8 giờ hoặc qua đêm cho nếp thấm vàng. Đậu xanh cà 150 g ngâm nước 4 giờ, rửa sạch, vo vỏ. Hành khô 5 củ thái lát mỏng. Mỡ lợn hoặc dầu ăn.",
+ "ingredientsDetail": [
+  "400 g gạo nếp",
+  "150 g đậu xanh cà",
+  "1 muỗng cà phê bột nghệ",
+  "5 củ hành khô",
+  "100 ml dầu ăn hoặc mỡ lợn",
+  "Muối, đường, tiêu",
+  "Ruốc hoặc mỡ hành"
+ ],
+ "steps": [
+  {
+   "title": "Hấp đậu xanh",
+   "desc": "Hấp đậu xanh đã ngâm 20 phút đến khi chín mềm, dùng muỗng nghiền nhuyễn khi còn nóng, thêm 1/2 muỗng cà phê muối và 1 muỗng canh dầu, trộn đều rồi vo thành viên nhỏ.",
+   "time": "25 phút",
+   "heat": "Lửa vừa",
+   "tip": "Nghiền khi đậu còn nóng sẽ mịn và không vón cục."
+  },
+  {
+   "title": "Hấp xôi",
+   "desc": "Để ráo nếp, trộn 1/2 muỗng cà phê muối, xếp vào xửng có lót vải, hấp 30 phút. Giữa chừng rưới ít nước ấm lên xôi và đảo đều.",
+   "time": "40 phút",
+   "heat": "Lửa lớn",
+   "tip": "Hấp 2 lần: lần 1 chín 20 phút, rưới nước, đảo, hấp thêm 15 phút cho nếp dẻo đều.",
+   "hasTimer": true,
+   "timerMins": 35
+  },
+  {
+   "title": "Phi hành",
+   "desc": "Chiên hành khô thái lát mỏng trong dầu mỡ 150°C đến khi vàng giòn, vớt ra để ráo. Giữ lại mỡ hành.",
+   "time": "10 phút",
+   "heat": "Lửa nhỏ",
+   "warning": "Hành phi dễ cháy ở giai đoạn cuối, hãy vớt ra khi mới vàng nhạt vì dầu nóng còn làm hành sậm thêm."
+  },
+  {
+   "title": "Hoàn thiện xôi",
+   "desc": "Xới xôi ra mâm, trộn đều với 2 muỗng canh mỡ hành. Nặn xôi vào bát nhỏ, xếp đậu xanh lên trên, rắc hành phi, ít muối vừng nếu thích.",
+   "time": "5 phút"
+  }
+ ],
+ "plating": {
+  "desc": "Xôi xéo dọn trong bát nhỏ úp ra đĩa. Phủ lớp đậu xanh vàng mịn, rắc hành phi, tưới một thìa mỡ hành óng ánh. Dọn kèm lát dưa chuột và chén muối vừng.",
+  "tips": [
+   "Lót lá chuối dưới đĩa tạo mùi thơm đặc trưng.",
+   "Xôi nên ăn nóng, khi nguội sẽ cứng."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Gạo nếp"
+}

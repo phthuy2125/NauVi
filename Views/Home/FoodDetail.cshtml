@@ -107,7 +107,7 @@
                     <span class="w-1.5 h-8 bg-primary rounded-full"></span>
                     Các bước thực hiện
                 </h3>
-                <div class="space-y-6">
+                <div id="detail-steps-list" class="space-y-6">
                     <div class="flex gap-3 lg:gap-6">
                         <div class="flex-shrink-0 w-10 h-10 bg-primary text-on-primary rounded-full flex items-center justify-center font-black">1</div>
                         <div class="bg-white/50 backdrop-blur-sm p-4 lg:p-6 rounded-2xl flex-1 min-w-0 border border-sky-100/50">
@@ -604,5 +604,45 @@
                 btnIcon.innerText = 'send';
             }
         }
+    </script>
+    <script>
+        // Công thức riêng từng món (30 món Việt): thay phần "Các bước thực hiện" mẫu và nguyên liệu có định lượng
+        (async function renderRecipeDetail() {
+            const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+            try {
+                const id = '@ViewBag.FoodId';
+                if (!id) return;
+                const food = await (await fetch(`/api/foods/${encodeURIComponent(id)}`)).json();
+                const idxRes = await fetch('/data/recipes/index.json');
+                if (!idxRes.ok) return;
+                const slug = (await idxRes.json())[food.name];
+                if (!slug) return;
+                const r = await (await fetch(`/data/recipes/${slug}.json`)).json();
+
+                const grid = document.getElementById('detail-ingredients-grid');
+                if (grid && r.ingredientsDetail && r.ingredientsDetail.length) {
+                    grid.innerHTML = r.ingredientsDetail.map(i => `<div class="flex items-start gap-2 border-b border-sky-50 pb-3"><span class="material-symbols-outlined text-primary text-base mt-0.5">check_circle</span><span class="font-medium text-on-surface">${esc(i)}</span></div>`).join('');
+                    const cnt = document.getElementById('detail-ingredients-count');
+                    if (cnt) cnt.innerText = `${r.ingredientsDetail.length} thành phần (cho ${r.servings})`;
+                }
+
+                const list = document.getElementById('detail-steps-list');
+                if (!list) return;
+                const card = (n, title, body, extra) => `<div class="flex gap-3 lg:gap-6"><div class="flex-shrink-0 w-10 h-10 bg-primary text-on-primary rounded-full flex items-center justify-center font-black">${n}</div><div class="bg-white/50 backdrop-blur-sm p-4 lg:p-6 rounded-2xl flex-1 min-w-0 border border-sky-100/50"><h4 class="font-bold text-lg mb-2 text-sky-900">${esc(title)}</h4><p class="text-on-surface-variant leading-relaxed">${esc(body)}</p>${extra || ''}</div></div>`;
+                const img = (src, alt) => src ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onerror="this.remove()" class="mt-3 w-full max-h-80 object-cover rounded-xl" />` : '';
+                const meta = s => [s.time ? '⏱ ' + s.time : '', s.heat ? '🔥 ' + s.heat : ''].filter(Boolean).join('   ');
+                let html = card(1, 'Sơ chế nguyên liệu', r.prepDesc, img(r.prepImage, 'Sơ chế'));
+                r.steps.forEach((s, i) => {
+                    const extra = (meta(s) ? `<p class="mt-2 text-sm font-bold text-primary">${esc(meta(s))}</p>` : '')
+                        + img(s.image, s.title)
+                        + (s.tip ? `<p class="mt-2 text-sm text-on-surface-variant"><b>Mẹo:</b> ${esc(s.tip)}</p>` : '')
+                        + (s.warning ? `<p class="mt-2 text-sm text-error"><b>Lưu ý:</b> ${esc(s.warning)}</p>` : '');
+                    html += card(i + 2, s.title, s.desc, extra);
+                });
+                const tips = (r.plating.tips || []).map(t => `<li>${esc(t)}</li>`).join('');
+                html += card(r.steps.length + 2, 'Trình bày và thưởng thức', r.plating.desc, img(r.plating.image, 'Trình bày') + (tips ? `<ul class="mt-2 list-disc pl-5 text-sm text-on-surface-variant">${tips}</ul>` : ''));
+                list.innerHTML = html;
+            } catch (e) { /* giữ nội dung mẫu nếu không tải được công thức */ }
+        })();
     </script>
 }

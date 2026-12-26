@@ -1,0 +1,58 @@
+{
+ "slug": "thit-kho-tau",
+ "name": "Thịt Kho Tàu",
+ "servings": "4 người",
+ "totalTime": "khoảng 2 giờ",
+ "prepTime": "25:00",
+ "prepDesc": "Thịt ba chỉ 600 g (cả da) cắt khối vuông 4 cm. Trứng vịt 6 quả luộc chín, bóc vỏ. Ướp thịt 20 phút với 1 muỗng canh nước mắm, 1 muỗng cà phê muối, 1 muỗng cà phê tiêu, 2 tép tỏi và 2 củ hành tím băm. Nước dừa tươi 500 ml. Đường 3 muỗng canh để làm nước màu. Ớt, hành lá.",
+ "ingredientsDetail": [
+  "600 g thịt ba chỉ",
+  "6 quả trứng vịt",
+  "500 ml nước dừa tươi",
+  "3 muỗng canh đường",
+  "3 muỗng canh nước mắm",
+  "Hành tím, tỏi, tiêu, ớt",
+  "Hành lá"
+ ],
+ "steps": [
+  {
+   "title": "Chần thịt",
+   "desc": "Cho thịt vào nồi nước lạnh, đun sôi 3 phút, vớt ra rửa sạch, để ráo.",
+   "time": "10 phút",
+   "heat": "Lửa lớn",
+   "tip": "Chần giúp thịt bớt hôi và kho lên trong hơn."
+  },
+  {
+   "title": "Thắng nước màu",
+   "desc": "Cho đường vào nồi, đun lửa nhỏ đến cánh gián. Cho thịt vào đảo cho thịt lên màu vàng nâu hấp dẫn, khoảng 5 phút.",
+   "time": "10 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Tay đảo nhanh để màu bám đều, tránh cháy đắng.",
+   "warning": "Cẩn thận bắn dầu khi cho thịt vào đường đang nóng."
+  },
+  {
+   "title": "Kho thịt",
+   "desc": "Đổ nước dừa vào ngập thịt, thêm nước mắm. Đun sôi, hạ lửa nhỏ, đậy hé nắp kho 60 phút. Sau khoảng 40 phút thả trứng vào, kho thêm 20 phút.",
+   "time": "80 phút",
+   "heat": "Lửa nhỏ liu riu",
+   "tip": "Thịt mềm khi đâm đũa xuyên qua không thấy cứng.",
+   "hasTimer": true,
+   "timerMins": 60
+  },
+  {
+   "title": "Thu nước sệt",
+   "desc": "Mở nắp kho thêm 10 phút cho nước sệt lại. Nêm nếm vừa ăn, rắc tiêu.",
+   "time": "10 phút",
+   "heat": "Lửa nhỏ"
+  }
+ ],
+ "plating": {
+  "desc": "Múc thịt kho ra tô sâu lòng, xếp trứng vịt xung quanh, rưới nước kho sệt màu nâu cánh gián. Rắc tiêu và hành lá, vài lát ớt. Dọn kèm cơm trắng nóng, dưa chua, canh khổ qua hoặc rau luộc.",
+  "tips": [
+   "Cắt đôi một quả trứng để thấy lòng đỏ hấp dẫn.",
+   "Nước dừa tươi cho vị ngọt thanh tự nhiên."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt ba chỉ"
+}

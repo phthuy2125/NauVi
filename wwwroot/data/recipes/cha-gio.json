@@ -1,0 +1,58 @@
+{
+ "slug": "cha-gio",
+ "name": "Chả Giò",
+ "servings": "4 người",
+ "totalTime": "khoảng 75 phút",
+ "prepTime": "35:00",
+ "prepDesc": "Thịt heo băm 300 g, miến 40 g ngâm mềm cắt ngắn, mộc nhĩ 15 g, cà rốt 1 củ bào sợi, khoai môn bào sợi 100 g, hành tây băm, 1 quả trứng, 1 muỗng canh nước mắm, 1/2 muỗng cà phê tiêu, 1/2 muỗng cà phê đường. Bánh tráng chả giò 20 tờ. Trộn đều nhân, ướp 15 phút.",
+ "ingredientsDetail": [
+  "300 g thịt heo băm",
+  "40 g miến",
+  "15 g mộc nhĩ",
+  "1 củ cà rốt",
+  "100 g khoai môn",
+  "1 quả trứng",
+  "Nước mắm, tiêu, đường",
+  "20 tờ bánh tráng chả giò",
+  "Dầu ăn để chiên",
+  "Rau sống, nước mắm chua ngọt"
+ ],
+ "steps": [
+  {
+   "title": "Trộn nhân",
+   "desc": "Trộn thịt, miến, mộc nhĩ, cà rốt, khoai môn, hành, trứng và gia vị. Nhào đều tay. Ướp 15 phút.",
+   "time": "15 phút",
+   "tip": "Vắt ráo các nguyên liệu ướt để chả giò giòn lâu."
+  },
+  {
+   "title": "Cuốn chả giò",
+   "desc": "Đặt bánh tráng (góc nhọn hướng về mình), cho 1 muỗng canh nhân. Gập hai bên, cuốn chặt, dán mép bằng chút trứng đánh hoặc bột.",
+   "time": "25 phút",
+   "tip": "Cuốn chặt để dầu không thấm vào nhân.",
+   "warning": "Cuốn lỏng thì khi chiên chả sẽ bung."
+  },
+  {
+   "title": "Chiên lần 1",
+   "desc": "Đun dầu ngập 150°C. Thả chả giò vào chiên 6-7 phút, lật đều cho chín vàng nhẹ. Vớt ra giấy thấm dầu.",
+   "time": "10 phút",
+   "heat": "Lửa vừa",
+   "tip": "Chiên lửa vừa để nhân chín kỹ mà vỏ không cháy."
+  },
+  {
+   "title": "Chiên lần 2",
+   "desc": "Đun dầu 180°C, cho chả giò vào chiên nhanh 1-2 phút đến khi vàng ươm giòn rụm.",
+   "time": "5 phút",
+   "heat": "Lửa lớn",
+   "tip": "Chiên 2 lần giúp vỏ giòn lâu."
+  }
+ ],
+ "plating": {
+  "desc": "Xếp chả giò vàng giòn trên đĩa lót giấy thấm dầu, bên cạnh là đĩa rau sống (xà lách, rau thơm, dưa leo). Chén nước mắm chua ngọt pha tỏi ớt đặt giữa. Cuốn chả giò với rau và bún nếu muốn.",
+  "tips": [
+   "Dọn ngay sau khi chiên lần 2 để vỏ giòn nhất.",
+   "Cắt đôi một cuốn để khoe nhân hấp dẫn."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt heo"
+}

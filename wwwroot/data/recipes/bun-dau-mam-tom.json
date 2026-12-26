@@ -1,0 +1,59 @@
+{
+ "slug": "bun-dau-mam-tom",
+ "name": "Bún Đậu Mắm Tôm",
+ "servings": "4 người",
+ "totalTime": "khoảng 60 phút",
+ "prepTime": "30:00",
+ "prepDesc": "Đậu phụ 6 miếng cắt khối 3 cm, thấm khô bằng khăn giấy. Thịt chân giò luộc 400 g (luộc với hành, gừng 30 phút), thái lát mỏng. Chả cốm 200 g chia miếng. Dồi sụn hoặc lòng chiên nếu thích. Rau kinh giới, tía tô, húng, dưa leo thái lát, bún lá cắt miếng. Mắm tôm 4 muỗng canh, 2 muỗng canh đường, nửa quả chanh, 1 muỗng cà phê dầu ăn, ớt băm.",
+ "ingredientsDetail": [
+  "6 miếng đậu phụ",
+  "400 g chân giò",
+  "200 g chả cốm",
+  "500 g bún lá",
+  "4 muỗng canh mắm tôm, đường, chanh, ớt",
+  "Rau kinh giới, tía tô, húng, dưa leo",
+  "Dầu ăn để chiên"
+ ],
+ "steps": [
+  {
+   "title": "Chiên đậu phụ",
+   "desc": "Đun nóng 400 ml dầu ăn đến khi thả đũa vào thấy sủi bọt nhỏ. Cho đậu vào chiên ngập dầu, lật đều đến khi vàng giòn vỏ, khoảng 6-8 phút.",
+   "time": "10 phút",
+   "heat": "Lửa vừa",
+   "tip": "Thấm khô đậu trước khi chiên để không bắn dầu và vỏ giòn.",
+   "warning": "Cẩn thận dầu nóng bắn."
+  },
+  {
+   "title": "Luộc và thái thịt",
+   "desc": "Luộc chân giò với gừng và hành 30 phút đến khi chín mềm, ngâm nước đá 5 phút, thái lát mỏng 3 mm.",
+   "time": "30 phút",
+   "heat": "Lửa vừa"
+  },
+  {
+   "title": "Chiên chả cốm",
+   "desc": "Chiên chả cốm trong chảo dầu ngập một nửa, lật mỗi mặt 2-3 phút đến khi vàng giòn.",
+   "time": "5 phút",
+   "heat": "Lửa vừa"
+  },
+  {
+   "title": "Pha mắm tôm",
+   "desc": "Cho mắm tôm vào chén, thêm đường, nước cốt chanh, ớt băm. Đánh bằng đũa liên tục vài phút cho mắm tôm nổi bọt, nếm vừa. Cho thêm vài thìa dầu nóng vào đánh đều để mắm tôm bớt nồng.",
+   "time": "5 phút",
+   "tip": "Đánh mắm tôm bằng đũa đến khi nổi bọt trắng mịn thì mới đạt."
+  },
+  {
+   "title": "Dọn mẹt",
+   "desc": "Xếp bún lá, đậu chiên, thịt, chả cốm, rau sống lên mẹt.",
+   "time": "5 phút"
+  }
+ ],
+ "plating": {
+  "desc": "Dọn trên mẹt tre lót lá chuối. Bún lá xếp thành hình vuông ở một góc, đậu phụ chiên và thịt luộc xếp xen kẽ, chả cốm đặt giữa. Rau sống xếp góc còn lại, chén mắm tôm đặt giữa mẹt cùng đĩa ớt và chanh.",
+  "tips": [
+   "Lót lá chuối giúp mẹt thơm và đẹp mắt.",
+   "Chén mắm tôm nên đặt ngay giữa để mọi người dễ chấm."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Đậu phụ"
+}

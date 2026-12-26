@@ -17,6 +17,32 @@ function toggleDynTimer(idx) {
     if (cookTimers[idx]) cookTimers[idx].toggle();
 }
 
+// Công thức riêng từng món (30 món Việt) nằm ở /data/recipes/<slug>.json; chưa có thì dùng khuôn chung bên dưới.
+let _recipeIndex = null;
+async function loadRecipe(food) {
+    try {
+        if (!_recipeIndex) {
+            const r = await fetch('/data/recipes/index.json');
+            _recipeIndex = r.ok ? await r.json() : {};
+        }
+        const slug = _recipeIndex[food.name];
+        if (!slug) return null;
+        const res = await fetch(`/data/recipes/${slug}.json`);
+        return res.ok ? await res.json() : null;
+    } catch (e) {
+        return null;
+    }
+}
+
+function escapeHtmlRecipe(t) {
+    return String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function stepImageHtml(src, alt) {
+    if (!src) return '';
+    return `<img src="${escapeHtmlRecipe(src)}" alt="${escapeHtmlRecipe(alt)}" loading="lazy" onerror="this.remove()" class="w-full max-h-96 object-cover rounded-2xl border border-surface-variant" />`;
+}
+
 function generateCookingSteps(food) {
     const name = food.name || 'Món ăn';
     const n = name.toLowerCase();
@@ -297,6 +323,7 @@ function renderCookingSteps(stepsData, food) {
                         <h4 class="text-xl lg:text-3xl font-black text-on-surface tracking-tight">${step.title}</h4>
                     </div>
                     <p class="text-lg text-on-surface-variant leading-relaxed font-medium">${step.desc}</p>
+                    ${stepImageHtml(step.image, step.title)}
                     ${metaBadges ? `<div class="flex flex-wrap gap-3">${metaBadges}</div>` : ''}
                     ${tipsGrid}
                     ${timerHTML}
@@ -304,15 +331,17 @@ function renderCookingSteps(stepsData, food) {
             </div>`;
     });
 
-    // Final step: Trình bày — phân biệt ngọt / mặn
+    // Bước cuối: Trình bày — dùng hướng dẫn riêng của món nếu có
     const finalNum = steps.length + 2;
     const isSweet = stepsData.isSweet === true;
-    const finalDesc = isSweet
+    const plating = stepsData.plating || null;
+    const finalDesc = plating ? escapeHtmlRecipe(plating.desc) : (isSweet
         ? `Cho ${food.name || 'món tráng miệng'} ra ly/tô/đĩa xinh xắn. Trang trí với hoa quả tươi, lá bạc hà hoặc topping yêu thích. Thưởng thức ngay khi mát lạnh!`
-        : `Tắt bếp, cho ${food.name || 'món ăn'} ra đĩa/tô đẹp. Trang trí với rau thơm tươi, hành phi hoặc ớt thái lát. Dọn kèm nước chấm phù hợp và thưởng thức ngay khi còn nóng!`;
-    const finalTip = isSweet
+        : `Tắt bếp, cho ${food.name || 'món ăn'} ra đĩa/tô đẹp. Trang trí với rau thơm tươi, hành phi hoặc ớt thái lát. Dọn kèm nước chấm phù hợp và thưởng thức ngay khi còn nóng!`);
+    const tipList = plating && plating.tips && plating.tips.length ? plating.tips : [isSweet
         ? 'Dùng ly hoặc tô thủy tinh trong suốt giúp tôn lên màu sắc đẹp mắt của món tráng miệng.'
-        : 'Dùng đĩa trắng để tôn lên màu sắc món ăn. Rắc thêm mè rang hoặc hành phi giúp tăng hương vị và tính thẩm mỹ.';
+        : 'Dùng đĩa trắng để tôn lên màu sắc món ăn. Rắc thêm mè rang hoặc hành phi giúp tăng hương vị và tính thẩm mỹ.'];
+    const tipItems = tipList.map(t => `<li>${escapeHtmlRecipe(t)}</li>`).join('');
     container.innerHTML += `
         <div class="bg-surface-container-lowest rounded-[2rem] lg:rounded-[2.5rem] p-5 sm:p-8 lg:p-10 shadow-[0_20px_40px_-15px_rgba(0,100,121,0.1)] relative overflow-hidden group">
             <div class="absolute -top-10 -right-10 text-[200px] font-black text-surface-container-low opacity-50 select-none z-0">${finalNum}</div>
@@ -322,9 +351,10 @@ function renderCookingSteps(stepsData, food) {
                     <h4 class="text-3xl font-black text-on-surface tracking-tight">Trình bày và thưởng thức</h4>
                 </div>
                 <p class="text-lg text-on-surface-variant leading-relaxed font-medium">${finalDesc}</p>
+                ${plating ? stepImageHtml(plating.image, 'Trình bày ' + (food.name || '')) : ''}
                 <div class="bg-secondary-container/30 border-2 border-secondary-container p-5 rounded-2xl">
                     <div class="flex items-center gap-3 mb-2"><div class="p-2 bg-secondary text-on-secondary rounded-full"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">lightbulb</span></div><span class="text-sm font-black uppercase text-secondary tracking-widest">Mẹo trình bày</span></div>
-                    <p class="text-base text-on-surface-variant font-medium">${finalTip}</p>
+                    <ul class="list-disc pl-5 space-y-1 text-base text-on-surface-variant font-medium">${tipItems}</ul>
                 </div>
             </div>
         </div>`;

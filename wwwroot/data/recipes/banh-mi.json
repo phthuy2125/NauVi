@@ -1,0 +1,52 @@
+{
+ "slug": "banh-mi",
+ "name": "Bánh Mì Kẹp Thịt",
+ "servings": "4 người",
+ "totalTime": "khoảng 45 phút",
+ "prepTime": "20:00",
+ "prepDesc": "Thịt heo (ba chỉ hoặc nạc vai) 400 g thái lát mỏng 0,5 cm, ướp: 1 muỗng canh xá xíu, 1 muỗng canh đường, 1 muỗng canh nước mắm, 1 muỗng canh dầu hào, tỏi băm, 1 muỗng cà phê tiêu, 1 muỗng canh mật ong, ướp 1 giờ. Dưa leo thái dài, rau mùi, hành lá. Đồ chua: cà rốt và củ cải trắng thái sợi, ngâm hỗn hợp 100 ml giấm, 100 ml nước, 3 muỗng canh đường, 1 muỗng cà phê muối trong 30 phút. Bánh mì 4 ổ. Pate, bơ, mayonnaise, tương ớt, xì dầu.",
+ "ingredientsDetail": [
+  "4 ổ bánh mì",
+  "400 g thịt heo",
+  "Pate, bơ, mayonnaise",
+  "Dưa leo, rau mùi, hành lá",
+  "Cà rốt, củ cải trắng (đồ chua)",
+  "Ớt, xì dầu, tiêu",
+  "Mật ong, tỏi, xá xíu"
+ ],
+ "steps": [
+  {
+   "title": "Nướng thịt",
+   "desc": "Nướng thịt trên chảo hoặc nồi chiên không dầu 200°C, mỗi mặt 4-5 phút đến khi cháy cạnh, thơm, thịt mềm ngọt.",
+   "time": "15 phút",
+   "heat": "Lửa vừa",
+   "tip": "Phết mật ong lên thịt khi nướng để lên màu đẹp."
+  },
+  {
+   "title": "Nướng bánh",
+   "desc": "Hâm nóng ổ bánh trong lò nướng 180°C 3 phút cho vỏ giòn, ruột mềm xốp.",
+   "time": "5 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Bánh mì nguội làm giảm độ giòn, nên hâm sát lúc ăn."
+  },
+  {
+   "title": "Phết sốt",
+   "desc": "Rạch dọc bánh mì (không đứt rời), phết lớp bơ mỏng một mặt, pate ở mặt còn lại, thêm mayonnaise.",
+   "time": "3 phút"
+  },
+  {
+   "title": "Kẹp nhân",
+   "desc": "Lần lượt xếp thịt nướng, dưa leo, đồ chua, rau mùi, vài lát ớt. Rưới chút xì dầu hoặc nước tương pha.",
+   "time": "5 phút"
+  }
+ ],
+ "plating": {
+  "desc": "Đặt bánh mì nghiêng trên giấy gói bánh, để lộ nhân đầy đặn và rau mùi xanh thò ra. Cắt đôi theo đường chéo để thấy lớp nhân. Kèm chén tương ớt nhỏ và vài lát ớt tươi.",
+  "tips": [
+   "Cắt đôi theo đường chéo để lộ thiết diện đẹp.",
+   "Gói giấy báo sạch giữ bánh giòn khi mang đi."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt heo"
+}

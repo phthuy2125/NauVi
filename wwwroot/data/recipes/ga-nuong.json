@@ -1,0 +1,60 @@
+{
+ "slug": "ga-nuong",
+ "name": "Gà Nướng",
+ "servings": "4 người",
+ "totalTime": "khoảng 90 phút",
+ "prepTime": "25:00",
+ "prepDesc": "Gà ta 1 con khoảng 1,2 kg làm sạch, mổ xẻ lưng (hoặc để nguyên), chà muối, rửa lại. Ướp: 3 cây sả băm nhuyễn, 5 tép tỏi băm, 2 củ hành tím băm, 3 muỗng canh mật ong, 3 muỗng canh nước mắm, 1 muỗng canh dầu hào, 1 muỗng canh nước màu, 1 muỗng cà phê tiêu, 1 muỗng cà phê bột nghệ. Nhồi chút sả đập dập vào bụng gà. Ướp tối thiểu 4 giờ trong tủ lạnh.",
+ "ingredientsDetail": [
+  "1 con gà ta 1,2 kg",
+  "3 cây sả",
+  "5 tép tỏi, 2 củ hành tím",
+  "3 muỗng canh mật ong",
+  "3 muỗng canh nước mắm",
+  "1 muỗng canh dầu hào",
+  "1 muỗng canh nước màu",
+  "Tiêu, nghệ",
+  "Muối, chanh, lá chanh"
+ ],
+ "steps": [
+  {
+   "title": "Ráo và thoa gà",
+   "desc": "Lấy gà ra khỏi tủ lạnh 30 phút trước khi nướng, thấm khô da gà, thoa lại hỗn hợp ướp lên toàn thân.",
+   "time": "30 phút",
+   "tip": "Gà để nhiệt độ phòng sẽ chín đều hơn."
+  },
+  {
+   "title": "Nướng giai đoạn 1",
+   "desc": "Làm nóng lò 200°C. Xếp gà lên vỉ, lót giấy bạc bên dưới. Nướng 35 phút. Quét mật ong pha nước ướp lên da gà.",
+   "time": "35 phút",
+   "heat": "200°C",
+   "tip": "Quét mật ong 2-3 lần để da gà bóng đẹp.",
+   "hasTimer": true,
+   "timerMins": 35
+  },
+  {
+   "title": "Nướng giai đoạn 2",
+   "desc": "Lật gà, nướng thêm 25 phút, quét lại nước ướp. Để da giòn, tăng nhiệt 220°C trong 5 phút cuối.",
+   "time": "30 phút",
+   "heat": "200-220°C",
+   "warning": "Theo dõi chặt tay vì mật ong dễ cháy ở nhiệt độ cao.",
+   "hasTimer": true,
+   "timerMins": 30
+  },
+  {
+   "title": "Kiểm tra độ chín",
+   "desc": "Dùng đũa chọc vào đùi, nước ra trong là gà chín. Để gà nghỉ 10 phút trước khi chặt.",
+   "time": "10 phút",
+   "tip": "Để gà nghỉ giúp nước thịt không bị chảy ra khi cắt."
+  }
+ ],
+ "plating": {
+  "desc": "Chặt gà thành miếng vừa ăn rồi xếp lại thành hình con gà trên đĩa lớn lót lá chuối hoặc rau xà lách. Rưới chút nước sốt còn lại trong khay, rắc lá chanh thái sợi. Dọn kèm muối tiêu chanh, dưa leo, cà chua và xôi hoặc cơm.",
+  "tips": [
+   "Muối tiêu chanh là nước chấm hợp nhất với gà nướng.",
+   "Xếp gà trên rau xà lách cho mâm cỗ đẹp mắt."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt gà"
+}

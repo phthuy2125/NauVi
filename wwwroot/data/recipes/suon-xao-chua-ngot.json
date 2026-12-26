@@ -1,0 +1,61 @@
+{
+ "slug": "suon-xao-chua-ngot",
+ "name": "Sườn Xào Chua Ngọt",
+ "servings": "4 người",
+ "totalTime": "khoảng 60 phút",
+ "prepTime": "25:00",
+ "prepDesc": "Sườn non 600 g chặt miếng 4 cm, chần sơ với nước sôi và chút gừng, rửa sạch. Ướp: 1 muỗng canh nước mắm, 1 muỗng canh đường, 1/2 muỗng cà phê tiêu, 1 muỗng canh tỏi băm trong 20 phút. Cà chua 2 quả, dứa 100 g, hành tây 1/2 củ thái múi. Sốt chua ngọt: 3 muỗng canh giấm, 3 muỗng canh đường, 2 muỗng canh tương cà, 1 muỗng canh nước mắm, 1 muỗng canh nước màu, 1 muỗng canh bột bắp pha 2 muỗng nước.",
+ "ingredientsDetail": [
+  "600 g sườn non",
+  "2 quả cà chua",
+  "100 g dứa, 1/2 củ hành tây",
+  "3 muỗng canh giấm",
+  "3 muỗng canh đường",
+  "2 muỗng canh tương cà",
+  "1 muỗng canh nước mắm",
+  "1 muỗng canh bột bắp",
+  "Tỏi, hành lá",
+  "Dầu ăn"
+ ],
+ "steps": [
+  {
+   "title": "Chiên sườn",
+   "desc": "Đun dầu nóng, cho sườn vào chiên vàng đều các mặt 8-10 phút, vớt ra để ráo.",
+   "time": "12 phút",
+   "heat": "Lửa vừa",
+   "tip": "Chiên giúp sườn giữ độ mềm ngọt và có lớp vỏ thơm.",
+   "warning": "Cẩn thận dầu bắn khi thả sườn."
+  },
+  {
+   "title": "Hầm sườn",
+   "desc": "Cho sườn vào nồi, thêm 200 ml nước, đun nhỏ lửa 15 phút cho sườn mềm.",
+   "time": "15 phút",
+   "heat": "Lửa nhỏ",
+   "hasTimer": true,
+   "timerMins": 15
+  },
+  {
+   "title": "Pha sốt",
+   "desc": "Hòa giấm, đường, tương cà, nước mắm, nước màu. Phi tỏi, đổ hỗn hợp sốt vào đun sôi, khuấy đều.",
+   "time": "5 phút",
+   "heat": "Lửa vừa",
+   "tip": "Nếm sốt chua ngọt hài hòa trước khi cho sườn."
+  },
+  {
+   "title": "Xào sườn",
+   "desc": "Cho sườn vào sốt, đảo đều đến khi sốt bám vào sườn. Thêm dứa, cà chua, hành tây vào xào 2 phút. Thêm bột bắp pha nước để sốt sánh bóng.",
+   "time": "5 phút",
+   "heat": "Lửa lớn",
+   "tip": "Cà chua và dứa cho sau cùng để giữ độ tươi."
+  }
+ ],
+ "plating": {
+  "desc": "Xếp sườn lên đĩa rộng, rưới nốt phần sốt sánh quanh sườn. Dứa, cà chua xếp xen kẽ tạo màu sắc, rắc hành lá thái nhỏ và mè rang. Dọn nóng cùng cơm trắng.",
+  "tips": [
+   "Sườn nên bóng sốt, đỏ cam bắt mắt.",
+   "Đĩa trắng làm nổi màu sốt."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Sườn heo"
+}

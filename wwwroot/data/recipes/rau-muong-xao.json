@@ -1,0 +1,46 @@
+{
+ "slug": "rau-muong-xao",
+ "name": "Rau Muống Xào",
+ "servings": "3 người",
+ "totalTime": "khoảng 15 phút",
+ "prepTime": "10:00",
+ "prepDesc": "Rau muống 500 g nhặt bỏ lá già, cắt khúc 8 cm, rửa sạch ngâm nước muối loãng 5 phút, để ráo thật kỹ. Tỏi 4 tép đập dập băm. Nêm: 1 muỗng cà phê hạt nêm, 1/2 muỗng cà phê muối, 1/2 muỗng cà phê đường, 1 muỗng cà phê dầu hào. Dầu ăn 2 muỗng canh.",
+ "ingredientsDetail": [
+  "500 g rau muống",
+  "4 tép tỏi",
+  "2 muỗng canh dầu ăn",
+  "Hạt nêm, muối, đường",
+  "1 muỗng cà phê dầu hào"
+ ],
+ "steps": [
+  {
+   "title": "Sơ chế rau",
+   "desc": "Nhặt rau, cắt khúc, ngâm nước muối 5 phút, vớt ra để ráo nước hoàn toàn.",
+   "time": "10 phút",
+   "tip": "Rau ráo nước khi xào mới giòn và xanh."
+  },
+  {
+   "title": "Phi tỏi",
+   "desc": "Đun nóng dầu ở lửa lớn, phi tỏi thơm vàng nhẹ.",
+   "time": "1 phút",
+   "heat": "Lửa lớn"
+  },
+  {
+   "title": "Xào rau",
+   "desc": "Cho rau vào ngay, đảo thật nhanh tay trên lửa lớn 1-2 phút. Nêm hạt nêm, muối, đường, dầu hào.",
+   "time": "3 phút",
+   "heat": "Lửa lớn",
+   "tip": "Xào chỉ 2 phút để rau xanh giòn, không ra nhiều nước.",
+   "warning": "Không đậy nắp khi xào kẻo rau bị úa vàng."
+  }
+ ],
+ "plating": {
+  "desc": "Cho rau muống ra đĩa lớn sau khi tắt bếp, xếp gọn gàng, rắc thêm tỏi phi vàng. Dọn nóng ngay cùng cơm và thịt kho hoặc cá kho.",
+  "tips": [
+   "Dọn ngay, để lâu rau sẽ bị thâm.",
+   "Có thể vắt thêm chút chanh trước khi ăn."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Rau muống"
+}

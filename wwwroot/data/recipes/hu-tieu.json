@@ -1,0 +1,60 @@
+{
+ "slug": "hu-tieu",
+ "name": "Hủ Tiếu",
+ "servings": "4 người",
+ "totalTime": "khoảng 2 giờ",
+ "prepTime": "30:00",
+ "prepDesc": "Hầm 800 g xương heo (có thêm 200 g xương ống). Rửa sạch xương, chần sôi 5 phút, đổ nước. Chuẩn bị: 200 g thịt nạc dăm (luộc sẵn thái lát), 200 g tôm (bóc vỏ, chừa đuôi, rút chỉ lưng), 100 g thịt heo xay (làm viên nhỏ), lòng non, huyết nếu thích. Tỏi phi: băm 6 tép tỏi, phi vàng. Hẹ cắt khúc 4 cm, giá rửa sạch. Chuẩn bị 500 g hủ tiếu dai (ngâm nước nóng 5 phút nếu là sợi khô). Tôm khô 30 g ngâm nước ấm để hầm nước dùng.",
+ "ingredientsDetail": [
+  "800 g xương heo + 200 g xương ống",
+  "30 g tôm khô, 1 củ cải trắng nhỏ",
+  "200 g nạc dăm",
+  "200 g tôm tươi",
+  "100 g thịt heo xay",
+  "500 g hủ tiếu",
+  "Hẹ, giá, rau cần",
+  "Tỏi phi, hành lá, tiêu",
+  "Muối, đường phèn, nước mắm",
+  "Nước chấm: tương đen, tương ớt, chanh, ớt"
+ ],
+ "steps": [
+  {
+   "title": "Hầm nước dùng ngọt",
+   "desc": "Cho xương heo, củ cải trắng cắt khúc, tôm khô vào nồi 5 lít nước. Đun sôi, hớt bọt, hạ lửa nhỏ hầm 90 phút. Nêm muối, đường phèn, chút nước mắm.",
+   "time": "90 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Củ cải và tôm khô làm nước dùng ngọt thanh tự nhiên, không cần bột ngọt.",
+   "hasTimer": true,
+   "timerMins": 90
+  },
+  {
+   "title": "Chuẩn bị topping",
+   "desc": "Luộc nạc dăm trong nước dùng 20 phút, vớt ra thái lát mỏng. Viên thịt: trộn thịt xay với chút tiêu, muối, hành tím, vo viên bằng đầu ngón tay. Tôm luộc trong nước sôi đến khi cong tròn và chuyển màu hồng (khoảng 1-2 phút).",
+   "time": "15 phút",
+   "heat": "Lửa vừa",
+   "tip": "Tôm luộc quá lâu sẽ bị dai, vớt ngay khi chuyển hồng."
+  },
+  {
+   "title": "Trụng hủ tiếu",
+   "desc": "Cho hủ tiếu vào rây, trụng trong nước sôi 10-15 giây, lắc ráo, cho vào tô. Trụng thêm giá, hẹ chỉ vài giây.",
+   "time": "5 phút",
+   "heat": "Lửa lớn"
+  },
+  {
+   "title": "Chan nước và hoàn thiện",
+   "desc": "Xếp thịt, tôm, viên thịt lên bún. Đặt giá, hẹ, rau cần. Chan nước dùng sôi. Rắc tỏi phi, hành lá và tiêu.",
+   "time": "5 phút",
+   "heat": "Lửa lớn",
+   "tip": "Hủ tiếu ăn khô thì chan nước dùng riêng một chén nhỏ và trộn bún với dầu hành, nước tương."
+  }
+ ],
+ "plating": {
+  "desc": "Dùng tô vừa, sứ trắng. Xếp hủ tiếu ở đáy, thịt nạc dăm thái lát quạt một bên, tôm đặt cạnh nhau giữa tô để thấy màu hồng. Đặt viên thịt, một ít giá và hẹ. Chan nước dùng sôi, rắc tỏi phi vàng và tiêu xay. Dọn kèm chén nước chấm (tương đen pha tương ớt), chanh, ớt và rau cần.",
+  "tips": [
+   "Tỏi phi để trên cùng sẽ giữ giòn lâu hơn.",
+   "Dọn thêm chén nước chấm riêng để người ăn tự pha."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt heo"
+}

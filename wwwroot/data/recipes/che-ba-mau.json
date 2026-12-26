@@ -1,0 +1,59 @@
+{
+ "slug": "che-ba-mau",
+ "name": "Chè Ba Màu",
+ "servings": "4 người",
+ "totalTime": "khoảng 3 giờ (gồm ngâm đậu)",
+ "prepTime": "30:00",
+ "prepDesc": "Đậu đỏ 100 g, đậu xanh cà 100 g ngâm riêng nước ấm 3 giờ. Bột năng 30 g, lá dứa 5 lá, bột rau câu 5 g, đường 150 g. Nước cốt dừa 200 ml, 1/4 muỗng cà phê muối. Đá bào. Thạch lá dứa: xay lá dứa với 300 ml nước, lọc lấy nước xanh.",
+ "ingredientsDetail": [
+  "100 g đậu đỏ",
+  "100 g đậu xanh cà",
+  "30 g bột năng",
+  "5 lá dứa",
+  "5 g bột rau câu",
+  "150 g đường",
+  "200 ml nước cốt dừa",
+  "Muối",
+  "Đá bào"
+ ],
+ "steps": [
+  {
+   "title": "Nấu đậu đỏ",
+   "desc": "Cho đậu đỏ đã ngâm vào nồi, nấu với nước ngập đến khi mềm nhưng còn nguyên hạt, khoảng 40 phút, nêm 50 g đường.",
+   "time": "40 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Đừng khuấy mạnh để đậu không nát.",
+   "hasTimer": true,
+   "timerMins": 40
+  },
+  {
+   "title": "Nấu đậu xanh",
+   "desc": "Hấp hoặc nấu đậu xanh đến khi chín mềm, nghiền mịn trộn 40 g đường và 1/2 muỗng cà phê muối, thành lớp đậu xanh dẻo.",
+   "time": "25 phút",
+   "heat": "Lửa nhỏ"
+  },
+  {
+   "title": "Làm thạch lá dứa",
+   "desc": "Hòa bột rau câu với nước lá dứa 300 ml và 40 g đường, đun sôi 2 phút, đổ ra khuôn, để nguội cho đông rồi cắt hạt lựu.",
+   "time": "20 phút",
+   "heat": "Lửa vừa",
+   "tip": "Khuôn nông 2 cm để thạch dễ cắt."
+  },
+  {
+   "title": "Nấu nước cốt dừa",
+   "desc": "Đun nước cốt dừa với 20 g đường, muối và bột năng pha loãng, khuấy đến khi sệt nhẹ.",
+   "time": "5 phút",
+   "heat": "Lửa nhỏ",
+   "warning": "Không đun sôi mạnh để nước dừa không bị tách dầu."
+  }
+ ],
+ "plating": {
+  "desc": "Dùng ly thủy tinh cao. Xếp lần lượt từ dưới lên: đậu đỏ, đậu xanh nghiền, thạch lá dứa, tạo thành các tầng màu đỏ - vàng - xanh. Thêm đá bào, rưới nước cốt dừa trắng lên mặt, rắc ít đậu phộng rang. Cắm ống hút và muỗng dài.",
+  "tips": [
+   "Dùng ly trong suốt để lộ các tầng màu.",
+   "Rưới nước cốt dừa sau cùng để mặt chè trắng mịn."
+  ]
+ },
+ "isSweet": true,
+ "mainIngredient": "Đậu đỏ"
+}

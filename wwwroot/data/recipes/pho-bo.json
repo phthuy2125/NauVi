@@ -1,0 +1,68 @@
+{
+ "slug": "pho-bo",
+ "name": "Phở Bò Truyền Thống",
+ "servings": "4 người",
+ "totalTime": "khoảng 3 giờ",
+ "prepTime": "25:00",
+ "prepDesc": "Rửa 1,2 kg xương ống bò và 300 g gân bò, ngâm nước muối loãng 30 phút cho ra bớt máu. Nướng 1 củ hành tây lớn (khoảng 200 g) và 1 khúc gừng 60 g trực tiếp trên lửa đến khi cháy sém vỏ ngoài, cạo sạch phần cháy, đập dập gừng. Rang khô 2 hoa hồi, 1 thanh quế (5 cm), 3 quả thảo quả, 1 tép đinh hương, 1 muỗng cà phê hạt mùi trên chảo khô 2 phút đến khi dậy mùi rồi cho vào túi vải. Thịt nạm 300 g rửa sạch; thịt bò tái 250 g thái lát mỏng 1-2 mm theo ngang thớ (để thịt trong ngăn đá 30 phút sẽ dễ thái hơn).",
+ "ingredientsDetail": [
+  "1,2 kg xương ống bò",
+  "300 g nạm hoặc gầu bò",
+  "250 g thịt bò tái (thăn hoặc nạm mềm)",
+  "1 củ hành tây, 1 khúc gừng 60 g",
+  "2 hoa hồi, 1 thanh quế, 3 thảo quả, 1 đinh hương, 1 muỗng cà phê hạt mùi",
+  "3 lít nước, 1 muỗng canh muối, 1,5 muỗng canh nước mắm, 20 g đường phèn",
+  "500 g bánh phở tươi",
+  "Hành lá, ngò gai, húng quế, giá đỗ, chanh, ớt, tương đen, tương ớt"
+ ],
+ "steps": [
+  {
+   "title": "Chần xương khử mùi",
+   "desc": "Cho xương và gân vào nồi nước lạnh ngập xương, đun sôi 5-7 phút đến khi nổi nhiều bọt xám. Đổ bỏ nước, vớt xương ra rửa dưới vòi nước sạch, kỳ cọ cả phần tủy và kẽ xương. Rửa luôn nồi trước khi hầm lại.",
+   "time": "15 phút",
+   "heat": "Lửa lớn",
+   "tip": "Bước chần giúp nước phở trong và không bị mùi hôi của bò.",
+   "warning": "Không dùng lại nước chần, vì nước đó có nhiều tạp chất và bọt máu."
+  },
+  {
+   "title": "Hầm nước dùng",
+   "desc": "Cho xương, nạm vào nồi 6-8 lít, đổ 3 lít nước lạnh, đun sôi rồi hạ lửa nhỏ liu riu. Hớt bọt liên tục trong 20 phút đầu. Cho hành, gừng nướng và túi gia vị vào. Hầm 2,5 giờ. Vớt miếng nạm ra sau khi hầm khoảng 50 phút (khi chọc đũa vào thấy mềm), ngâm ngay vào nước lạnh 5 phút cho thịt săn, để ráo rồi thái lát mỏng.",
+   "time": "150 phút",
+   "heat": "Lửa nhỏ liu riu",
+   "tip": "Không đậy kín nắp, để hở hé để nước luôn trong.",
+   "hasTimer": true,
+   "timerMins": 150
+  },
+  {
+   "title": "Nêm nước dùng",
+   "desc": "Vớt bỏ túi gia vị, hành và gừng sau khi hầm xong. Nêm muối, nước mắm, đường phèn, nếm đến khi vị ngọt thanh từ xương, hơi mặn đằng sau. Lọc nước dùng qua rây mịn để nước trong, giữ ở lửa nhỏ.",
+   "time": "10 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Nêm hơi đậm hơn bình thường một chút vì khi chan vào bánh phở nước sẽ nhạt đi."
+  },
+  {
+   "title": "Chuẩn bị bánh phở và rau",
+   "desc": "Cho bánh phở vào rây, trụng trong nồi nước sôi 10-15 giây (phở khô thì luộc theo hướng dẫn trên bao bì), lắc ráo nước. Hành lá thái nhỏ, hành tây ngâm nước giấm đường 10 phút, giá đỗ và rau thơm rửa sạch để ráo.",
+   "time": "10 phút",
+   "heat": "Lửa lớn",
+   "tip": "Trụng bánh phở lâu quá sẽ bị nát và nước phở đục."
+  },
+  {
+   "title": "Xếp tô",
+   "desc": "Cho bánh phở vào tô, xếp thịt nạm chín lên trên, thêm vài lát bò tái mỏng, rắc hành lá và hành tây. Đun nước dùng thật sôi (sôi sùng sục), múc chan ngập thịt. Nước sôi sẽ làm chín tái thịt bò.",
+   "time": "5 phút",
+   "heat": "Lửa lớn",
+   "tip": "Nước dùng phải thật sôi khi chan thì bò tái mới chín đúng độ, mềm và không bị dai."
+  }
+ ],
+ "plating": {
+  "desc": "Dùng tô sứ trắng lớn đã tráng nước nóng cho tô ấm. Xếp bánh phở ở đáy, thịt nạm bày thành hình quạt, bò tái ở giữa, rắc hành lá và hành tây thái lát lên trên. Chan nước dùng vừa ngập phần bánh để thịt vẫn lộ ra. Dọn kèm đĩa rau (giá, húng quế, ngò gai), một lát chanh, ớt sa tế, tương đen và tương ớt đặt riêng.",
+  "tips": [
+   "Tráng tô bằng nước sôi trước khi xếp để phở giữ nóng lâu.",
+   "Bày rau sống ở đĩa riêng, không cho vào tô sẵn kẻo rau mất màu và nước bị ngả mùi.",
+   "Quẩy chấm kèm đặt ở đĩa nhỏ bên cạnh."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt bò"
+}

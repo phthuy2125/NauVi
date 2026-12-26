@@ -1,0 +1,52 @@
+{
+ "slug": "dau-hu-sot-ca-chua",
+ "name": "Đậu Hũ Sốt Cà Chua",
+ "servings": "3 người",
+ "totalTime": "khoảng 25 phút",
+ "prepTime": "10:00",
+ "prepDesc": "Đậu hũ trắng 4 miếng cắt khối 3 cm, thấm khô. Cà chua 3 quả: 1 quả bổ nhỏ, 2 quả thái múi cau. Hành tím 2 củ băm, hành lá cắt nhỏ. Nêm: 1 muỗng canh nước mắm, 1/2 muỗng cà phê muối, 1 muỗng cà phê đường, 1/2 muỗng cà phê tiêu, 1 muỗng canh tương cà. Dầu ăn.",
+ "ingredientsDetail": [
+  "4 miếng đậu hũ",
+  "3 quả cà chua",
+  "2 củ hành tím",
+  "Hành lá",
+  "1 muỗng canh nước mắm",
+  "1 muỗng cà phê đường",
+  "Tiêu",
+  "1 muỗng canh tương cà (tùy chọn)",
+  "Dầu ăn"
+ ],
+ "steps": [
+  {
+   "title": "Chiên đậu",
+   "desc": "Đun nóng dầu, chiên đậu vàng giòn các mặt khoảng 6 phút. Vớt ra giấy thấm dầu.",
+   "time": "8 phút",
+   "heat": "Lửa vừa",
+   "tip": "Thấm khô đậu trước khi chiên để dầu không bắn.",
+   "warning": "Cẩn thận dầu bắn khi thả đậu."
+  },
+  {
+   "title": "Làm sốt cà chua",
+   "desc": "Phi hành tím thơm, cho cà chua bổ nhỏ vào xào đến nhuyễn, thêm tương cà, nêm đường, nước mắm. Thêm 100 ml nước, đun sôi lăn tăn 5 phút cho sốt đậm.",
+   "time": "10 phút",
+   "heat": "Lửa vừa",
+   "tip": "Xào cà chua đến khi nhuyễn mới ra màu và vị ngọt."
+  },
+  {
+   "title": "Hoàn thiện",
+   "desc": "Cho đậu vào sốt, đun nhỏ lửa 3 phút để đậu thấm. Thêm cà chua múi cau, nêm nếm lại, rắc hành lá và tiêu.",
+   "time": "5 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Cho cà chua múi cau cuối cùng để giữ độ tươi."
+  }
+ ],
+ "plating": {
+  "desc": "Dùng đĩa sâu lòng, xếp đậu hũ ở giữa, rưới sốt cà chua lên. Cà chua múi cau xếp xung quanh, rắc hành lá và tiêu. Dọn nóng cùng cơm trắng.",
+  "tips": [
+   "Dọn ngay để đậu còn giòn nhẹ bên ngoài.",
+   "Rắc chút hành phi nếu thích."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Đậu hũ"
+}

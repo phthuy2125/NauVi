@@ -1,0 +1,57 @@
+{
+ "slug": "oc-len-xao-dua",
+ "name": "Ốc Len Xào Dừa",
+ "servings": "4 người",
+ "totalTime": "khoảng 45 phút",
+ "prepTime": "30:00",
+ "prepDesc": "Ốc len 500 g ngâm nước gạo (nước vo gạo) với vài lát ớt trong 2 giờ để ốc nhả bùn, rửa sạch nhiều lần, cắt đuôi ốc (nếu cần). Sả 3 cây đập dập cắt khúc, tỏi băm 4 tép, ớt 2 quả, lá chanh. Nước cốt dừa 200 ml. Rau răm cắt nhỏ. Muối, đường, bột nêm.",
+ "ingredientsDetail": [
+  "500 g ốc len",
+  "3 cây sả",
+  "4 tép tỏi",
+  "2 quả ớt",
+  "200 ml nước cốt dừa",
+  "Rau răm",
+  "Lá chanh",
+  "Nước mắm, đường, muối, tiêu",
+  "Dầu ăn"
+ ],
+ "steps": [
+  {
+   "title": "Luộc sơ ốc",
+   "desc": "Cho ốc vào nồi nước sôi có sả, luộc 3 phút, vớt ra để ráo.",
+   "time": "5 phút",
+   "heat": "Lửa lớn",
+   "tip": "Luộc sơ giúp ốc sạch và thịt ốc chín đều."
+  },
+  {
+   "title": "Phi thơm",
+   "desc": "Phi tỏi, sả băm, ớt đến khi dậy mùi.",
+   "time": "3 phút",
+   "heat": "Lửa vừa"
+  },
+  {
+   "title": "Xào ốc",
+   "desc": "Cho ốc vào xào nhanh tay 3 phút, nêm đường, nước mắm, tiêu.",
+   "time": "5 phút",
+   "heat": "Lửa lớn",
+   "tip": "Xào lửa lớn để ốc không ra nước."
+  },
+  {
+   "title": "Thêm nước cốt dừa",
+   "desc": "Đổ nước cốt dừa vào, đun lửa nhỏ 5 phút cho nước sốt sánh. Thêm lá chanh xé nhỏ và rau răm. Nêm nếm lại.",
+   "time": "10 phút",
+   "heat": "Lửa nhỏ",
+   "warning": "Không đun sôi mạnh vì nước cốt dừa sẽ bị tách dầu."
+  }
+ ],
+ "plating": {
+  "desc": "Trình bày ốc ra đĩa sâu lòng hoặc tô nhỏ, rưới đầy sốt dừa béo. Rắc rau răm, lá chanh thái sợi và ớt lát. Dọn kèm bánh mì nướng giòn để chấm nước sốt, hoặc dùng tăm nhọn gắp ốc.",
+  "tips": [
+   "Bánh mì nướng là món đi kèm không thể thiếu.",
+   "Dọn kèm chén muối tiêu chanh."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Ốc len"
+}

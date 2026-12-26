@@ -1,0 +1,58 @@
+{
+ "slug": "banh-khot",
+ "name": "Bánh Khọt",
+ "servings": "4 người",
+ "totalTime": "khoảng 60 phút",
+ "prepTime": "30:00",
+ "prepDesc": "Bột gạo 200 g, bột năng 30 g, 1/2 muỗng cà phê nghệ, 150 ml nước cốt dừa, 150 ml nước, 1/2 muỗng cà phê muối. Trộn đều, nghỉ 30 phút. Tôm 300 g bóc vỏ, luộc sơ, hoặc xay nhuyễn với chút muối, xào tôm khô. Hành lá thái nhỏ, mỡ hành. Rau sống, xà lách, đồ chua, nước mắm pha.",
+ "ingredientsDetail": [
+  "200 g bột gạo",
+  "30 g bột năng",
+  "1/2 muỗng cà phê bột nghệ",
+  "150 ml nước cốt dừa",
+  "300 g tôm",
+  "Hành lá",
+  "Dầu ăn",
+  "Xà lách, rau thơm, đồ chua",
+  "Nước mắm pha chua ngọt"
+ ],
+ "steps": [
+  {
+   "title": "Pha bột",
+   "desc": "Hòa bột gạo, bột năng, nghệ, muối với nước cốt dừa và nước, khuấy đến khi mịn, thêm hành lá. Nghỉ 30 phút.",
+   "time": "35 phút",
+   "tip": "Bột không quá loãng để bánh giữ được hình tròn.",
+   "hasTimer": true,
+   "timerMins": 30
+  },
+  {
+   "title": "Chuẩn bị tôm",
+   "desc": "Tôm bóc vỏ, ướp muối tiêu, luộc sơ hoặc áp chảo nhanh đến khi chuyển hồng.",
+   "time": "10 phút",
+   "heat": "Lửa vừa"
+  },
+  {
+   "title": "Làm nóng khuôn",
+   "desc": "Đặt khuôn bánh khọt lên bếp, quét dầu vào từng ô, nung nóng 2 phút cho đến khi nóng già.",
+   "time": "3 phút",
+   "heat": "Lửa vừa"
+  },
+  {
+   "title": "Đổ bánh",
+   "desc": "Múc bột vào từng ô khuôn đến 80% thể tích, đặt 1 con tôm lên trên. Đậy nắp 2-3 phút cho vỏ bánh vàng giòn, tôm chín. Mở nắp, rắc hành lá mỡ hành.",
+   "time": "10 phút",
+   "heat": "Lửa vừa",
+   "tip": "Khuôn đủ nóng, bánh sẽ giòn viền, đáy vàng và dễ bong khỏi khuôn.",
+   "warning": "Khuôn nóng, hãy dùng muỗng gỗ hoặc dụng cụ chuyên dụng để gỡ bánh."
+  }
+ ],
+ "plating": {
+  "desc": "Xếp bánh khọt lên đĩa tròn lót lá chuối, tôm hướng lên trên. Rắc hành lá, rưới mỡ hành. Dọn kèm xà lách, rau thơm, đồ chua và chén nước mắm chua ngọt. Cuốn bánh với xà lách, rau thơm rồi chấm nước mắm.",
+  "tips": [
+   "Dọn bánh ngay khi còn nóng, vỏ giòn nhất.",
+   "Lót lá chuối để đĩa thơm và đẹp."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Bột gạo"
+}
