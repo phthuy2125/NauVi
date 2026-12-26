@@ -351,7 +351,7 @@ function renderCookingSteps(stepsData, food) {
                     <h4 class="text-3xl font-black text-on-surface tracking-tight">Trình bày và thưởng thức</h4>
                 </div>
                 <p class="text-lg text-on-surface-variant leading-relaxed font-medium">${finalDesc}</p>
-                ${plating ? stepImageHtml(plating.image, 'Trình bày ' + (food.name || '')) : ''}
+                ${stepImageHtml((plating && plating.image) || food.imageUrl, 'Trình bày ' + (food.name || ''))}
                 <div class="bg-secondary-container/30 border-2 border-secondary-container p-5 rounded-2xl">
                     <div class="flex items-center gap-3 mb-2"><div class="p-2 bg-secondary text-on-secondary rounded-full"><span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">lightbulb</span></div><span class="text-sm font-black uppercase text-secondary tracking-widest">Mẹo trình bày</span></div>
                     <ul class="list-disc pl-5 space-y-1 text-base text-on-surface-variant font-medium">${tipItems}</ul>

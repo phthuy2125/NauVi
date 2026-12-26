@@ -640,7 +640,7 @@
                     html += card(i + 2, s.title, s.desc, extra);
                 });
                 const tips = (r.plating.tips || []).map(t => `<li>${esc(t)}</li>`).join('');
-                html += card(r.steps.length + 2, 'Trình bày và thưởng thức', r.plating.desc, img(r.plating.image, 'Trình bày') + (tips ? `<ul class="mt-2 list-disc pl-5 text-sm text-on-surface-variant">${tips}</ul>` : ''));
+                html += card(r.steps.length + 2, 'Trình bày và thưởng thức', r.plating.desc, img(r.plating.image || food.imageUrl, 'Trình bày ' + food.name) + (tips ? `<ul class="mt-2 list-disc pl-5 text-sm text-on-surface-variant">${tips}</ul>` : ''));
                 list.innerHTML = html;
             } catch (e) { /* giữ nội dung mẫu nếu không tải được công thức */ }
         })();
