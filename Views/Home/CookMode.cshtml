@@ -167,7 +167,7 @@
 </div>
 
 @section Scripts {
-    <script src="/js/cookingSteps.js"></script>
+    <script src="/js/cookingSteps.js?v=recipe2"></script>
     <script>
         let currentFoodId = '@ViewBag.FoodId';
         let currentFoodName = '';
@@ -312,7 +312,7 @@
                 }
 
                 // Generate and render dynamic cooking steps
-                const stepsData = (await loadRecipe(food)) || generateCookingSteps(food);
+                const stepsData = (typeof loadRecipe === "function" ? await loadRecipe(food) : null) || generateCookingSteps(food);
                 renderCookingSteps(stepsData, food);
 
                 // Fetch matching ingredient image for prep step
