@@ -1,0 +1,54 @@
+{
+ "slug": "banh-cuon",
+ "name": "Bánh Cuốn",
+ "servings": "4 người",
+ "totalTime": "khoảng 90 phút",
+ "prepTime": "40:00",
+ "prepDesc": "Bột gạo 200 g, bột năng 50 g, 1/2 muỗng cà phê muối, 500 ml nước, 1 muỗng canh dầu ăn. Hòa đều, nghỉ 30 phút. Nhân: thịt heo băm 250 g, mộc nhĩ 20 g ngâm mềm thái nhỏ, hành tím băm 2 củ, 1 muỗng canh nước mắm, 1/2 muỗng cà phê tiêu, 1/2 muỗng cà phê đường. Hành phi, chả lụa thái lát, giá chần, rau thơm, dưa leo. Nước chấm: 3 muỗng nước mắm, 3 đường, 150 ml nước, chanh, tỏi ớt.",
+ "ingredientsDetail": [
+  "200 g bột gạo + 50 g bột năng",
+  "250 g thịt heo băm",
+  "20 g mộc nhĩ",
+  "2 củ hành tím, hành phi",
+  "Chả lụa, giá, dưa leo, rau thơm",
+  "Nước mắm, đường, chanh, tỏi, ớt",
+  "Dầu ăn"
+ ],
+ "steps": [
+  {
+   "title": "Pha bột",
+   "desc": "Hòa bột gạo, bột năng, muối với nước, khuấy kỹ cho mịn, thêm dầu ăn. Để nghỉ 30 phút.",
+   "time": "35 phút",
+   "tip": "Nghỉ bột giúp bánh dẻo, tráng lên mỏng và không bị rách.",
+   "hasTimer": true,
+   "timerMins": 30
+  },
+  {
+   "title": "Xào nhân",
+   "desc": "Phi hành tím, xào thịt băm đến săn, thêm mộc nhĩ, nêm nước mắm, đường, tiêu. Xào thêm 5 phút cho nhân thơm ráo.",
+   "time": "10 phút",
+   "heat": "Lửa vừa"
+  },
+  {
+   "title": "Tráng bánh",
+   "desc": "Đặt nồi nước sôi có căng vải mịn lên miệng nồi. Dùng muỗng múc bột trải thành lớp mỏng đều trên vải, đậy nắp 30-40 giây đến khi bột trong và chín.",
+   "time": "20 phút",
+   "heat": "Lửa vừa",
+   "tip": "Bột tráng mỏng thì bánh mềm, trong và không bị dai."
+  },
+  {
+   "title": "Cuốn bánh",
+   "desc": "Dùng que tre lấy bánh ra khay quét dầu, cho 1-2 muỗng nhân vào, cuốn tròn thành ống.",
+   "time": "10 phút"
+  }
+ ],
+ "plating": {
+  "desc": "Xếp bánh cuốn thành hàng nghiêng trên đĩa phẳng, rắc hành phi, đặt chả lụa thái lát bên cạnh, thêm dưa leo, rau thơm và giá chần. Chén nước chấm pha chua ngọt đặt riêng. Dọn nóng.",
+  "tips": [
+   "Quét một lớp mỏng dầu hành lên bánh để bóng đẹp.",
+   "Bánh nên ăn ngay khi mới tráng để mềm."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Bột gạo"
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "lau-thai",
+ "name": "Lẩu Thái",
+ "servings": "4 người",
+ "totalTime": "khoảng 60 phút",
+ "prepTime": "30:00",
+ "prepDesc": "Xương gà hoặc xương heo 800 g hầm 60 phút lấy nước dùng (2 lít). Sả 4 cây đập dập, gừng, riềng 30 g, lá chanh 6 lá, ớt 3 trái, cà chua 2 quả, nấm rơm 200 g, 3 muỗng canh sa tế, 2 muỗng canh tương ớt Thái (nam pla prik), nước cốt chanh 3 quả, đường, nước mắm. Hải sản: tôm 300 g, mực 200 g (khứa hoa), thịt bò thái mỏng 300 g, bạch tuộc. Rau: cải thảo, rau muống, bắp cải, cải ngọt. Bún tươi.",
+ "ingredientsDetail": [
+  "800 g xương gà hoặc xương heo",
+  "300 g tôm, 200 g mực, 300 g thịt bò",
+  "4 cây sả, 30 g riềng, 6 lá chanh",
+  "3 quả ớt, 2 quả cà chua, 200 g nấm rơm",
+  "3 muỗng canh sa tế, 2 muỗng canh tương ớt Thái",
+  "3 quả chanh",
+  "Rau: cải thảo, rau muống, cải ngọt",
+  "500 g bún tươi"
+ ],
+ "steps": [
+  {
+   "title": "Hầm nước dùng",
+   "desc": "Chần xương, hầm với 2,5 lít nước 60 phút. Lọc lấy nước dùng.",
+   "time": "60 phút",
+   "heat": "Lửa nhỏ",
+   "hasTimer": true,
+   "timerMins": 60
+  },
+  {
+   "title": "Nấu nước lẩu",
+   "desc": "Phi sả băm, riềng với 1 muỗng canh dầu, cho sa tế vào xào dậy màu, đổ nước dùng vào. Thêm sả đập dập, lá chanh xé, cà chua. Đun sôi 10 phút cho dậy mùi.",
+   "time": "15 phút",
+   "heat": "Lửa vừa",
+   "tip": "Lá chanh xé nhỏ giúp nước dùng thơm hơn."
+  },
+  {
+   "title": "Nêm nước lẩu",
+   "desc": "Nêm nước mắm, đường, nước cốt chanh và tương ớt đến khi đủ chua cay mặn ngọt cân bằng. Cho nấm vào nấu 3 phút.",
+   "time": "5 phút",
+   "heat": "Lửa vừa",
+   "tip": "Vắt chanh sau cùng để nước lẩu không bị đắng."
+  },
+  {
+   "title": "Sơ chế hải sản",
+   "desc": "Tôm tỉa râu, mực làm sạch khứa hoa, bò thái mỏng ướp chút tiêu, xếp ra đĩa cùng rau.",
+   "time": "10 phút"
+  },
+  {
+   "title": "Nhúng lẩu",
+   "desc": "Đặt nồi lên bếp cồn hoặc bếp từ giữa bàn, đun sôi. Nhúng hải sản, thịt bò chín rồi ăn kèm bún và rau.",
+   "time": "20 phút",
+   "heat": "Lửa vừa",
+   "tip": "Nhúng mực và tôm vừa chín tới (khoảng 1-2 phút) để giữ độ giòn ngọt."
+  }
+ ],
+ "plating": {
+  "desc": "Bày nồi lẩu ở giữa bàn trên bếp riêng. Xếp hải sản, thịt bò thành vòng tròn trên đĩa lớn. Rau xếp riêng, bún để rổ. Chuẩn bị chén chấm muối tiêu chanh ớt. Tỉa hoa cà chua hoặc ớt trang trí mặt nồi.",
+  "tips": [
+   "Đặt nồi lẩu trên bếp cồn hoặc bếp từ để giữ nóng.",
+   "Xếp hải sản có màu đỏ, trắng, xanh tạo điểm nhấn."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Tôm"
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "ca-hap",
+ "name": "Cá Hấp",
+ "servings": "3 người",
+ "totalTime": "khoảng 30 phút",
+ "prepTime": "15:00",
+ "prepDesc": "Cá (cá diêu hồng, cá lăng hoặc cá mú) 1 con 700 g làm sạch, khứa 3 đường chéo trên thân mỗi bên. Chà muối và rượu trắng, để 10 phút cho bớt tanh. Gừng 30 g thái sợi, hành lá cắt khúc 5 cm, thì là cắt khúc. Hành tây, nấm hương ngâm mềm, cà rốt thái sợi. Nước hấp: 3 muỗng canh xì dầu hấp cá, 1 muỗng canh đường, 2 muỗng canh dầu ăn, ớt, tỏi.",
+ "ingredientsDetail": [
+  "1 con cá 700 g",
+  "30 g gừng",
+  "Hành lá, thì là",
+  "Nấm hương, cà rốt",
+  "3 muỗng canh xì dầu",
+  "1 muỗng canh đường",
+  "2 muỗng canh dầu ăn",
+  "Ớt, tỏi",
+  "Rượu trắng, muối"
+ ],
+ "steps": [
+  {
+   "title": "Ướp cá",
+   "desc": "Thấm khô cá. Nhồi gừng, hành vào bụng và khứa cá. Rưới 1 muỗng canh rượu.",
+   "time": "10 phút",
+   "tip": "Thấm khô cá giúp cá không bị tanh."
+  },
+  {
+   "title": "Chuẩn bị nồi hấp",
+   "desc": "Đun nước sôi mạnh trong nồi hấp, đặt thêm 2 chiếc đũa gác ngang dưới đĩa để hơi nước lưu thông.",
+   "time": "5 phút",
+   "heat": "Lửa lớn"
+  },
+  {
+   "title": "Hấp cá",
+   "desc": "Đặt cá vào đĩa, rải nấm hương, cà rốt lên trên. Hấp lửa lớn 12-15 phút đến khi mắt cá trắng đục và thịt cá chạm đũa dễ tách.",
+   "time": "15 phút",
+   "heat": "Lửa lớn",
+   "tip": "Cá 700 g hấp 12 phút, cá lớn hơn cộng thêm 3 phút cho mỗi 100 g.",
+   "warning": "Không mở nắp thường xuyên khi hấp.",
+   "hasTimer": true,
+   "timerMins": 14
+  },
+  {
+   "title": "Rưới dầu nóng",
+   "desc": "Đổ bỏ nước tiết ra trong đĩa. Rải hành, gừng, thì là lên cá. Đun 2 muỗng canh dầu đến khi bốc khói nhẹ, rưới nóng lên cá, thêm xì dầu pha đường.",
+   "time": "5 phút",
+   "heat": "Lửa lớn",
+   "warning": "Cẩn thận dầu bắn khi rưới."
+  }
+ ],
+ "plating": {
+  "desc": "Dọn cá nguyên con trên đĩa dài, đầu hướng sang trái. Phủ gừng thái sợi, hành lá, thì là và ớt thái lát lên thân cá. Rưới nước xì dầu quanh đĩa. Dọn nóng cùng cơm trắng, kèm rau sống.",
+  "tips": [
+   "Dọn cá ngay sau khi rưới dầu để da giữ độ bóng.",
+   "Cuộn một ít gừng thái sợi làm điểm nhấn."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Cá"
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "goi-cuon",
+ "name": "Gỏi Cuốn",
+ "servings": "4 người",
+ "totalTime": "khoảng 45 phút",
+ "prepTime": "25:00",
+ "prepDesc": "Tôm sú 12 con luộc chín, bóc vỏ, bổ đôi theo chiều dọc. Thịt ba chỉ 300 g luộc với chút muối, nước mắm 15 phút, thái lát mỏng. Bún tươi 200 g. Xà lách, rau thơm, húng quế, hẹ cắt khúc dài bằng chiều ngang bánh tráng. Bánh tráng gạo 12 tờ, bát nước ấm. Nước chấm tương hoisin: 3 muỗng tương hoisin, 1 muỗng tương đậu, 2 muỗng nước, tỏi băm, đậu phộng giã.",
+ "ingredientsDetail": [
+  "12 con tôm sú",
+  "300 g thịt ba chỉ",
+  "200 g bún tươi",
+  "Xà lách, rau thơm, húng quế, hẹ",
+  "12 tờ bánh tráng",
+  "Nước chấm: 3 muỗng tương hoisin, 1 muỗng tương đậu, đậu phộng giã, tỏi, ớt"
+ ],
+ "steps": [
+  {
+   "title": "Luộc tôm và thịt",
+   "desc": "Luộc tôm trong nước sôi có chút muối 2-3 phút đến khi cong tròn, vớt ngâm nước đá, bóc vỏ, bổ đôi. Luộc thịt ba chỉ 15 phút, thái lát mỏng.",
+   "time": "20 phút",
+   "heat": "Lửa vừa",
+   "tip": "Ngâm nước đá giúp tôm giòn và đẹp."
+  },
+  {
+   "title": "Sơ chế rau",
+   "desc": "Rửa rau, để ráo. Hẹ cắt khúc 10 cm. Xà lách tách lá, bỏ cuống cứng.",
+   "time": "10 phút"
+  },
+  {
+   "title": "Nhúng bánh tráng",
+   "desc": "Nhúng nhanh bánh tráng vào nước ấm 2 giây rồi đặt lên thớt ẩm, đợi 10 giây cho bánh mềm.",
+   "time": "5 phút",
+   "tip": "Đừng ngâm lâu vì bánh sẽ nát."
+  },
+  {
+   "title": "Cuốn gỏi",
+   "desc": "Xếp xà lách, bún, rau thơm, thịt, rồi tôm (úp mặt hồng ra ngoài) lên 1/3 bánh tráng. Gập hai mép, cuốn chặt từ dưới lên, đặt hẹ ló ra đầu cuốn.",
+   "time": "15 phút",
+   "tip": "Cuốn chặt tay nhưng không quá mạnh để bánh không bị rách."
+  }
+ ],
+ "plating": {
+  "desc": "Cắt đôi mỗi cuốn theo đường chéo, xếp cuống lên cao trên đĩa, lộ ra tôm hồng. Chén nước chấm hoisin rắc đậu phộng giã và ớt đặt giữa. Có thể phủ khăn ẩm lên gỏi cuốn nếu chưa dọn ngay.",
+  "tips": [
+   "Phủ khăn ẩm để bánh tráng không bị khô.",
+   "Xếp tôm mặt hồng hướng ra ngoài để đẹp."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Tôm"
+}

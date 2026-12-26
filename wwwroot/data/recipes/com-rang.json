@@ -1,0 +1,54 @@
+{
+ "slug": "com-rang",
+ "name": "Cơm Rang",
+ "servings": "2 người",
+ "totalTime": "khoảng 20 phút",
+ "prepTime": "10:00",
+ "prepDesc": "Cơm nguội 400 g (cơm nấu từ hôm trước, để nguội trong tủ lạnh 4-6 giờ cho khô hạt). Trứng gà 2 quả đập ra chén đánh tan. Cà rốt 1 củ nhỏ thái hạt lựu, đậu Hà Lan 50 g chần sơ, xúc xích hoặc lạp xưởng 2 cây thái hạt lựu. Hành lá thái nhỏ, tỏi băm 2 tép. Nêm: 1 muỗng canh nước tương, 1/2 muỗng cà phê muối, 1/2 muỗng cà phê tiêu, chút hạt nêm.",
+ "ingredientsDetail": [
+  "400 g cơm nguội",
+  "2 quả trứng gà",
+  "1 củ cà rốt nhỏ",
+  "50 g đậu Hà Lan",
+  "2 cây xúc xích hoặc lạp xưởng",
+  "3 tép tỏi, hành lá",
+  "1 muỗng canh nước tương, muối, tiêu"
+ ],
+ "steps": [
+  {
+   "title": "Dằn cơm tơi",
+   "desc": "Dùng tay hoặc muỗng bóp nhẹ cơm nguội cho từng hạt rời nhau, không vón cục. Nếu cơm cứng, rưới vài giọt nước rồi trộn.",
+   "time": "3 phút",
+   "tip": "Cơm nguội, hơi khô sẽ rang tơi và không bị nhão."
+  },
+  {
+   "title": "Chiên trứng",
+   "desc": "Đun nóng 2 muỗng canh dầu, đổ trứng vào đảo nhanh đến khi chín tơi thành từng cục nhỏ, đẩy sang một bên hoặc vớt ra.",
+   "time": "3 phút",
+   "heat": "Lửa lớn"
+  },
+  {
+   "title": "Xào rau củ",
+   "desc": "Phi tỏi thơm, cho cà rốt, xúc xích vào xào 2 phút, thêm đậu Hà Lan xào thêm 1 phút.",
+   "time": "3 phút",
+   "heat": "Lửa lớn"
+  },
+  {
+   "title": "Rang cơm",
+   "desc": "Cho cơm vào chảo, đảo đều liên tục 3-4 phút bằng lửa lớn cho từng hạt cơm săn và tơi. Nêm nước tương, muối, tiêu, hạt nêm. Cho trứng vào, đảo đều, tắt bếp rắc hành lá.",
+   "time": "8 phút",
+   "heat": "Lửa lớn",
+   "tip": "Chảo thật nóng và đảo nhanh tay giúp cơm có mùi thơm khói đặc trưng.",
+   "warning": "Không cho quá nhiều cơm một lần vì chảo bị nguội, cơm sẽ bị nhão."
+  }
+ ],
+ "plating": {
+  "desc": "Xới cơm vào bát nhỏ ép chặt rồi úp ra đĩa để có hình bán cầu. Rắc hành lá và đặt vài cọng rau mùi lên trên. Dọn kèm dưa leo, cà chua thái lát, tương ớt hoặc nước tương trong chén nhỏ.",
+  "tips": [
+   "Dùng khuôn tròn hoặc bát nhỏ để tạo hình gọn gàng.",
+   "Có thể thêm trứng ốp la lòng đào đặt lên trên."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Cơm nguội"
+}

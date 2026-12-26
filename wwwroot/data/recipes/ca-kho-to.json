@@ -1,0 +1,58 @@
+{
+ "slug": "ca-kho-to",
+ "name": "Cơm Cá Kho Tộ Ngon",
+ "servings": "4 người",
+ "totalTime": "khoảng 75 phút",
+ "prepTime": "20:00",
+ "prepDesc": "Cá lóc hoặc cá basa 600 g cắt khúc dày 3 cm, rửa với nước muối loãng và chút gừng cho bớt tanh. Ướp: 3 muỗng canh nước mắm, 2 muỗng canh đường, 1 muỗng canh nước màu (đường thắng), 3 tép tỏi băm, 2 củ hành tím băm, 1 muỗng cà phê tiêu, 2 quả ớt, 1 muỗng canh dầu ăn, ướp 30 phút. Thịt ba chỉ 100 g thái miếng. Nồi đất (tộ) hoặc nồi gang.",
+ "ingredientsDetail": [
+  "600 g cá lóc hoặc cá basa",
+  "100 g thịt ba chỉ",
+  "3 muỗng nước mắm, 2 muỗng đường",
+  "1 muỗng canh nước màu",
+  "Tỏi, hành tím, ớt, tiêu",
+  "Hành lá",
+  "Cơm trắng"
+ ],
+ "steps": [
+  {
+   "title": "Thắng nước màu",
+   "desc": "Cho 2 muỗng canh đường vào nồi, đun lửa nhỏ đến khi chuyển màu cánh gián, thêm 2 muỗng canh nước sôi để nước màu.",
+   "time": "5 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Thắng màu cánh gián, nếu để đen sẽ đắng.",
+   "warning": "Đổ nước vào đường đang sôi sẽ bắn dầu, nên đứng xa và cẩn thận."
+  },
+  {
+   "title": "Phi hành tỏi",
+   "desc": "Cho dầu vào nồi, phi hành tím, tỏi, ớt. Xếp thịt ba chỉ, cá vào nồi.",
+   "time": "5 phút",
+   "heat": "Lửa vừa"
+  },
+  {
+   "title": "Kho cá",
+   "desc": "Đổ nước ướp và 200 ml nước dừa (hoặc nước) vào nồi, đun sôi, hạ lửa nhỏ liu riu, đậy hé nắp kho 40 phút, thỉnh thoảng múc nước rưới lên cá, không đảo mạnh để cá không nát.",
+   "time": "40 phút",
+   "heat": "Lửa nhỏ liu riu",
+   "tip": "Kho càng lâu cá càng thấm vị, nước sệt dần.",
+   "hasTimer": true,
+   "timerMins": 40
+  },
+  {
+   "title": "Thu nước",
+   "desc": "Mở nắp kho thêm 10 phút cho nước sệt lại. Nêm nếm lại, rắc tiêu và hành lá.",
+   "time": "10 phút",
+   "heat": "Lửa nhỏ",
+   "warning": "Không để nước cạn cháy đáy nồi."
+  }
+ ],
+ "plating": {
+  "desc": "Dọn cá kho ngay trong nồi đất để giữ nóng, rưới nước kho sệt lên mặt, rắc tiêu, hành lá, vài lát ớt. Cơm trắng bới ra bát riêng, kèm đĩa canh chua hoặc rau luộc, dưa leo, dưa chua.",
+  "tips": [
+   "Dọn tộ lên khay gỗ cho gọn.",
+   "Nước kho sệt đậm dùng chan cơm rất ngon."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Cá"
+}

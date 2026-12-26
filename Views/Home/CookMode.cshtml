@@ -167,7 +167,7 @@
 </div>
 
 @section Scripts {
-    <script src="/js/cookingSteps.js"></script>
+    <script src="/js/cookingSteps.js?v=recipe3"></script>
     <script>
         let currentFoodId = '@ViewBag.FoodId';
         let currentFoodName = '';
@@ -312,15 +312,15 @@
                 }
 
                 // Generate and render dynamic cooking steps
-                const stepsData = generateCookingSteps(food);
+                const stepsData = (typeof loadRecipe === "function" ? await loadRecipe(food) : null) || generateCookingSteps(food);
                 renderCookingSteps(stepsData, food);
 
                 // Fetch matching ingredient image for prep step
                 const step1Img = document.getElementById('step1-img');
                 const step1Icon = document.getElementById('step1-img-icon');
 
-                if (food.prepImageUrl) {
-                    step1Img.src = food.prepImageUrl;
+                if (stepsData.prepImage || food.prepImageUrl) {
+                    step1Img.src = stepsData.prepImage || food.prepImageUrl;
                     step1Img.onload = () => {
                         step1Img.classList.remove('opacity-0');
                         if (step1Icon) step1Icon.classList.add('hidden');

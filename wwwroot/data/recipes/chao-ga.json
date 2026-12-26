@@ -1,0 +1,54 @@
+{
+ "slug": "chao-ga",
+ "name": "Cháo Gà",
+ "servings": "4 người",
+ "totalTime": "khoảng 90 phút",
+ "prepTime": "20:00",
+ "prepDesc": "Gà ta 1/2 con (khoảng 700 g) rửa sạch, chà muối gừng khử mùi. Gạo tẻ 200 g vo sạch, rang sơ trên chảo khô 3 phút cho thơm, để ráo. Gừng 30 g thái sợi, hành tím 2 củ băm, hành lá, ngò rí thái nhỏ. Nước mắm, tiêu, hạt nêm. Rau răm, chanh, ớt để ăn kèm.",
+ "ingredientsDetail": [
+  "700 g thịt gà ta",
+  "200 g gạo tẻ",
+  "30 g gừng",
+  "2 củ hành tím, hành lá, ngò rí, rau răm",
+  "Muối, nước mắm, hạt nêm, tiêu",
+  "Hành phi"
+ ],
+ "steps": [
+  {
+   "title": "Luộc gà",
+   "desc": "Cho gà vào nồi nước lạnh ngập, thêm gừng đập dập và hành tím. Đun sôi, hớt bọt, hạ lửa nhỏ, luộc 25 phút. Vớt gà ra ngâm nước lạnh 5 phút để da giòn.",
+   "time": "30 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Giữ nước luộc gà để nấu cháo."
+  },
+  {
+   "title": "Nấu cháo",
+   "desc": "Cho gạo đã rang vào nồi nước luộc gà (tỉ lệ 1 gạo : 8 nước), đun sôi rồi hạ lửa nhỏ, khuấy đều thỉnh thoảng đến khi hạt gạo nở bung, sánh mịn, khoảng 45-60 phút.",
+   "time": "60 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Rang gạo trước giúp cháo thơm và hạt gạo nở bung đẹp.",
+   "hasTimer": true,
+   "timerMins": 50
+  },
+  {
+   "title": "Xé thịt gà",
+   "desc": "Xé thịt gà thành sợi nhỏ, trộn với gừng thái sợi, hành tím phi, chút nước mắm, tiêu.",
+   "time": "10 phút"
+  },
+  {
+   "title": "Nêm cháo",
+   "desc": "Nêm muối, hạt nêm, nước mắm vào cháo vừa ăn. Nếu cháo đặc quá có thể thêm nước sôi.",
+   "time": "5 phút",
+   "heat": "Lửa nhỏ"
+  }
+ ],
+ "plating": {
+  "desc": "Múc cháo nóng vào tô, xếp thịt gà xé phủ lên mặt, rắc hành lá, ngò rí, hành phi, tiêu xay. Kèm đĩa rau răm, vài lát gừng thái sợi, chanh, ớt, đồ muối nhỏ. Dọn bát nước mắm gừng chấm thịt gà.",
+  "tips": [
+   "Rắc tiêu sau khi múc cháo để tiêu giữ mùi thơm.",
+   "Dùng bát sứ trắng giữ cháo nóng lâu."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt gà"
+}

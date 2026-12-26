@@ -1,0 +1,60 @@
+{
+ "slug": "com-tam",
+ "name": "Cơm Tấm Basic",
+ "servings": "2 người",
+ "totalTime": "khoảng 60 phút",
+ "prepTime": "25:00",
+ "prepDesc": "Sườn cốt lết heo 300 g (2 miếng dày 1,5 cm) đập mỏng, ướp với 1 muỗng canh sả băm, 1 muỗng canh tỏi băm, 1 muỗng canh đường, 1 muỗng canh nước mắm, 1 muỗng canh dầu hào, 1 muỗng cà phê tiêu, 1 muỗng canh mật ong, để 2 giờ. Gạo tấm 200 g vo sạch, ngâm 30 phút. Bì heo thái sợi, trộn với thính gạo rang. Trứng ốp la, dưa leo, cà chua, đồ chua cà rốt. Mỡ hành: hành lá thái nhỏ chan dầu nóng.",
+ "ingredientsDetail": [
+  "2 miếng sườn cốt lết (300 g)",
+  "200 g gạo tấm",
+  "2 trứng gà",
+  "Dưa leo, cà chua, đồ chua",
+  "Sả, tỏi, đường, nước mắm, dầu hào, mật ong",
+  "Hành lá, dầu ăn",
+  "Nước mắm pha: 3 muỗng nước mắm, 3 đường, 100 ml nước, tỏi ớt"
+ ],
+ "steps": [
+  {
+   "title": "Nấu cơm tấm",
+   "desc": "Đun gạo tấm đã ngâm với nước theo tỉ lệ 1 gạo : 1,2 nước. Nấu trong nồi cơm điện đến khi chín, mở nắp xới tơi.",
+   "time": "30 phút",
+   "heat": "Lửa vừa",
+   "tip": "Gạo tấm ngâm trước sẽ mềm đều, hạt nở và không bị khô."
+  },
+  {
+   "title": "Nướng sườn",
+   "desc": "Nướng sườn trên bếp than hoặc lò nướng 200°C. Mỗi mặt 6-8 phút, phết thêm mật ong lên bề mặt khi nướng để sườn bóng đẹp.",
+   "time": "15 phút",
+   "heat": "Lửa vừa",
+   "tip": "Lật sườn nhiều lần để cháy xém đều, không để cháy đen.",
+   "hasTimer": true,
+   "timerMins": 14
+  },
+  {
+   "title": "Làm mỡ hành và trứng ốp la",
+   "desc": "Hành lá thái nhỏ cho vào chén, rưới 2 muỗng canh dầu nóng. Chiên trứng ốp la lòng đào.",
+   "time": "5 phút",
+   "heat": "Lửa nhỏ"
+  },
+  {
+   "title": "Pha nước mắm",
+   "desc": "Đun 100 ml nước với 3 muỗng đường tan, để nguội, thêm nước mắm, tỏi ớt, chanh.",
+   "time": "5 phút"
+  },
+  {
+   "title": "Hoàn thiện đĩa cơm",
+   "desc": "Xới cơm vào đĩa, xếp sườn, bì, trứng ốp la, dưa leo, cà chua. Rưới mỡ hành lên cơm, chan nước mắm.",
+   "time": "5 phút"
+  }
+ ],
+ "plating": {
+  "desc": "Đĩa phẳng, cơm tấm xới tròn ở giữa, sườn nướng đặt một bên, trứng ốp la bên kia, bì xếp thành cụm. Dưa leo, cà chua xếp quanh tạo màu. Rưới mỡ hành lên cơm, chén nước mắm kèm riêng. Đồ chua đặt ở góc đĩa.",
+  "tips": [
+   "Rưới nước mắm trực tiếp lên cơm khi ăn để cơm đậm vị.",
+   "Trứng ốp la nên giữ lòng đào để trộn với cơm."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt heo"
+}

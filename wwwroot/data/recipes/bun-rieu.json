@@ -1,0 +1,66 @@
+{
+ "slug": "bun-rieu",
+ "name": "Bún Riêu",
+ "servings": "4 người",
+ "totalTime": "khoảng 2 giờ",
+ "prepTime": "40:00",
+ "prepDesc": "Cua đồng 500 g (hoặc 300 g thịt cua xay) rửa sạch, bóc mai, tách gạch riêng. Giã hoặc xay cua cùng 1 muỗng cà phê muối, thêm ít nước lọc, lọc qua rây lấy nước cua (lặp 2-3 lần cho hết phần thịt, bỏ vỏ). Cà chua 4 quả: bổ múi cau; 2 quả bổ nhỏ để xào. Đậu phụ 4 miếng cắt đôi, chiên vàng. Hành tím băm. Chuẩn bị 500 g bún tươi, rau sống (rau muống chẻ, hoa chuối, tía tô, kinh giới), mẻ hoặc me chua và mắm tôm.",
+ "ingredientsDetail": [
+  "500 g cua đồng (hoặc 300 g thịt cua xay)",
+  "4 quả cà chua",
+  "4 miếng đậu phụ",
+  "2 củ hành tím, hành lá",
+  "1 lít xương heo",
+  "2 muỗng canh mắm tôm hoặc 30 ml mẻ",
+  "Giò sống hoặc 2 quả trứng (tùy chọn)",
+  "Muối, đường, nước mắm, dầu điều",
+  "500 g bún tươi",
+  "Rau sống ăn kèm"
+ ],
+ "steps": [
+  {
+   "title": "Nấu nước dùng xương",
+   "desc": "Chần 1 kg xương heo, rửa sạch, hầm với 2 lít nước trong 60 phút, hớt bọt. Lọc lấy nước ngọt.",
+   "time": "60 phút",
+   "heat": "Lửa nhỏ",
+   "hasTimer": true,
+   "timerMins": 60
+  },
+  {
+   "title": "Làm riêu cua",
+   "desc": "Hòa nước cua đã lọc vào nồi nước xương lạnh (khoảng 1 lít). Đặt lên bếp lửa nhỏ, khuấy rất nhẹ một chiều đến khi sôi lăn tăn. Riêu cua sẽ nổi thành mảng. Khi đã nổi hết, không khuấy nữa.",
+   "time": "20 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Khuấy nhiều ở giai đoạn này sẽ làm riêu cua nát vụn, không thành mảng.",
+   "warning": "Không đun sôi sùng sục khi riêu đang nổi, vì mảng riêu sẽ vỡ."
+  },
+  {
+   "title": "Xào cà chua",
+   "desc": "Phi hành tím với dầu điều đến khi dậy mùi. Cho cà chua bổ nhỏ vào xào mềm, thêm chút muối. Đổ vào nồi nước dùng cùng cà chua múi cau, nêm muối, đường, nước mắm cho vừa ăn. Để lửa nhỏ thêm 10 phút.",
+   "time": "15 phút",
+   "heat": "Lửa vừa",
+   "tip": "Cho thêm 1-2 muỗng me chua hoặc mẻ để có vị chua tự nhiên, đừng dùng giấm."
+  },
+  {
+   "title": "Chiên đậu và trụng bún",
+   "desc": "Chiên đậu phụ ngập dầu đến khi vàng giòn cả hai mặt. Trụng bún qua nước sôi 20 giây, để ráo. Trộn mắm tôm với đường, chanh, ớt, đánh cho nổi bọt.",
+   "time": "10 phút",
+   "heat": "Lửa vừa"
+  },
+  {
+   "title": "Hoàn thiện tô bún",
+   "desc": "Cho bún vào tô, xếp riêu cua lên trên, thêm đậu phụ chiên, vài múi cà chua. Chan nước dùng nóng. Rắc hành lá.",
+   "time": "5 phút",
+   "heat": "Lửa nhỏ"
+  }
+ ],
+ "plating": {
+  "desc": "Dùng tô sứ rộng miệng, xếp bún ở đáy. Đặt một mảng riêu cua lớn ở chính giữa để thấy rõ màu vàng nhạt, đậu phụ chiên và cà chua múi cau xếp xung quanh tạo màu đỏ, rắc hành lá. Chan nước dùng nóng đến sát mép bún. Kèm đĩa rau sống (rau muống chẻ, hoa chuối bào, tía tô) và chén mắm tôm đặt riêng.",
+  "tips": [
+   "Rắc hành lá sau cùng để giữ màu xanh tươi.",
+   "Mắm tôm đánh bọt đặt ở chén nhỏ để người ăn tự điều chỉnh."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Cua đồng"
+}

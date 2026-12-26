@@ -1,0 +1,70 @@
+{
+ "slug": "bun-bo-hue",
+ "name": "Bún Bò Huế",
+ "servings": "5 người",
+ "totalTime": "khoảng 3 giờ",
+ "prepTime": "30:00",
+ "prepDesc": "Rửa 1 kg xương ống heo và 700 g giò heo (chặt khoanh 4 cm), 500 g bắp bò (nạm). Bóc 4 cây sả: đập dập 3 cây, băm nhuyễn 1 cây. Thái nhỏ 2 củ hành tím. Pha mắm ruốc: hòa 2 muỗng canh mắm ruốc Huế với 200 ml nước lọc, để lắng 20 phút rồi chắt lấy phần nước trong (bỏ cặn). Cắt hành tây, bắp chuối bào, rau muống chẻ, giá, rau thơm, ớt và chanh để ăn kèm. Chuẩn bị 500 g bún sợi to.",
+ "ingredientsDetail": [
+  "1 kg xương ống heo",
+  "700 g giò heo",
+  "500 g bắp bò",
+  "4 cây sả",
+  "2 muỗng canh mắm ruốc Huế",
+  "2 muỗng canh sa tế (hoặc 2 muỗng canh ớt bột + dầu điều)",
+  "1 trái dứa nhỏ hoặc 1 miếng dứa 200 g",
+  "2 củ hành tím, 1 củ hành tây",
+  "Muối, đường phèn, nước mắm, hạt nêm",
+  "500 g bún sợi to",
+  "Chả bò hoặc chả cua, huyết (tùy chọn)",
+  "Rau ăn kèm: bắp chuối, rau muống, giá, rau thơm, chanh, ớt"
+ ],
+ "steps": [
+  {
+   "title": "Chần xương và thịt",
+   "desc": "Cho xương, giò heo và bắp bò vào nồi nước lạnh, đun sôi 5 phút, đổ nước, rửa lại thịt dưới vòi nước.",
+   "time": "15 phút",
+   "heat": "Lửa lớn",
+   "tip": "Chần xong rửa kỹ cho sạch bọt thì nước dùng mới trong."
+  },
+  {
+   "title": "Hầm nước dùng",
+   "desc": "Nồi 8 lít, cho xương, giò heo, bắp bò, 3 cây sả đập dập, dứa cắt miếng và 3 lít nước. Đun sôi, hạ lửa nhỏ, hớt bọt. Sau 45-60 phút, vớt bắp bò ra ngâm nước lạnh rồi thái lát. Giò heo hầm tiếp tới khi mềm nhưng chưa nát (khoảng 90 phút tổng cộng). Nêm muối, đường phèn, nước mắm.",
+   "time": "120 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Dứa giúp nước dùng ngọt thanh, nhưng không cho nhiều quá vì sẽ bị chua.",
+   "hasTimer": true,
+   "timerMins": 120
+  },
+  {
+   "title": "Làm sa tế sả",
+   "desc": "Phi 2 muỗng canh dầu ăn với hành tím và sả băm đến khi vàng thơm. Cho sa tế (hoặc ớt bột) vào xào 1 phút cho dậy màu đỏ cam, thêm phần nước mắm ruốc đã lắng trong, đảo đều. Đổ hỗn hợp này vào nồi nước dùng, khuấy nhẹ.",
+   "time": "10 phút",
+   "heat": "Lửa vừa",
+   "tip": "Đổ nước mắm ruốc vào lúc nước dùng đang sôi nhẹ để mùi mắm không bị gắt.",
+   "warning": "Không đun sôi mạnh sau khi cho mắm ruốc vì nước dùng dễ bị đục và có mùi hôi."
+  },
+  {
+   "title": "Trụng bún và rau",
+   "desc": "Trụng bún trong nước sôi 20-30 giây, xả qua nước lạnh rồi để ráo. Bắp chuối bào, rau muống chẻ ngâm nước muối loãng. Hành tây bào mỏng ngâm giấm đường.",
+   "time": "10 phút",
+   "heat": "Lửa lớn"
+  },
+  {
+   "title": "Xếp tô và chan nước",
+   "desc": "Cho bún vào tô, xếp 2-3 lát bắp bò, 1 miếng giò heo, vài lát chả. Rắc hành tây, hành lá, ngò rí. Chan nước dùng thật nóng (khoảng 90°C) vào, thêm một muỗng sa tế lên mặt.",
+   "time": "5 phút",
+   "heat": "Lửa lớn",
+   "tip": "Nước dùng phải nóng già khi chan để tô bún giữ nhiệt lâu."
+  }
+ ],
+ "plating": {
+  "desc": "Dùng tô sâu lòng, sứ trắng. Xếp bún ở đáy, giò heo bày một bên, bắp bò thái lát xếp so le, chả cua hoặc chả bò đặt đối diện. Rắc hành lá, ngò rí và hành tây ngâm giấm. Chan nước dùng đỏ cam, nhỏ thêm ít sa tế lên mặt để có lớp dầu đỏ óng. Kèm đĩa rau bắp chuối, rau muống chẻ, giá, một lát chanh và ớt tươi.",
+  "tips": [
+   "Màu đỏ cam của nước dùng là từ dầu điều và sa tế, nên đừng cho quá nhiều ớt bột để khỏi bị đục.",
+   "Rau sống đặt ở đĩa riêng để giữ độ giòn."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt bò"
+}

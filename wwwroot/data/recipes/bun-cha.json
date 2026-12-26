@@ -1,0 +1,58 @@
+{
+ "slug": "bun-cha",
+ "name": "Bún Chả Nem Nướng",
+ "servings": "4 người",
+ "totalTime": "khoảng 90 phút",
+ "prepTime": "30:00",
+ "prepDesc": "Thịt ba chỉ 400 g thái miếng dày 0,5 cm; thịt nạc vai 300 g xay nhỏ làm chả viên. Ướp mỗi loại với: 2 muỗng canh nước mắm, 2 muỗng canh đường, 1 muỗng canh mật ong, 3 tép tỏi và 2 củ hành tím băm, 1/2 muỗng cà phê tiêu, 1 muỗng canh dầu hành. Để thịt ướp tối thiểu 1 giờ (qua đêm càng ngon). Su hào và cà rốt gọt vỏ, thái sợi mỏng, bóp với 1 muỗng cà phê muối, 1 muỗng canh đường và 3 muỗng canh giấm, để 20 phút rồi vắt ráo làm đồ chua. Rau sống: xà lách, tía tô, kinh giới, húng quế.",
+ "ingredientsDetail": [
+  "400 g thịt ba chỉ",
+  "300 g thịt nạc vai xay",
+  "2 muỗng canh nước mắm, 3 muỗng canh đường, 1 muỗng canh mật ong",
+  "Tỏi, hành tím, sả, tiêu",
+  "1 củ su hào + 1 củ cà rốt nhỏ",
+  "Giấm, chanh, ớt",
+  "500 g bún tươi",
+  "Rau sống, xà lách, tía tô, kinh giới",
+  "Nem rán (tùy chọn)"
+ ],
+ "steps": [
+  {
+   "title": "Vo chả viên",
+   "desc": "Chia thịt xay đã ướp thành viên bằng quả mận, ép dẹt thành miếng dày khoảng 1 cm. Thịt ba chỉ ướp xếp xen kẽ giữa các miếng.",
+   "time": "10 phút",
+   "tip": "Tay bôi chút dầu ăn khi vo để chả không dính."
+  },
+  {
+   "title": "Nướng thịt",
+   "desc": "Nướng thịt trên than hoa hoặc nướng bằng lò nướng 200°C. Nướng từng mặt 4-5 phút, lật liên tục để thịt không bị khô. Khi chín, vàng xém, có vệt cháy cạnh.",
+   "time": "20 phút",
+   "heat": "Lửa vừa, than đượm",
+   "tip": "Trong lúc nướng quét thêm hỗn hợp mật ong + nước ướp để thịt bóng đẹp.",
+   "warning": "Không nướng quá lửa lớn vì thịt cháy ngoài, sống trong.",
+   "hasTimer": true,
+   "timerMins": 15
+  },
+  {
+   "title": "Pha nước chấm",
+   "desc": "Đun 100 ml nước với 3 muỗng canh đường cho tan, để nguội. Thêm 3 muỗng canh nước mắm, 2 muỗng canh giấm hoặc nước chanh. Nếm cho đủ vị chua ngọt, thêm tỏi ớt băm. Rót nước chấm vào tô, thả đồ chua và thịt nướng nóng vào.",
+   "time": "10 phút",
+   "tip": "Thả chả nướng nóng vào nước chấm để hương nướng hòa vào nước chấm."
+  },
+  {
+   "title": "Chuẩn bị bún",
+   "desc": "Luộc bún tươi trong nước sôi 15 giây, vớt ra rổ để ráo, xếp từng lọn nhỏ vào đĩa.",
+   "time": "5 phút",
+   "heat": "Lửa lớn"
+  }
+ ],
+ "plating": {
+  "desc": "Nước chấm đựng trong tô nhỏ, thả thịt nướng, chả viên và đồ chua. Bún bày thành từng vắt tròn trên đĩa, rau sống xếp riêng. Dọn nem rán nóng cạnh bên, dùng thêm ớt, tỏi, chanh đặt trong chén nhỏ.",
+  "tips": [
+   "Nước chấm nên để ấm để mùi thịt nướng lan tỏa.",
+   "Rau sống rửa kỹ, ngâm nước muối loãng, để ráo trước khi dọn."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt heo"
+}

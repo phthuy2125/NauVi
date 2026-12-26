@@ -1,0 +1,58 @@
+{
+ "slug": "canh-chua",
+ "name": "Canh Chua Cá Mát Lạnh",
+ "servings": "4 người",
+ "totalTime": "khoảng 40 phút",
+ "prepTime": "20:00",
+ "prepDesc": "Cá lóc (hoặc cá hú) 500 g cắt khúc 3 cm, rửa với muối và gừng, ướp 1 muỗng canh nước mắm, 1/2 muỗng cà phê tiêu, 1 muỗng canh hành tỏi băm trong 15 phút. Cà chua 3 quả bổ múi cau, dứa 150 g thái lát, đậu bắp 5 quả cắt xéo, bạc hà (dọc mùng) 100 g thái lát xéo, giá 100 g, me chua 3 muỗng canh (hoặc nước cốt me 100 ml), rau om, ngò gai thái nhỏ, hành lá. Nêm: nước mắm, đường, muối.",
+ "ingredientsDetail": [
+  "500 g cá lóc",
+  "3 quả cà chua",
+  "150 g dứa",
+  "5 quả đậu bắp",
+  "100 g bạc hà (dọc mùng)",
+  "100 g giá",
+  "Me chua 3 muỗng canh",
+  "Rau om, ngò gai, hành lá",
+  "Tỏi, ớt",
+  "Nước mắm, đường, muối"
+ ],
+ "steps": [
+  {
+   "title": "Nấu nước me",
+   "desc": "Hòa me với 100 ml nước nóng, bóp nát, lọc lấy nước, bỏ hạt.",
+   "time": "5 phút",
+   "tip": "Lọc kỹ để nước canh không bị vụn me."
+  },
+  {
+   "title": "Phi thơm và nấu nước dùng",
+   "desc": "Phi tỏi thơm với 1 muỗng canh dầu, cho cà chua vào xào mềm. Đổ 1,2 lít nước vào nồi, thêm nước me, nêm nước mắm, đường cho đủ vị chua ngọt.",
+   "time": "10 phút",
+   "heat": "Lửa vừa"
+  },
+  {
+   "title": "Nấu cá",
+   "desc": "Khi nước sôi, thả cá vào, hạ lửa nhỏ, đun 8-10 phút đến khi cá chín trắng. Không khuấy đảo mạnh để cá không nát.",
+   "time": "10 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Chờ nước sôi rồi mới cho cá giúp cá không bị tanh.",
+   "warning": "Đừng đậy kín nắp nồi, hơi nước sẽ làm cá có mùi tanh."
+  },
+  {
+   "title": "Thêm rau",
+   "desc": "Cho dứa, đậu bắp, bạc hà vào, đun thêm 2 phút. Cho giá, rau om, ngò gai. Tắt bếp ngay, nêm nếm lại.",
+   "time": "5 phút",
+   "heat": "Lửa lớn",
+   "tip": "Cho giá cuối cùng để giữ độ giòn và màu xanh tươi."
+  }
+ ],
+ "plating": {
+  "desc": "Múc canh vào tô lớn, cá xếp ở giữa, rau trên cùng. Rắc ngò gai, rau om, tỏi phi vàng và vài lát ớt. Dọn kèm chén nước mắm ớt dầm tỏi để chấm cá, cơm nóng.",
+  "tips": [
+   "Dùng tô sứ trắng để thấy màu cà chua đỏ và dứa vàng.",
+   "Chấm cá với nước mắm tỏi ớt."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Cá"
+}

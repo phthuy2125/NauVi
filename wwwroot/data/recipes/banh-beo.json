@@ -1,0 +1,55 @@
+{
+ "slug": "banh-beo",
+ "name": "Bánh Bèo",
+ "servings": "4 người",
+ "totalTime": "khoảng 75 phút",
+ "prepTime": "30:00",
+ "prepDesc": "Bột gạo 200 g, bột năng 50 g, 1/2 muỗng cà phê muối, 500 ml nước, 1 muỗng canh dầu. Khuấy đều, nghỉ 30 phút. Tôm khô 50 g ngâm mềm, giã nhuyễn rồi rang khô thành ruốc tôm. Tôm tươi 150 g bóc vỏ xay nhuyễn hấp. Da heo chiên giòn bẻ nhỏ, hành lá phi mỡ hành, nước mắm pha chua ngọt.",
+ "ingredientsDetail": [
+  "200 g bột gạo + 50 g bột năng",
+  "50 g tôm khô",
+  "150 g tôm tươi",
+  "Da heo chiên giòn",
+  "Hành lá, mỡ hành",
+  "Nước mắm, đường, tỏi, ớt, chanh",
+  "Dầu ăn"
+ ],
+ "steps": [
+  {
+   "title": "Pha bột",
+   "desc": "Hòa bột gạo, bột năng, muối với nước, khuấy đều, để nghỉ 30 phút.",
+   "time": "35 phút",
+   "tip": "Bột gạo hơi lỏng giúp bánh mềm mịn.",
+   "hasTimer": true,
+   "timerMins": 30
+  },
+  {
+   "title": "Làm nhân tôm",
+   "desc": "Rang tôm khô giã nhuyễn với ít dầu đến khi khô tơi, thơm. Tôm tươi băm nhuyễn, xào chín với chút muối.",
+   "time": "15 phút",
+   "heat": "Lửa vừa"
+  },
+  {
+   "title": "Hấp bánh",
+   "desc": "Đặt chén sứ nhỏ lên xửng, quét dầu mỏng. Hấp nóng chén 3 phút, múc bột vào mỗi chén khoảng 2/3. Hấp lửa vừa 8-10 phút đến khi bột chín trong.",
+   "time": "15 phút",
+   "heat": "Lửa vừa",
+   "tip": "Hấp chén nóng trước khi đổ bột giúp bánh bèo có hình lõm đẹp.",
+   "warning": "Không hấp lửa quá lớn kẻo bột bị bọt lỗ chỗ."
+  },
+  {
+   "title": "Hoàn thiện",
+   "desc": "Lấy bánh ra, rắc tôm khô, tôm xay, da heo chiên giòn, hành lá, rưới mỡ hành lên trên, chan nước mắm.",
+   "time": "5 phút"
+  }
+ ],
+ "plating": {
+  "desc": "Bánh bèo bày trong chén nhỏ, xếp trên đĩa lớn. Mỗi bánh phủ một lớp ruốc tôm, tép xay, vài mẩu da heo giòn. Rưới mỡ hành lên trên, dùng muỗng nhỏ cạy bánh ăn kèm nước mắm ngọt cay.",
+  "tips": [
+   "Xếp nhiều chén cạnh nhau để tạo cảm giác đầy đặn.",
+   "Nước mắm đặt riêng trong chén nhỏ."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Bột gạo"
+}

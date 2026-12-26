@@ -1,0 +1,63 @@
+{
+ "slug": "mi-quang",
+ "name": "Mì Quảng",
+ "servings": "4 người",
+ "totalTime": "khoảng 90 phút",
+ "prepTime": "30:00",
+ "prepDesc": "Thịt ba chỉ 300 g và tôm 300 g rửa sạch. Ướp thịt với 1 muỗng cà phê nghệ bột, 1 muỗng canh hành tỏi băm, 1 muỗng canh nước mắm, 1/2 muỗng cà phê đường, tiêu, để 20 phút. Tôm bóc vỏ, giữ vỏ để làm nước dùng, ướp với ít hành tỏi, nghệ. Đậu phộng rang 100 g giã dập. Bánh tráng nướng giòn 4 chiếc. Trứng cút luộc 8 quả bóc vỏ. Rau sống: rau muống bào, bắp chuối, rau thơm, giá. Chuẩn bị 500 g mì Quảng tươi.",
+ "ingredientsDetail": [
+  "300 g thịt ba chỉ",
+  "300 g tôm",
+  "8 trứng cút",
+  "100 g đậu phộng rang",
+  "500 g mì Quảng",
+  "1 muỗng cà phê bột nghệ",
+  "Hành tím, tỏi, ớt, nước mắm",
+  "Bánh tráng mè nướng, rau sống",
+  "Xương heo 500 g để nấu nước dùng (tùy chọn)"
+ ],
+ "steps": [
+  {
+   "title": "Phi hành tỏi nghệ",
+   "desc": "Đun nóng 3 muỗng canh dầu ăn, phi hành tím, tỏi băm đến vàng thơm. Cho nghệ bột vào đảo 10 giây để dậy màu vàng.",
+   "time": "5 phút",
+   "heat": "Lửa vừa"
+  },
+  {
+   "title": "Xào thịt và tôm",
+   "desc": "Cho thịt ba chỉ vào xào đến khi săn lại và xém cạnh (khoảng 5 phút), thêm tôm xào đến khi chuyển màu cam. Nêm nước mắm và chút đường.",
+   "time": "10 phút",
+   "heat": "Lửa lớn",
+   "tip": "Xào lửa lớn để thịt, tôm săn và giữ độ ngọt."
+  },
+  {
+   "title": "Rim nước dùng sệt",
+   "desc": "Cho khoảng 400 ml nước dùng (nước xương hoặc nước luộc vỏ tôm) vào, đun sôi, hạ lửa nhỏ rim 25-30 phút cho thịt mềm, nước cạn còn hơi sền sệt, hơi mặn, đủ chan lên mì chứ không ngập.",
+   "time": "30 phút",
+   "heat": "Lửa nhỏ",
+   "tip": "Mì Quảng đặc trưng là ít nước, đậm đà. Chỉ chan khoảng 3-4 muỗng canh mỗi tô.",
+   "hasTimer": true,
+   "timerMins": 30
+  },
+  {
+   "title": "Làm bánh tráng và rau",
+   "desc": "Nướng bánh tráng trên lửa than hoặc lò đến khi phồng giòn. Rau sống rửa sạch, bào mỏng. Ớt xắt nhỏ ngâm nước mắm chanh.",
+   "time": "10 phút"
+  },
+  {
+   "title": "Trụng mì và lắp ráp",
+   "desc": "Trụng mì Quảng trong nước sôi 10 giây, để ráo. Xếp rau sống ở đáy tô, cho mì lên trên, xếp thịt, tôm, trứng cút, chan nước dùng, rắc đậu phộng giã và hành lá.",
+   "time": "5 phút",
+   "heat": "Lửa lớn"
+  }
+ ],
+ "plating": {
+  "desc": "Xếp rau sống ở đáy tô trước, mì lên trên để rau giữ giòn. Bày thịt và tôm một bên, 2 trứng cút bổ đôi bên còn lại. Chan 3-4 muỗng nước dùng vàng nghệ. Rắc đậu phộng giã, hành lá, ngò. Dọn kèm bánh tráng nướng bẻ rời, nước mắm ớt và chanh.",
+  "tips": [
+   "Bẻ bánh tráng nướng trên mặt tô ngay khi ăn để bánh còn giòn.",
+   "Màu vàng của nghệ phải đều, đừng cho nhiều làm nước đắng."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt heo"
+}

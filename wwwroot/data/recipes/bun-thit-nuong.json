@@ -1,0 +1,53 @@
+{
+ "slug": "bun-thit-nuong",
+ "name": "Bún Thịt Nướng Ngon",
+ "servings": "4 người",
+ "totalTime": "khoảng 60 phút",
+ "prepTime": "25:00",
+ "prepDesc": "Thịt heo nạc vai 500 g thái lát mỏng 3 mm. Ướp: 2 muỗng canh sả băm, 2 muỗng canh tỏi băm, 1 muỗng canh hành tím băm, 2 muỗng canh đường, 2 muỗng canh nước mắm, 1 muỗng canh dầu hào, 1 muỗng canh mật ong, 1/2 muỗng cà phê tiêu, 1 muỗng canh dầu ăn. Trộn đều, để ít nhất 1 giờ trong tủ lạnh. Dưa leo thái sợi, giá, xà lách, rau thơm, đậu phộng rang giã, hành phi.",
+ "ingredientsDetail": [
+  "500 g thịt nạc vai",
+  "2 muỗng canh sả băm, 2 tỏi, 1 hành tím",
+  "2 muỗng canh đường, 2 muỗng canh nước mắm, 1 muỗng canh dầu hào, 1 muỗng canh mật ong",
+  "500 g bún tươi",
+  "Dưa leo, xà lách, giá, rau thơm",
+  "Đậu phộng rang, hành phi",
+  "Nước mắm pha: 3 muỗng canh nước mắm + 3 đường + 4 nước + chanh + tỏi ớt"
+ ],
+ "steps": [
+  {
+   "title": "Nướng thịt",
+   "desc": "Xiên thịt vào que tre (ngâm nước 15 phút) hoặc xếp lên vỉ nướng. Nướng than hoa hoặc nồi chiên không dầu 200°C, mỗi mặt 3-4 phút đến khi cháy xém nhẹ và thơm. Quét thêm mật ong pha nước ướp lên bề mặt để thịt bóng.",
+   "time": "15 phút",
+   "heat": "Lửa vừa",
+   "tip": "Thịt thái mỏng nên nướng nhanh, nướng quá lâu sẽ bị khô.",
+   "hasTimer": true,
+   "timerMins": 12
+  },
+  {
+   "title": "Pha nước mắm chua ngọt",
+   "desc": "Hòa 3 muỗng canh đường với 4 muỗng canh nước ấm, thêm 3 muỗng canh nước mắm, nước cốt chanh 1 quả, tỏi ớt băm. Nếm vừa chua ngọt hài hòa.",
+   "time": "5 phút"
+  },
+  {
+   "title": "Trụng bún và rau",
+   "desc": "Trụng bún qua nước sôi 20 giây, để ráo. Thái dưa leo sợi, xà lách xé nhỏ, rau thơm cắt khúc. Hành lá phi dầu nóng làm mỡ hành.",
+   "time": "10 phút",
+   "heat": "Lửa lớn"
+  },
+  {
+   "title": "Lắp ráp tô",
+   "desc": "Xếp rau sống, dưa leo, giá vào đáy tô. Cho bún lên trên, xếp thịt nướng. Rưới mỡ hành, rắc đậu phộng và hành phi.",
+   "time": "5 phút"
+  }
+ ],
+ "plating": {
+  "desc": "Xếp rau ở đáy tô, bún phủ lên trên, thịt nướng xếp thành vòng tròn và để lộ vệt cháy xém. Rưới mỡ hành, rắc đậu phộng rang giã và hành phi. Dọn chén nước mắm pha riêng, thêm miếng chả giò nếu có.",
+  "tips": [
+   "Rưới nước mắm khi ăn để bún không bị nhão.",
+   "Mỡ hành làm bún bóng, thơm và không dính."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Thịt heo"
+}

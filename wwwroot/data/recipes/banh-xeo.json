@@ -1,0 +1,58 @@
+{
+ "slug": "banh-xeo",
+ "name": "Bánh Xèo",
+ "servings": "4 người",
+ "totalTime": "khoảng 90 phút",
+ "prepTime": "30:00",
+ "prepDesc": "Bột gạo 250 g trộn với 1/2 muỗng cà phê bột nghệ, 1/2 muỗng cà phê muối, 400 ml nước cốt dừa pha loãng (1 phần nước cốt dừa : 2 phần nước), 1 muỗng canh dầu ăn, hành lá cắt nhỏ. Khuấy đều đến khi bột mịn loãng, để nghỉ ít nhất 30 phút. Tôm 300 g bóc vỏ, thịt ba chỉ 200 g thái lát mỏng ướp chút muối tiêu. Giá đỗ 200 g, hành lá, đậu xanh cà hấp. Rau ăn kèm: cải xanh, xà lách, tía tô, diếp cá.",
+ "ingredientsDetail": [
+  "250 g bột gạo",
+  "1/2 muỗng cà phê bột nghệ",
+  "400 ml nước cốt dừa pha loãng",
+  "300 g tôm",
+  "200 g thịt ba chỉ",
+  "200 g giá đỗ",
+  "Hành lá, đậu xanh cà",
+  "Rau sống: cải xanh, xà lách, tía tô, diếp cá",
+  "Nước mắm pha: nước mắm, đường, chanh, tỏi, ớt"
+ ],
+ "steps": [
+  {
+   "title": "Pha bột",
+   "desc": "Trộn bột gạo, nghệ, muối. Từ từ đổ nước cốt dừa pha loãng vào, khuấy đều. Thêm hành lá cắt nhỏ, để nghỉ 30 phút.",
+   "time": "35 phút",
+   "tip": "Bột phải lỏng như nước sữa tươi mới tạo được vỏ giòn, mỏng.",
+   "hasTimer": true,
+   "timerMins": 30
+  },
+  {
+   "title": "Xào nhân",
+   "desc": "Phi tỏi, xào thịt ba chỉ 2 phút đến khi săn, thêm tôm xào đến khi chuyển hồng. Nêm chút nước mắm, tiêu. Để riêng.",
+   "time": "10 phút",
+   "heat": "Lửa lớn"
+  },
+  {
+   "title": "Đổ bánh",
+   "desc": "Làm nóng chảo chống dính, quét một lớp dầu mỏng. Múc 1 vá bột đổ nhanh vào chảo, xoay đều thành lớp mỏng. Chờ nghe tiếng xèo xèo, cho thịt, tôm, giá lên một nửa bánh. Đậy nắp 2 phút cho nhân chín.",
+   "time": "10 phút",
+   "heat": "Lửa vừa",
+   "tip": "Dầu phải đủ nóng nghe xèo khi đổ bột thì bánh mới giòn.",
+   "warning": "Không đổ bột khi chảo chưa nóng vì bánh sẽ dính chảo."
+  },
+  {
+   "title": "Gấp bánh",
+   "desc": "Mở nắp, rưới thêm một ít dầu quanh viền. Chiên đến khi mép bánh vàng giòn, dùng spatula gấp đôi bánh lại, thêm 1 phút cho giòn.",
+   "time": "5 phút",
+   "heat": "Lửa vừa"
+  }
+ ],
+ "plating": {
+  "desc": "Đặt bánh xèo vàng giòn ở giữa đĩa lớn, xếp rau sống (cải xanh, xà lách, tía tô, diếp cá) quanh đĩa. Chén nước mắm pha chua ngọt đặt giữa. Dọn bánh nóng, người ăn tự cuốn bánh với rau trong lá cải rồi chấm nước mắm.",
+  "tips": [
+   "Dọn bánh ngay khi còn nóng giòn, không để chồng nhiều bánh vì vỏ sẽ mềm.",
+   "Thêm đồ chua cà rốt củ cải để đỡ ngấy."
+  ]
+ },
+ "isSweet": false,
+ "mainIngredient": "Bột gạo"
+}
