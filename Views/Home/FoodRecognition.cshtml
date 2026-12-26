@@ -30,7 +30,7 @@
 
                 <!-- Dropzone / Input wrapper -->
                 <div id="dropzone"
-                     onclick="document.getElementById('foodImageInput').click()"
+                     onclick="document.getElementById('foodImageGalleryInput').click()"
                      ondragover="handleDragOver(event)"
                      ondragleave="handleDragLeave(event)"
                      ondrop="handleDrop(event)"
@@ -56,7 +56,7 @@
                             <span class="material-symbols-outlined text-3xl">add_a_photo</span>
                         </div>
                         <p class="font-bold text-sky-900 dark:text-sky-100 text-sm mb-1">
-                            Nhấn để chọn ảnh hoặc chụp bằng camera
+                            Nhấn để tải ảnh lên từ thư viện hoặc tệp
                         </p>
                         <p class="text-xs text-slate-500 dark:text-slate-400">
                             Hỗ trợ JPG, PNG, WEBP (tối đa 5MB)
@@ -76,12 +76,19 @@
                 </div>
 
                 <!-- Action Button -->
-                <!-- Chọn từ thư viện (điện thoại / máy tính bảng) -->
-                <button type="button" id="btnGallery" onclick="document.getElementById('foodImageGalleryInput').click()"
-                        class="lg:hidden mt-4 w-full min-h-[48px] py-3 px-6 rounded-2xl font-bold text-sm bg-sky-100 hover:bg-sky-200 text-sky-800 border border-sky-200 transition-all flex items-center justify-center gap-2">
-                    <span class="material-symbols-outlined text-lg">photo_library</span>
-                    Chọn ảnh từ thư viện
-                </button>
+                <!-- Hai nút rõ ràng: tải ảnh lên (thư viện/tệp) và chụp ảnh bằng camera -->
+                <div class="mt-4 grid grid-cols-2 gap-3">
+                    <button type="button" id="btnGallery" onclick="document.getElementById('foodImageGalleryInput').click()"
+                            class="min-h-[48px] py-3 px-3 rounded-2xl font-bold text-sm bg-sky-600 hover:bg-sky-700 text-white shadow-md transition-all flex items-center justify-center gap-2">
+                        <span class="material-symbols-outlined text-lg">upload</span>
+                        Tải ảnh lên
+                    </button>
+                    <button type="button" id="btnCamera" onclick="document.getElementById('foodImageInput').click()"
+                            class="min-h-[48px] py-3 px-3 rounded-2xl font-bold text-sm bg-sky-100 hover:bg-sky-200 text-sky-800 border border-sky-200 transition-all flex items-center justify-center gap-2">
+                        <span class="material-symbols-outlined text-lg">photo_camera</span>
+                        Chụp ảnh
+                    </button>
+                </div>
 
                 <div class="mt-4 lg:mt-5">
                     <button id="btnPredict"
